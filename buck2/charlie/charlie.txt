@@ -6512,7 +6512,7 @@ catalogues
 cavicornia
 cavie
 conversely 1
-caviya
+caviya 1
 cavyyard
 caviled
 canmaker
