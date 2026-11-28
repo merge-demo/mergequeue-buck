@@ -6149,7 +6149,7 @@ fontinalaceae 1
 foxfish
 frustration 1
 fetidity
-fantom
+fantom 1
 frequented
 foredoor 1
 fraughts
