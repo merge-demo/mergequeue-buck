@@ -31686,7 +31686,7 @@ cushionless
 ciruses
 cushionlike
 cushions
-cushitic
+cushitic 1
 cusie
 cusinero
 consent
