@@ -22469,7 +22469,7 @@ astrophotometer
 astroscopy
 autocratorical
 astroscopus
-astrospectral
+astrospectral 1
 acrasiaceae 1
 adversion
 astrotheology
