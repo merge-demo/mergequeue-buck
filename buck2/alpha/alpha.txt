@@ -7972,7 +7972,7 @@ acritical
 amatungula
 alethopteroid
 archidium
-alethoscope
+alethoscope 1
 amulae
 anthogenous
 aletocyte
