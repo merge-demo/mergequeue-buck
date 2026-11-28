@@ -1181,7 +1181,7 @@ dassent
 deadheads 1
 dicaeology
 dodecaphony
-diiamb
+diiamb 1
 donnybrook
 diachoretic
 dextrinize
