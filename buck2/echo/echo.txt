@@ -4499,7 +4499,7 @@ encenter
 ensilage
 endolithic
 encephalartos 1
-encephalasthenia
+encephalasthenia 1
 effloresced
 escocheon
 erythrophagous
