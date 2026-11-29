@@ -28,7 +28,7 @@ gainers 1
 glycic
 grossularious
 gieaways
-goatroot
+goatroot 1
 gaelicism
 geoselenic
 gliderport
