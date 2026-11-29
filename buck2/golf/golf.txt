@@ -5238,7 +5238,7 @@ gleety
 glottidean
 guineaman 1
 glottiscope
-gastriloquist
+gastriloquist 1
 gibbals
 gourding
 genethlialogy
