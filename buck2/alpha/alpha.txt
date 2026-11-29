@@ -4328,7 +4328,7 @@ arecaine 1
 abridgments
 atabrine
 amortizing
-anterevolutionary
+anterevolutionary 1
 acarida
 actiniferous
 adscititious
