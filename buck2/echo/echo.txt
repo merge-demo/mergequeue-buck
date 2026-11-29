@@ -9355,7 +9355,7 @@ enrobement
 effecter
 enveigle
 epilimnionia
-educable
+educable 1
 escalades
 escalating
 escalations
