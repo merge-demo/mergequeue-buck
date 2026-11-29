@@ -23364,7 +23364,7 @@ colibert 1
 cleistothecium
 contagions
 contagiosity
-contagiousness
+contagiousness 1
 contagium
 contain
 contained
