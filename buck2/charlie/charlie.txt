@@ -9222,7 +9222,7 @@ chockstone
 chasubled
 cooper
 categorize
-chataka
+chataka 1
 chatchka
 croziers 1
 coterminal
