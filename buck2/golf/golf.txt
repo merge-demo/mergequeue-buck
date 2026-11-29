@@ -1731,7 +1731,7 @@ governail
 guaba
 gambado
 gangwayman
-glossoscopy
+glossoscopy 1
 gadoids
 glycerinate
 gynocracy
