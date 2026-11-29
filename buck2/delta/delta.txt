@@ -1326,7 +1326,7 @@ dishy
 dolf
 daltonic 1
 defial
-deoxidizers
+deoxidizers 1
 disjunctions
 deludingly
 delftware
