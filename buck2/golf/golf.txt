@@ -1786,7 +1786,7 @@ guanine 1
 grouchiest
 gastropulmonic
 granitic
-globously
+globously 1
 gambados
 guiba 1
 guaycuruan 1
