@@ -5971,7 +5971,7 @@ enhunger
 emissary
 eruc
 erythrose
-euflavine 1
+euflavine 2
 epicondylitis
 expectorates
 enframing
