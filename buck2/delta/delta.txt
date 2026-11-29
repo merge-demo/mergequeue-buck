@@ -398,7 +398,7 @@ dainchas 1
 daynet
 dihalid
 dainteous
-dainty
+dainty 1
 decentralise
 decoder
 diarhemia
