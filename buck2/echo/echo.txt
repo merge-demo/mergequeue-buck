@@ -7202,7 +7202,7 @@ elvishly
 enneasyllabic 1
 epoxying
 etheostoma 1
-equalizer
+equalizer 1
 enwove
 entender
 epistasis
