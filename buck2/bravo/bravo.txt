@@ -12602,7 +12602,7 @@ bakshaish
 beshag 1
 beaproned
 buttresses
-bonspiel 1
+bonspiel 2
 bookbind
 boruca
 bronchocele
