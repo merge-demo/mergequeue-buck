@@ -2581,7 +2581,7 @@ campaniles
 candollea
 candolleaceae
 candolleaceous
-carangid
+carangid 1
 chlorotrifluoromethane
 catalan
 ceraunograph
