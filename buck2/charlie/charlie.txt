@@ -9807,7 +9807,7 @@ cowardliness
 clubroot
 combattants
 carpologist
-chemick
+chemick 1
 calanid
 chemicker
 chemicoastrological 1
