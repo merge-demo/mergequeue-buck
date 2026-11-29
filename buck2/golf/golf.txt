@@ -2929,7 +2929,7 @@ gabbled
 geocerite
 gubernation 1
 greenheaded 1
-gallons
+gallons 1
 glabreity
 gulley
 growlier
