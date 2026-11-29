@@ -18556,7 +18556,7 @@ ceroxylon
 coiffures
 coiffuring
 coifing
-coeducate 1
+coeducate 2
 conner
 catheptic
 canonists
