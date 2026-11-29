@@ -2925,7 +2925,7 @@ bioenvironmentaly
 baguettes 1
 blind
 benefactor
-begorra
+begorra 1
 bushers
 bureaucratize
 barreling
