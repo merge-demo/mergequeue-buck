@@ -6664,7 +6664,7 @@ berigora
 beryl
 beryllonate
 berimed
-beseemly
+beseemly 1
 berimes
 bradypnoea
 bering
