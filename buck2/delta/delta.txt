@@ -1381,7 +1381,7 @@ derry
 deworm
 dave
 davenport
-disna
+disna 1
 disableness
 dollars
 daftar
