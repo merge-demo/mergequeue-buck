@@ -8904,7 +8904,7 @@ fiques
 flitty
 ferritins
 fowells
-foumart
+foumart 1
 falciparum 1
 forayer 1
 fartherance
