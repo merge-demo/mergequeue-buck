@@ -3699,7 +3699,7 @@ embryonic
 encyrtidae
 erythromycin
 expectant 1
-elec
+elec 1
 eluates
 effluvium
 epitheliosis
