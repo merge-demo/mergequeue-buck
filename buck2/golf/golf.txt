@@ -1670,7 +1670,7 @@ gardeen
 gryphon
 grungiest
 gastrocoel
-gamuts
+gamuts 1
 gamelion
 gorkiesque 1
 gif
