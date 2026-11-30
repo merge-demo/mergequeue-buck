@@ -11690,7 +11690,7 @@ cushier
 cholos
 choloscopy
 cholterheaded
-choltry
+choltry 1
 chirrups
 creekstuff
 cholum
