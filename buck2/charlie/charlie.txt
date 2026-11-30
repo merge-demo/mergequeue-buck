@@ -9740,7 +9740,7 @@ cheka
 centennial
 chekan
 connatal
-cheke 1
+cheke 2
 cheken
 chekhov
 composal
