@@ -3893,7 +3893,7 @@ anastatica
 autoactivation 1
 adjectives
 acetine
-anagogy
+anagogy 1
 agyiomania
 anaerobiotically
 adjoinant
