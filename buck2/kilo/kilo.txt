@@ -11978,7 +11978,7 @@ kufpb 1
 kufpxnscv
 kufqte
 kufqub
-kufr
+kufr 1
 kufrbuybk
 kufrwbkkk
 kufsejuca
