@@ -1633,7 +1633,7 @@ glassteel
 gravitational
 grimly 1
 grimines
-glibness
+glibness 1
 gastricism
 glycolipid
 gaskin
