@@ -8069,7 +8069,7 @@ folial 2
 forestful
 freezes
 frigger
-forestial
+forestial 1
 forepost
 fessing
 falbala
