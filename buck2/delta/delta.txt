@@ -6487,7 +6487,7 @@ diastatic
 denunciatory
 dime
 daubingly 1
-dorsifixed
+dorsifixed 1
 disencumberment
 diag 1
 dispossesses
