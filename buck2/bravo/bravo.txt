@@ -5687,7 +5687,7 @@ belgard 1
 beater 1
 belgrade
 buries
-bora
+bora 1
 butterback
 birefracting
 backwasher
