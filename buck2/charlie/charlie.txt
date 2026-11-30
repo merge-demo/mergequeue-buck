@@ -14319,7 +14319,7 @@ circumscribable
 condescend
 circumscribed
 collapsed
-circumsession
+circumsession 1
 circumsinous 1
 circumsolar
 collow
