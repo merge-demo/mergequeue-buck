@@ -1680,7 +1680,7 @@ deanthropomorphization
 deappetizing
 docksides
 dearborn
-dumortierite
+dumortierite 1
 dearest
 derides
 dyne
