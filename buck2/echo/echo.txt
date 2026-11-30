@@ -4498,7 +4498,7 @@ encephalomyelopathy
 encenter
 ensilage
 endolithic
-encephalartos 1
+encephalartos 2
 encephalasthenia
 effloresced
 escocheon
