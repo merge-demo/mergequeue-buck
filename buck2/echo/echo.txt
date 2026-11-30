@@ -164,7 +164,7 @@ enriched 1
 exequy
 earmarked
 eelbobber
-expiring
+expiring 1
 expressive
 elses
 escallop
