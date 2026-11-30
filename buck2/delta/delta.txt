@@ -9989,7 +9989,7 @@ dimly
 dimmer
 defensor
 dasyatidae 1
-dimness
+dimness 1
 decisiveness
 dermatographism
 dysacousma
