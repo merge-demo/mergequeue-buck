@@ -12272,7 +12272,7 @@ efflorescency
 enteromegaly
 els 1
 elegises
-everduring
+everduring 1
 exemplarism
 exempli
 endotoxin
