@@ -906,7 +906,7 @@ decolourised 1
 dantophilist
 dinned
 daoine
-decks
+decks 1
 dap
 dapedius
 disburdens
