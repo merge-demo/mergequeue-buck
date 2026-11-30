@@ -17487,7 +17487,7 @@ apparatus
 appareling
 apparency
 apparentements
-airify 1
+airify 2
 anoxyscope
 apparently
 apparitional
