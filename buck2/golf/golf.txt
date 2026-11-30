@@ -1672,7 +1672,7 @@ grungiest
 gastrocoel
 gamuts
 gamelion
-gorkiesque 1
+gorkiesque 2
 gif
 gastrodermal
 gastrodermis
