@@ -4861,7 +4861,7 @@ aerocraft 1
 arbutes
 aspheterize 1
 amas
-amoebous
+amoebous 1
 arkwright
 aerodermectasia
 aerodynamical
