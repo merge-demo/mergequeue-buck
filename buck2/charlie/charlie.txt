@@ -962,7 +962,7 @@ cholick
 charpais
 calaite
 calamancoes
-calamander
+calamander 1
 catti
 calamansi
 calamar
