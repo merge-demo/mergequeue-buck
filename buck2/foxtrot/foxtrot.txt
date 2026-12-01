@@ -4805,7 +4805,7 @@ formicated
 foaly
 foreshowed 1
 facetted
-forfeiting
+forfeiting 1
 fraudful
 flubdubbery
 frontoorbital
