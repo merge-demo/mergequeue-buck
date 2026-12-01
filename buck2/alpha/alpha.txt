@@ -21100,7 +21100,7 @@ assignee 1
 antefurcae 1
 aortography
 ascones
-asconoid
+asconoid 1
 abaff
 air
 ascophore
