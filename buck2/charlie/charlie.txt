@@ -4523,7 +4523,7 @@ confederative
 catapults
 carbine 1
 cephalogenesis 1
-carnallite
+carnallite 1
 colluvies
 churchshot
 carnalness
