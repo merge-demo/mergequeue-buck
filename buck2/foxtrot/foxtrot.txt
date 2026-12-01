@@ -3563,7 +3563,7 @@ fistule
 flexibility
 formularise
 filarian
-fattily
+fattily 1
 fluoryl 1
 filaricidal 1
 filariids
