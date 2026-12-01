@@ -8535,7 +8535,7 @@ cestoda
 chancelloress
 cid
 copybook
-chancellors
+chancellors 1
 califates
 chancellorship
 chancellorships
