@@ -7168,7 +7168,7 @@ decompose
 dispersement
 diductor
 drawboring
-deerkill 1
+deerkill 2
 desulphurize
 depauperate
 depullulation
