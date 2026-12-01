@@ -7784,7 +7784,7 @@ frithbot
 flyblew 1
 flickery
 faint
-fraenum
+fraenum 1
 forgathering
 finning
 fluorescein
