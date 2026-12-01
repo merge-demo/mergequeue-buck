@@ -6168,7 +6168,7 @@ dolours
 decrepitness
 derestrict
 disputations
-derf 1
+derf 2
 dechlorinating
 debentures
 daimonic
