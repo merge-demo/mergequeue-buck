@@ -19976,7 +19976,7 @@ angkhak 1
 azans
 aborsement
 afterclap 1
-armseye
+armseye 1
 actuators
 abatjour
 aals
