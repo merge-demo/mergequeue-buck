@@ -1882,7 +1882,7 @@ blastoff
 bushcraft
 breadwinners
 bandmaster
-brainsickly 1
+brainsickly 2
 bando
 besieger
 bodiced
