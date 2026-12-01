@@ -5757,7 +5757,7 @@ catchword
 catchwork
 cabasset 1
 counterinsurgents
-catclaw
+catclaw 1
 cate
 catechesis
 catechetic
