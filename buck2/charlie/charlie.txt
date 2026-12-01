@@ -15240,7 +15240,7 @@ cywydd 1
 clamatory
 cartooned
 clutterer
-casimeres
+casimeres 1
 cricks
 catholicise
 clambake
