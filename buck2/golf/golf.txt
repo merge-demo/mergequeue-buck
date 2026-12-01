@@ -1650,7 +1650,7 @@ groovier
 grousewards
 grosgrain
 garawi 1
-gumlikeness
+gumlikeness 1
 geode
 goyish
 gastroenteroptosis
