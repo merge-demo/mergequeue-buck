@@ -13158,7 +13158,7 @@ epicoelian
 epiphonema
 epistlar
 endergonic 1
-eugenist
+eugenist 1
 ereptase
 ethnicize
 euryalus
