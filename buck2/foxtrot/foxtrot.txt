@@ -1511,7 +1511,7 @@ ferruminating
 florigen
 filmmaking 1
 foulards
-foci
+foci 1
 filibeg
 flauntiness
 forepiece
