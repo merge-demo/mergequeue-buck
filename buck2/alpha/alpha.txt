@@ -21812,7 +21812,7 @@ assessors
 anthophile
 apotheose
 antiquarium
-asseveration
+asseveration 1
 apaesthetic
 asseveratory
 asshead
