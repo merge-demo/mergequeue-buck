@@ -2637,7 +2637,7 @@ figuratively
 fastidious 1
 frumentation
 familiarisation
-forcipulata
+forcipulata 1
 farmyardy
 fabric
 falanaka
