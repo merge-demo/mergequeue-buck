@@ -11182,7 +11182,7 @@ cymbocephalic
 chloralize
 chloralized
 commissioners
-chloralosed
+chloralosed 1
 chloralum
 chlorambucil
 contrasting
