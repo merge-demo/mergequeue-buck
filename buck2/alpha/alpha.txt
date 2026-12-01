@@ -12440,7 +12440,7 @@ abraser 1
 apiarist
 adventists
 andronicus
-adjective
+adjective 1
 aromal
 androphorous
 antipyryl
