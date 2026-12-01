@@ -9153,7 +9153,7 @@ agalactous
 antiputrefaction
 averter
 animations
-apollonistic
+apollonistic 1
 almemars
 approof
 alienly 1
