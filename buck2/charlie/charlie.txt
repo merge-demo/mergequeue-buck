@@ -12071,7 +12071,7 @@ chotts
 chou
 chinkiest
 chouan
-chouanize
+chouanize 1
 committment
 cobaltite
 compluvium
