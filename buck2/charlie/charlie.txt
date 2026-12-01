@@ -15875,7 +15875,7 @@ cleft
 cleidagra
 calms
 chamal
-cadaverize
+cadaverize 1
 cleidocostal
 cleidoic
 chiromance
