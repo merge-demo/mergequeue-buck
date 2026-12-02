@@ -3031,7 +3031,7 @@ gorily
 gyrally 1
 grudgekin
 garboil
-gallicolous
+gallicolous 1
 gymnodinium
 gulinula
 geminate
