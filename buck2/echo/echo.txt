@@ -4345,7 +4345,7 @@ edibles
 enami
 estranging
 enamorado 1
-enamorato 1
+enamorato 2
 endleaves
 extraordinariness 1
 enamorment
