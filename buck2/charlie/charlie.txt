@@ -632,7 +632,7 @@ caesalpinia
 caenostylic
 commentarial 1
 caenozoic
-caeoma
+caeoma 1
 chera
 cero
 caeomas
