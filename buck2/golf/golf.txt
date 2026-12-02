@@ -1653,7 +1653,7 @@ garawi 1
 gumlikeness
 geode
 goyish
-gastroenteroptosis
+gastroenteroptosis 1
 graculus
 grammates
 gonnardite
