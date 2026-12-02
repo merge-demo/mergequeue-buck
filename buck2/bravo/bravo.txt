@@ -11605,7 +11605,7 @@ battledored
 benefactrix
 bolis
 brachyural
-biunivocal 1
+biunivocal 2
 barche
 boarspear 1
 balloter
