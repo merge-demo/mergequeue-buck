@@ -17618,7 +17618,7 @@ alkalizate
 afforced
 appersonation
 appersonification
-appert
+appert 1
 athematic
 accosts
 airwise
