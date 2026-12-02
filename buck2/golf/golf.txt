@@ -3133,7 +3133,7 @@ geopolitical
 gayer 1
 grangers
 girlhoods
-grudgefully
+grudgefully 1
 glucina
 geopotential
 gelosin
