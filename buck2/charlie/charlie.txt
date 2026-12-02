@@ -27103,7 +27103,7 @@ chints 1
 counterscrutiny
 cancelation
 craws
-cuticular 1
+cuticular 2
 colophane
 countersense
 countershade
