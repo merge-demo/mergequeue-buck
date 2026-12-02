@@ -8865,7 +8865,7 @@ fot
 florideous
 foreshorten
 fictious 2
-freeholder 1
+freeholder 2
 folia
 fleuron
 fibrinoplastic
