@@ -4285,7 +4285,7 @@ gusto
 garnishing 1
 guncotton
 gantang
-gruelled
+gruelled 1
 ghalva
 gomorrhean
 gesturing
