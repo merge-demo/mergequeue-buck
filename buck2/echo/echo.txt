@@ -14065,7 +14065,7 @@ exclude
 enquarter
 extracurriculum
 entablature 1
-encephalomata
+encephalomata 1
 enfect
 errantry
 entoplastral
