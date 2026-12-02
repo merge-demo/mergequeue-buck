@@ -1255,7 +1255,7 @@ garbill 1
 guyline
 goosebone
 ganomalite
-garbler
+garbler 1
 gradings
 greasers
 galliardly
