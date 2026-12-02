@@ -4921,7 +4921,7 @@ geologies 1
 glagolic
 gethsemane
 glaieul
-griper
+griper 1
 glossotomy
 geodal
 glycerinize
