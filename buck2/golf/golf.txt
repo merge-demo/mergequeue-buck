@@ -2042,7 +2042,7 @@ gavelock
 grunion 1
 givenness
 gyroscopics
-gerocomia
+gerocomia 1
 gavelocks
 gattine
 gasometrically
