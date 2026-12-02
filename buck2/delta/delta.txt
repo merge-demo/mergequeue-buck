@@ -14470,7 +14470,7 @@ daemones
 disproof
 divertisement
 dextrogyrous 1
-divertissements
+divertissements 1
 decurrency
 deferment
 divested
