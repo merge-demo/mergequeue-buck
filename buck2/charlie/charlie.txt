@@ -26499,7 +26499,7 @@ cotte
 cotted
 cotter
 cottered
-cottid
+cottid 1
 capitulating
 cottise
 chunkhead
