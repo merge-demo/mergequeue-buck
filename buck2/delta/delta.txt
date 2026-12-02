@@ -763,7 +763,7 @@ diselenide
 demagnetisable
 delimitized
 dominicale
-drapeable
+drapeable 1
 diapnotic
 dermoidal
 dispiteously
