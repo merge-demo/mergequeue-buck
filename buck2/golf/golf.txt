@@ -10579,7 +10579,7 @@ gatewoman
 grenadiership 1
 grommets
 goads
-garnisher 1
+garnisher 2
 grilly
 gymnogene
 geologic
