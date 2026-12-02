@@ -459,7 +459,7 @@ ferk
 faithlessness
 fringeless
 folkmoter
-foliosity 1
+foliosity 2
 facticity
 faithworthiness
 fireplaces
