@@ -9825,7 +9825,7 @@ garpikes
 greasewood
 generous 1
 gesticulatively
-gibbets
+gibbets 1
 guayabi
 guaiac
 goitcho
