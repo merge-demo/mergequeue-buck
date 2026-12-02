@@ -19876,7 +19876,7 @@ ahorse
 achaemenidian
 adenopharyngitis 1
 arightly
-armillate
+armillate 1
 armine
 arrogating
 arsenobenzene
