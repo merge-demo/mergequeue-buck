@@ -2632,7 +2632,7 @@ eu 1
 ecthetically
 etherizing
 execrations
-etymologisable
+etymologisable 1
 exempla
 electrophrenic
 electroplater
