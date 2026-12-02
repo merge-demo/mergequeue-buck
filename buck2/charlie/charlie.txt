@@ -27795,7 +27795,7 @@ cissing
 commie
 collinear 1
 coxendix
-cowishness
+cowishness 1
 coxes
 creeper
 chondrogeny
