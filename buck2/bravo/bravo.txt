@@ -4770,7 +4770,7 @@ binnacle
 bedral
 bedraping 1
 bedread
-bedrench
+bedrench 1
 baldling
 blast
 bed
