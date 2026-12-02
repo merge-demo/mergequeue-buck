@@ -2637,7 +2637,7 @@ discontinues
 desalter
 decoloring
 disavowed
-diogenes 1
+diogenes 2
 deforce
 dispose
 decolors
