@@ -5814,7 +5814,7 @@ flankwise
 froggiest
 frivolize 1
 ferfet
-fluoridations
+fluoridations 1
 fritted
 firehouse
 furbishes
