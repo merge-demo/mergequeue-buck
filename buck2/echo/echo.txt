@@ -13501,7 +13501,7 @@ eristic
 endangeitis
 epitomic
 epigrapher 1
-expanses
+expanses 1
 elinor
 equipollence
 ensnares
