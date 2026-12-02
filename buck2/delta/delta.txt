@@ -14944,7 +14944,7 @@ dramatist
 dreadless 1
 demophile
 discoursively
-dodman
+dodman 1
 dodoma
 demonised 1
 drugman
