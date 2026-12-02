@@ -6087,7 +6087,7 @@ foxhounds
 filchery
 florisugent
 fanfare 1
-flauntingly
+flauntingly 1
 forsook
 feak
 foretriangle
