@@ -2339,7 +2339,7 @@ garlandage 1
 gelated
 gorgets
 gustfulness
-gymnics
+gymnics 1
 geographism
 gelees
 geologist 1
