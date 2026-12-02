@@ -4072,7 +4072,7 @@ celiolymph
 cardiagram 1
 cardiagraph
 cardiagraphy
-cardial
+cardial 1
 cardialgy
 caryl
 coevals
