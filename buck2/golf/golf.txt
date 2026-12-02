@@ -2805,7 +2805,7 @@ guzzledom
 gyges
 guemul
 garblings
-grandisonous 1
+grandisonous 2
 gathers
 gazettal
 grigris
