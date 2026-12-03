@@ -2802,7 +2802,7 @@ cyrtandraceae 1
 corruptibility
 cannons
 coulure
-chedreux
+chedreux 1
 crispening
 chebeck
 cannulae
