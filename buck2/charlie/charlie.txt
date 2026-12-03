@@ -15995,7 +15995,7 @@ compromises
 covado
 cleromancy 1
 canniness
-clerstory
+clerstory 1
 clansmen 1
 cyamelid
 coolheadedness
