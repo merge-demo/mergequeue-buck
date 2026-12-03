@@ -2675,7 +2675,7 @@ decomposers
 daddocky
 decomposure
 digne 1
-dogwatches
+dogwatches 1
 decompoundable
 diffractional
 decompoundly
