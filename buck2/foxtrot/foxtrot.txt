@@ -11215,7 +11215,7 @@ fistulae
 foreday 2
 farsang
 furzed
-funiculars
+funiculars 1
 funiform
 funje
 fount
