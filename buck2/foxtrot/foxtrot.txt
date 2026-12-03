@@ -1141,7 +1141,7 @@ flagrance 1
 florulas
 facials
 fiberization
-frumety
+frumety 1
 feroher
 fidelis
 flax
