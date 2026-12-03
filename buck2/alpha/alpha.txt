@@ -5906,7 +5906,7 @@ abscissions
 arachnologist
 apical
 agglutinate
-arenaceous
+arenaceous 1
 arri
 agglutinative
 adamantine
