@@ -8750,7 +8750,7 @@ featheriest
 fortunes
 faintise
 frankfort
-freddo 1
+freddo 2
 forbiddable
 flogged
 followership
