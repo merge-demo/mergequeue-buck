@@ -27089,7 +27089,7 @@ codiaceous
 cwt 1
 continuums
 counterrevolutionist
-counterriposte
+counterriposte 1
 counterroll
 counters
 crotchety
