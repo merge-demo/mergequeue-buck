@@ -3639,7 +3639,7 @@ archecentric
 applyingly
 adenoidectomy
 atactiform
-acclimatization
+acclimatization 1
 ailurophobia
 adroitest
 adenolymphocele
