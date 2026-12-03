@@ -14027,7 +14027,7 @@ depasturation 1
 dehydrocorticosterone
 distraite 1
 door
-distraught
+distraught 1
 defensiveness
 distraughtly
 disappearances
