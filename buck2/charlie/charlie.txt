@@ -6312,7 +6312,7 @@ caupo
 candelas
 catochus
 coheaded
-cumberlandite
+cumberlandite 1
 cestos
 cephala
 cetiosauria
