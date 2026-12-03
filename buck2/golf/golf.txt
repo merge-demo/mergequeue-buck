@@ -395,7 +395,7 @@ glassiest 1
 goalposts
 gilsonite
 gorgon
-geostrategy
+geostrategy 1
 germinogony
 gradeless
 genuflexuous
