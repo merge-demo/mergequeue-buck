@@ -6444,7 +6444,7 @@ graduates
 gregorian 1
 grandeeship
 geneses
-gallivanted
+gallivanted 1
 gouger 1
 guineapig
 golden
