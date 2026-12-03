@@ -9031,7 +9031,7 @@ biophagism
 biophilous 1
 biophysic
 biophysiography 1
-balibuntal
+balibuntal 1
 biophysiology
 barky
 butterier
