@@ -10360,7 +10360,7 @@ diordinal
 duplet
 disgregation 1
 dipotassic
-disassimilate
+disassimilate 1
 dioscurian
 disenfranchised
 diurons
