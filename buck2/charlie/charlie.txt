@@ -24381,7 +24381,7 @@ chrysopoetics
 candour
 cosmoramic
 coolness
-coolnesses
+coolnesses 1
 cytochemical
 cools
 cardiophrenia
