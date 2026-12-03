@@ -7718,7 +7718,7 @@ enfevered 1
 epidemiography
 elytroplastic
 epeirogeny
-equilibration
+equilibration 1
 expendability
 extrapopular
 epidemiologic
