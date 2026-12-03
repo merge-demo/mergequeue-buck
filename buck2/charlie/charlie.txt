@@ -94,7 +94,7 @@ cabby
 cabbie
 crenelate
 cabbies
-cabble
+cabble 1
 cabbled
 cabbler
 chars
