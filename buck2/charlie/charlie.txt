@@ -1441,7 +1441,7 @@ calypters
 confect
 cymes
 calyptoblastea 1
-chapiters
+chapiters 1
 calyptoblastic
 criticize
 calyptorhynchus
