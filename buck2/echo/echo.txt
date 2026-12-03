@@ -10788,7 +10788,7 @@ encrinus
 electrogilding
 exflagellate
 endosporic 1
-eumycete
+eumycete 1
 eulogiums
 elaborating
 emoting
