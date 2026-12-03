@@ -5821,7 +5821,7 @@ categories
 cardiazol
 cestodaria
 cannabins
-crinose
+crinose 1
 currish
 categorise
 categorised
