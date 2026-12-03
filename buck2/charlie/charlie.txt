@@ -2501,7 +2501,7 @@ candidates
 candidatures
 candide
 chausse
-churls
+churls 1
 candidiasis
 candidness
 candidnesses
