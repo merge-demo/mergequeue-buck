@@ -1455,7 +1455,7 @@ fantasie
 filago
 fireside
 faubourgs 1
-focussing
+focussing 1
 fistulose
 featly
 faulds
