@@ -3116,7 +3116,7 @@ basecourt
 betokener 1
 boosting
 boneset
-baselevel
+baselevel 1
 biradiate
 bismarck
 bustards 1
