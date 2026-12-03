@@ -573,7 +573,7 @@ folklorism
 forjudger
 falloff
 flamier 1
-fdubs
+fdubs 1
 frequentative
 frappe
 feeblish
