@@ -3529,7 +3529,7 @@ avestan
 addressers 1
 anilities
 allesthesia
-amphirhina
+amphirhina 1
 assignment
 anhydrization
 anybodyd
