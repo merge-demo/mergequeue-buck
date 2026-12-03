@@ -5053,7 +5053,7 @@ flaperon
 flippantly
 flappable 1
 frankalmoin
-flappet
+flappet 1
 fermions
 figlike
 fishline
