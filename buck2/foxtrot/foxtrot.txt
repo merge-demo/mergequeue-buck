@@ -2144,7 +2144,7 @@ finfoots
 fumette 1
 fameful
 famously
-fires
+fires 1
 fornical
 foliature 1
 fitch
