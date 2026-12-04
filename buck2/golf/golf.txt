@@ -1928,7 +1928,7 @@ gastromycosis
 geal
 garnetwork 1
 garnet
-gynecocratic
+gynecocratic 1
 gnomesque
 gravewards
 guideship
