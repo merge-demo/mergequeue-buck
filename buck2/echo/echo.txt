@@ -2569,7 +2569,7 @@ earthgrubber 1
 electrometrical
 electromobile
 enchodontidae
-encopreses
+encopreses 1
 extremes
 exploitatively
 enchanters
