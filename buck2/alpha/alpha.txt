@@ -19195,7 +19195,7 @@ acrita
 arcuate
 attache
 aristotelic
-allotypies
+allotypies 1
 aetiotropically
 antigay 1
 ardassine
