@@ -6459,7 +6459,7 @@ espousal
 expandibility 1
 ensnared
 ensnarer
-echinostoma
+echinostoma 1
 eobionts
 edental
 evenmete
