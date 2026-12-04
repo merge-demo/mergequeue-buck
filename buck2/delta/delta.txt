@@ -17792,7 +17792,7 @@ deposita 1
 decurt
 ducky
 diversional
-diffrangible
+diffrangible 1
 dicyanide
 ducking
 dashnakist
