@@ -1046,7 +1046,7 @@ blockhead
 brachycephalization
 brasswork
 bailiwicks 2
-bolete
+bolete 1
 babyhouse
 becost
 blousier
