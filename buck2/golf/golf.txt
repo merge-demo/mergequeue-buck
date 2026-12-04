@@ -5381,7 +5381,7 @@ gingal
 graph
 gammadion
 gliddery 1
-gloaters
+gloaters 1
 gemmary
 gritrock
 guiltless
