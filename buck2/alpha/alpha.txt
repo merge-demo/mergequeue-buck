@@ -24598,7 +24598,7 @@ actinophryan
 avalanche
 azosulphine
 apotheosize
-amantadine
+amantadine 1
 associateship 1
 avalanches
 acrologic
