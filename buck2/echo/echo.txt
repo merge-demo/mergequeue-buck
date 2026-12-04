@@ -12953,7 +12953,7 @@ ecologist
 entotic
 epitonion 1
 empurple
-enchafe
+enchafe 1
 enhardy
 examines
 erythrol
