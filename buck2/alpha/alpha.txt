@@ -2704,7 +2704,7 @@ appalachian
 acryl
 alco 1
 acrylates
-adjument
+adjument 1
 anthodia
 autotoxicosis
 acrylics
