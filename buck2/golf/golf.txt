@@ -4465,7 +4465,7 @@ gip
 gpd
 gleba
 gladiatorship
-galloman 1
+galloman 2
 gaultherine
 gipon 1
 gaetulan
