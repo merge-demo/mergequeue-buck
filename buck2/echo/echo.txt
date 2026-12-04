@@ -716,7 +716,7 @@ equalable
 expressionable
 epiglottic
 embraciveg 1
-eosinate
+eosinate 1
 enneaspermous
 enabler
 economise
