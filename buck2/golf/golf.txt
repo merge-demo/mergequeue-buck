@@ -10717,7 +10717,7 @@ gushily
 gaumless 1
 grate
 gearwheel
-glyoxim
+glyoxim 1
 grumping
 gubernatorial
 gunnung
