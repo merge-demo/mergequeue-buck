@@ -2474,7 +2474,7 @@ eches
 ethanol
 electrogalvanization
 equivalence
-electrogenic 1
+electrogenic 2
 electrogild
 eudemonia
 exhilarates
