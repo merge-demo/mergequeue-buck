@@ -17219,7 +17219,7 @@ basined 1
 beachcomber
 banditism
 boucles
-bebannered
+bebannered 1
 bullweed
 brulyie
 bromindigo
