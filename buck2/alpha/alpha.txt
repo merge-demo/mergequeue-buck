@@ -4423,7 +4423,7 @@ acerbitude
 adulticidal
 adulticide
 aberdavine
-adumbrated
+adumbrated 1
 antirevisionist
 awonder 1
 abductores
