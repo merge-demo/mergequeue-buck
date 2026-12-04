@@ -698,7 +698,7 @@ dibromid
 dashing
 delinquently 1
 dusio
-dolefish
+dolefish 1
 drynesses
 danaine
 danaite
