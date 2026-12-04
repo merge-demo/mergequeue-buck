@@ -12789,7 +12789,7 @@ bookworm
 bookwright
 booleans
 booleys 1
-bardy
+bardy 1
 booly
 backhanding
 betatters
