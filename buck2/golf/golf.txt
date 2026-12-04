@@ -10670,7 +10670,7 @@ gelatinobromide
 gurl 1
 geocentricism
 glyceryl
-grove
+grove 1
 glyphographic
 generalty 1
 glycerols
