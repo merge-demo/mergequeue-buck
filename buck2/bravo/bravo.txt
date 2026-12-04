@@ -12890,7 +12890,7 @@ boost
 bromizes 1
 bruin
 biblicolegal
-babassus
+babassus 1
 burdenable
 birle
 bungmaker
