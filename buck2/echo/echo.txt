@@ -10578,7 +10578,7 @@ enthusing
 entomophily 1
 exhibitory
 epiclidal
-esprits
+esprits 1
 elpidite
 euphroes
 enteria 1
