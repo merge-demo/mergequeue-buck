@@ -2707,7 +2707,7 @@ elaeopten
 electrothermal 1
 ephippial
 emulsoidal 1
-exteriorise
+exteriorise 1
 essed
 ericolin
 elderwort 1
