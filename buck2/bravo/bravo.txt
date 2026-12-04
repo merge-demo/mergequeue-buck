@@ -16832,7 +16832,7 @@ bourgeoises
 branchiostege
 backings
 breastrail
-balimbing
+balimbing 1
 bissextile 1
 bohemians
 brachyprism
