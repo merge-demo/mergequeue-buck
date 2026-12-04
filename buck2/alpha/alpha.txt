@@ -14495,7 +14495,7 @@ animadverts
 addictiveness 1
 affrontedly
 anthropogeographical
-anthropoglot
+anthropoglot 1
 anthospermum
 anoplotheroid
 anthropography
