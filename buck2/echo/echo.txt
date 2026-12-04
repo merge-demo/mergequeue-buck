@@ -3437,7 +3437,7 @@ ennuyant
 ecalcavate
 errand
 exolete 1
-exemplar
+exemplar 1
 ecliptic
 embatholithic
 enfiladed
