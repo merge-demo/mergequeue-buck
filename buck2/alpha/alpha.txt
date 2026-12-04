@@ -8529,7 +8529,7 @@ aerograms
 alkin
 antioxygenating
 avarish
-anthologize
+anthologize 1
 alkyne
 alkitran
 argufy
