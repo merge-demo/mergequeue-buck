@@ -18280,7 +18280,7 @@ animaters
 arabitol 1
 anticoagulants
 appeaser
-amorphinism
+amorphinism 1
 anacatharsis
 avails
 arabophil
