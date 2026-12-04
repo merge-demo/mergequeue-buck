@@ -1406,7 +1406,7 @@ gearshift 1
 gcd
 gangplow
 grundyite
-galvanopsychic
+galvanopsychic 1
 gipsying
 guilloche
 genitals
