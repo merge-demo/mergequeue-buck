@@ -4018,7 +4018,7 @@ gilbertian 1
 girlishness
 guttula 1
 gildable
-gentrification
+gentrification 1
 gesticulated
 grotzen
 gymnanthous
