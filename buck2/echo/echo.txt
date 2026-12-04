@@ -12034,7 +12034,7 @@ exclusivity
 effluents 1
 excogitated
 emigrator
-excogitator
+excogitator 1
 extraembryonic
 enquere
 excommunication
