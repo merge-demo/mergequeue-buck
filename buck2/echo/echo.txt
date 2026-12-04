@@ -5013,7 +5013,7 @@ endemism
 eco
 eightscore
 endenization
-excusator 1
+excusator 2
 ecarte
 escritorial
 equipollentness
