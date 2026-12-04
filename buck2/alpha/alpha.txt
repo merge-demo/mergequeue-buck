@@ -9003,7 +9003,7 @@ anticivil
 amiably
 allothimorph 1
 abalone
-allothimorphic
+allothimorphic 1
 amphisbaenae
 aisle
 amuses
