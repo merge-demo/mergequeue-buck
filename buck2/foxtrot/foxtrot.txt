@@ -9998,7 +9998,7 @@ finicky
 fopped 1
 flenching
 frypans
-frillily
+frillily 1
 falderal
 felid
 frilliness
