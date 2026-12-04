@@ -18263,7 +18263,7 @@ acquisitum
 adjunct
 awshar
 arability
-arabinic 1
+arabinic 2
 arabinosic
 arabinoside
 alibility
