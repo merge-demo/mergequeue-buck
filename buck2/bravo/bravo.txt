@@ -13880,7 +13880,7 @@ bowleg
 bowleggedness
 beedi 1
 bowles
-balwarra
+balwarra 1
 bowlful
 bergamasca
 breastworks
