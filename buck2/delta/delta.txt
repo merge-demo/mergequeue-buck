@@ -7516,7 +7516,7 @@ deuteranomaly
 deuteranope 1
 deuterate
 deuteration
-denucleate
+denucleate 1
 demarcator
 desulfurized 1
 digitalizing
