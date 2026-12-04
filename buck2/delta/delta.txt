@@ -17724,7 +17724,7 @@ diene
 discoloredness
 discriminateness
 derivate
-debugs
+debugs 1
 dubiousness
 deportees
 delegative
