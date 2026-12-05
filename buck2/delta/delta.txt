@@ -1334,7 +1334,7 @@ draconism 1
 dauke
 dorsigerous
 disorder
-dault
+dault 1
 docetic 1
 dysteleologically
 departure
