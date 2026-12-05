@@ -13608,7 +13608,7 @@ atiptoe
 amebic
 annunciations
 asininity 1
-ansated
+ansated 1
 airliner
 appendixes
 aglet
