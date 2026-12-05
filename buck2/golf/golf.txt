@@ -7489,7 +7489,7 @@ gymnotidae
 gordon
 gerful
 globulousness
-geostrategic
+geostrategic 1
 gaet 1
 galilean
 gelatinizable
