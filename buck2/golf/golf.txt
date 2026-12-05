@@ -609,7 +609,7 @@ guaranian
 glockenspiels 1
 glossopalatine
 grieben 1
-guineas
+guineas 1
 gorgoniacea
 ghostweed
 graveside
