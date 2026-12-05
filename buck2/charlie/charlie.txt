@@ -17615,7 +17615,7 @@ counterresolution
 calabashes
 cardiodysneuria
 cavilingness 1
-columelliform
+columelliform 1
 catamite
 coxofemoral
 coccosteid
