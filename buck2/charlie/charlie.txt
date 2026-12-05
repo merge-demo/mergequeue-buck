@@ -10655,7 +10655,7 @@ calcaemia
 chime
 chimer
 chimeral 1
-chanteys
+chanteys 1
 chimeric
 coptic
 calci
