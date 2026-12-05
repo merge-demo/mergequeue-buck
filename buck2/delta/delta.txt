@@ -675,7 +675,7 @@ dudgeons
 dodecastylar
 donnard 1
 depermed
-dampness
+dampness 1
 dextrosuria
 diacetylene
 despairs
