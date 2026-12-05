@@ -403,7 +403,7 @@ fairishly
 fister
 fronde
 farcy
-ficoes
+ficoes 1
 frislet 1
 faq
 fibber
