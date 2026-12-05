@@ -24471,7 +24471,7 @@ copps
 coelogyne
 candles
 chlorosis
-copa
+copa 1
 copable
 carrs
 carphophis
