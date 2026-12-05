@@ -5859,7 +5859,7 @@ glucate 1
 gorevan
 gibelite
 gastrostomies
-glucinums
+glucinums 1
 gangflower 1
 giggle
 glucocorticoid
