@@ -1480,7 +1480,7 @@ greta 1
 gasolier
 ghostology
 granolith
-gaseousness
+gaseousness 1
 girllike
 grotesque
 garner
