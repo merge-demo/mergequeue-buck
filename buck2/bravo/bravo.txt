@@ -1936,7 +1936,7 @@ baahling
 beeway
 beworms
 bacteriophage
-bandwidth
+bandwidth 1
 bandworm
 blunderers
 boogiewoogie
