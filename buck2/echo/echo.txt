@@ -9234,7 +9234,7 @@ entrant 1
 extirpate 1
 epizzoa
 eloquential
-educationalist
+educationalist 1
 extrapleural
 extrapolative
 element
