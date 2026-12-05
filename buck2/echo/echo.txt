@@ -10583,7 +10583,7 @@ elpidite
 euphroes
 enteria 1
 escallops
-eocarboniferous
+eocarboniferous 1
 elixation
 earthiness
 expectance
