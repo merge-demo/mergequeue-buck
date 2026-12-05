@@ -1171,7 +1171,7 @@ fascine
 ferreous
 fishmeals 1
 furring
-fascintatingly
+fascintatingly 1
 flavopurpurin
 forcer
 filicineae
