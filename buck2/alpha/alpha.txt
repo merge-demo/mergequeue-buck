@@ -1011,7 +1011,7 @@ aquitanian
 affluxes
 abstractitious
 abstractive 1
-athenianly
+athenianly 1
 antimethodic
 anablepses
 amyloidal
