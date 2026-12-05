@@ -13878,7 +13878,7 @@ clavatin
 cyclodiolefin
 cautionings
 cautivo 1
-cinnamodendron
+cinnamodendron 1
 chondroclast
 cusconin
 cinnamol
