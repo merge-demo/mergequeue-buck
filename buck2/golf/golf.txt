@@ -5675,7 +5675,7 @@ gant
 gothites 1
 grizzler
 grenat
-gaucie
+gaucie 1
 gaultheria
 galvanographic
 glandulous
