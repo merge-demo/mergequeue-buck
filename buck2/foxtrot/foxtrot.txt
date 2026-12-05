@@ -6383,7 +6383,7 @@ fluvio
 fluoresceine
 factionism 1
 fragrantness
-floreal
+floreal 1
 funiliform
 finick
 fetichic
