@@ -13016,7 +13016,7 @@ efflate 1
 expedience
 engrossment
 exotropism
-elopement
+elopement 1
 epopee
 endochondral
 espiegle
