@@ -12965,7 +12965,7 @@ axine
 angula
 aldus
 angular
-angularia
+angularia 1
 assistors
 angularities
 analgesist
