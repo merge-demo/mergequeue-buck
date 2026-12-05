@@ -14991,7 +14991,7 @@ defogs
 dogdoms
 deprogram
 dissolving
-dogear
+dogear 1
 dogears
 drumly
 dogedom
