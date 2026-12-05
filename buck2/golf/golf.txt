@@ -393,7 +393,7 @@ gains
 goys
 glassiest 1
 goalposts
-gilsonite
+gilsonite 1
 gorgon
 geostrategy
 germinogony
