@@ -19768,7 +19768,7 @@ combusts
 captained 1
 combwise
 catapulting
-centurion
+centurion 1
 castlewards
 ceraunics
 creatines
