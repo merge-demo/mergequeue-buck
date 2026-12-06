@@ -30396,7 +30396,7 @@ caserio
 crustade
 charted
 cresotinic
-crustalogy
+crustalogy 1
 crustalogical
 crustalogist
 cyrenaic
