@@ -10494,7 +10494,7 @@ galangals
 gumweeds
 geerah
 gramenite 1
-gregal
+gregal 1
 genizero
 geyserite
 gaggers
