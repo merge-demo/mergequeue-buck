@@ -7515,7 +7515,7 @@ dehgan
 deuteranomaly
 deuteranope 1
 deuterate
-deuteration
+deuteration 1
 denucleate
 demarcator
 desulfurized 1
