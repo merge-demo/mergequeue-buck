@@ -13256,7 +13256,7 @@ exult
 evasiveness 1
 entomological
 equiliria
-execrable
+execrable 1
 explicates
 euglenoidina
 eyewitness
