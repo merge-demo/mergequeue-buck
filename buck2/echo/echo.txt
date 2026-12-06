@@ -11182,7 +11182,7 @@ embottle
 electragist
 enviroment
 exonuclease
-endospermic
+endospermic 1
 evaluated 1
 ecumenicist
 ethereal
