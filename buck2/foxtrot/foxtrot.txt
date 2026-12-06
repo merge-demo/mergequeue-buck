@@ -405,7 +405,7 @@ fronde
 farcy
 ficoes
 frislet 1
-faq
+faq 1
 fibber
 firetrap
 frustraneous
