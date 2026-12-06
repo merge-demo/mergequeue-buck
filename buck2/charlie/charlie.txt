@@ -21492,7 +21492,7 @@ concordatory
 concorder
 concordity 1
 circline
-centumvir
+centumvir 1
 cemetary
 cluster
 concorporate
