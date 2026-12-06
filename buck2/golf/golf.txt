@@ -4845,7 +4845,7 @@ glaciology 1
 glaciomarine
 guideway
 gypaetus
-griffinism
+griffinism 1
 gynecidal
 garlicwort
 glades
