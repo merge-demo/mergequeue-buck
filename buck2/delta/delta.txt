@@ -11581,7 +11581,7 @@ disconnectedness
 diphtheroidal
 diphead
 disconnecting
-disconnection 1
+disconnection 2
 diplococcic
 disconnector
 demicannon
