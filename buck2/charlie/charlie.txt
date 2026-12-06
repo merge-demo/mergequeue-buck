@@ -16202,7 +16202,7 @@ counterreligion
 cline
 clines
 caudexes
-clinger
+clinger 1
 crankness
 crossbeak
 clingfishes
