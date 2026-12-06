@@ -11984,7 +11984,7 @@ eulogists
 enveloped
 eurylaimidae 1
 excited
-epicure
+epicure 1
 excitedly
 eulytin
 empeine
