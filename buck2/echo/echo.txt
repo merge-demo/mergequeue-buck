@@ -3775,7 +3775,7 @@ exflagellation
 eschatology
 embulk 1
 evehood
-engulfing
+engulfing 1
 embull
 embush
 examinees
