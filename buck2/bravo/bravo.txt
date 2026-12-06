@@ -14687,7 +14687,7 @@ biographically
 brassicaceae 1
 backworm
 brassiere
-brassieres
+brassieres 1
 blackhander
 brassies
 brachiorrheuma
