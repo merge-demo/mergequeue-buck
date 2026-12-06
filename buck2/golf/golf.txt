@@ -1651,7 +1651,7 @@ grousewards
 grosgrain
 garawi 1
 gumlikeness
-geode
+geode 1
 goyish
 gastroenteroptosis
 graculus
