@@ -8087,7 +8087,7 @@ campaspe
 chimaeras
 chafeweed
 chaff
-chaffer
+chaffer 1
 cymballike
 chafferer
 cursively
