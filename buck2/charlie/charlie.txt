@@ -18432,7 +18432,7 @@ cognovit
 coude
 cognovits
 craftier
-chondromata
+chondromata 1
 conspiratorially
 cogonal
 cogovernor
