@@ -19808,7 +19808,7 @@ cassareep
 comely
 coursings
 comelier 1
-comeling
+comeling 1
 comendite
 comers
 catachresti
