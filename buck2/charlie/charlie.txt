@@ -29437,7 +29437,7 @@ citramide 1
 cremometer
 chalcanthite
 chartists
-crispness
+crispness 1
 cowwheat
 crisps
 cystogenous
