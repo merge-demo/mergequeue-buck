@@ -3038,7 +3038,7 @@ geminate
 guiding
 geomantically
 garnerage
-geoponics 1
+geoponics 2
 galvayning
 grammatical
 graspable
