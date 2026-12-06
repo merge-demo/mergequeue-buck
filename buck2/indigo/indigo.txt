@@ -64,7 +64,7 @@ iabfg
 iabfyqc
 iabge 1
 iabh
-iabhft
+iabhft 1
 iabhwtckqicrdcp
 iabi
 iabiqp
