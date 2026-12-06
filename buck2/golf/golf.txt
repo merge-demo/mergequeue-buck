@@ -10715,7 +10715,7 @@ gerbera
 germinated
 gushily
 gaumless 1
-grate
+grate 1
 gearwheel
 glyoxim
 grumping
