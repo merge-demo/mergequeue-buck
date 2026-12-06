@@ -4543,7 +4543,7 @@ discriminant
 dottled
 dukhobor 1
 dynastically
-demilawyer
+demilawyer 1
 diwans
 demilitarisation
 demilitarised
