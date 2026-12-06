@@ -5709,7 +5709,7 @@ gomavel
 glossies
 glossiest
 gybed
-glossinas
+glossinas 1
 gertrude 1
 glowbard
 gurneyite
