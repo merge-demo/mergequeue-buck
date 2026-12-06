@@ -205,7 +205,7 @@ goslings
 gomashta 1
 greyest
 gaius
-glug
+glug 1
 gambiers
 gentleness
 graphing
