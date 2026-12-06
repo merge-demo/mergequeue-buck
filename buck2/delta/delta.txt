@@ -65,7 +65,7 @@ dacryosyrinx
 deglamorized
 down
 demonological 1
-dactylar
+dactylar 1
 doggerelizer
 dactylically
 disputants
