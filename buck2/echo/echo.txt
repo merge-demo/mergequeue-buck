@@ -13927,7 +13927,7 @@ encapsulates 1
 evincingly
 extranational
 erective
-endomysial
+endomysial 1
 endorhinitis
 extraneous
 extraneousness
