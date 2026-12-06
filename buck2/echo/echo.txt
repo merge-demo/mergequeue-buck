@@ -2751,7 +2751,7 @@ egos
 enditing
 erythrocyte 1
 evangelary
-elegy
+elegy 1
 emblematicize
 elegiacally
 eighthly 1
