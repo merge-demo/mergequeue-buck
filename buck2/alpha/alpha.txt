@@ -14187,7 +14187,7 @@ aeromechanical
 abasedness
 anterethic
 ancor
-alismoid
+alismoid 1
 alexiterical
 antergic 1
 aspic
