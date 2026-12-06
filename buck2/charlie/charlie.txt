@@ -22220,7 +22220,7 @@ congeneric
 congenerical 1
 carkingly
 cynthian
-congenerous
+congenerous 1
 congeners
 coeffluent
 congenial
