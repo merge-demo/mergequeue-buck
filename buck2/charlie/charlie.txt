@@ -9742,7 +9742,7 @@ chekan
 connatal
 cheke 1
 cheken
-chekhov
+chekhov 1
 composal
 colourable
 chekist
