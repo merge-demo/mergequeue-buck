@@ -696,7 +696,7 @@ dylan
 danagla
 dibromid
 dashing
-delinquently 1
+delinquently 2
 dusio
 dolefish
 drynesses
