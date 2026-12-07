@@ -3052,7 +3052,7 @@ formolite
 federalists 1
 franchising
 forficiform
-fetichize
+fetichize 1
 forceput
 fibred
 fibrefill
