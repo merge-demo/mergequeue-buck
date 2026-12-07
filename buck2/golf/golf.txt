@@ -2475,7 +2475,7 @@ gimble
 gonopodial
 gemmology 1
 globality
-gnathidium
+gnathidium 1
 glabrate
 girt
 gillflirt
