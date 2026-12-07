@@ -5591,7 +5591,7 @@ gripless 1
 geochemist
 geophysical
 gefilte
-gownlet
+gownlet 1
 glottogonist
 gervais
 gurges
