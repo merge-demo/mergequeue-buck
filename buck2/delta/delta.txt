@@ -632,7 +632,7 @@ dryadic
 dollier
 dacryopyosis
 declassed 1
-damnedest
+damnedest 1
 derbukka
 dioptoscopy
 decoyman
