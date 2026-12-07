@@ -9682,7 +9682,7 @@ busking
 balanoglossus 1
 barway
 beringed
-bismutosphaerite
+bismutosphaerite 1
 bisnaga
 bispinose
 bispinous
