@@ -51,7 +51,7 @@ glaucolite
 guemal
 geometrine
 gelatinousness 1
-glucosidic
+glucosidic 1
 goofball
 gatherum
 gibbon
