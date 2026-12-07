@@ -9386,7 +9386,7 @@ flector
 frenchmen
 faffy 1
 footgears
-firkins
+firkins 1
 flatways
 fecal
 fileted
