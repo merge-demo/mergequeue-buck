@@ -4027,7 +4027,7 @@ eyeblack
 endometritis 1
 expresser 1
 elucidations
-emphysema
+emphysema 1
 endobronchitis
 emphyteutic
 emolumentary
