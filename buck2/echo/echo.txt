@@ -5492,7 +5492,7 @@ entranced
 elding
 energeticness 1
 epacrid
-estimatingly
+estimatingly 1
 extrasystole
 exospheres 1
 eigenstate
