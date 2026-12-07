@@ -229,7 +229,7 @@ faculous 1
 firelock
 filibranch 1
 fermenting
-facultatively
+facultatively 1
 faculties
 faunistically
 fringy
