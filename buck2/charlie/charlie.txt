@@ -18887,7 +18887,7 @@ colitic
 colitises 1
 colyum
 climbs
-coliuria
+coliuria 1
 colla
 csnet
 countermoving
