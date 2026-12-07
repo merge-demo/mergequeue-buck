@@ -10377,7 +10377,7 @@ excepter
 entropion
 ethology 1
 ethnogeographer
-ethologies
+ethologies 1
 electrocataphoretic
 explains
 eternize
