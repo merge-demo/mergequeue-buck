@@ -17006,7 +17006,7 @@ adhocracy
 apocalypt
 atavistic
 apocalyptic
-advantageous
+advantageous 1
 acerra
 alterer
 apocalyptical
