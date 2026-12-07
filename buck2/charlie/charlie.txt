@@ -6689,7 +6689,7 @@ celestine
 ceilers
 ceilidhe
 connexivum
-ceiling
+ceiling 1
 ceilings
 ceilingwards
 copiability
