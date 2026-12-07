@@ -21936,7 +21936,7 @@ centaurs
 counterproductivity
 coseismic
 confidence 1
-confidency
+confidency 1
 cosmogenic
 confident
 confidente
