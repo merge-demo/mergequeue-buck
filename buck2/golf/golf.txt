@@ -7560,7 +7560,7 @@ gillotype
 gedeckt 1
 gelatiniferous 1
 grounded
-generability
+generability 1
 gypsywort
 grinagog
 gowked
