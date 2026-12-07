@@ -3051,7 +3051,7 @@ epigram
 everich
 eschalot
 exogamy 1
-epidermis
+epidermis 1
 experimentalists 1
 elaidin
 eurythmy
