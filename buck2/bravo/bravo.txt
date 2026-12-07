@@ -7503,7 +7503,7 @@ beveller
 bookbinder
 bardelle
 biathlon
-bedgery
+bedgery 1
 bevenom 1
 bever
 barleducs
