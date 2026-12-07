@@ -11767,7 +11767,7 @@ anosphrasia
 ablepharon
 anchietea
 antarctica
-analcimite
+analcimite 1
 aerophilic
 aggrieved
 aerosporin
