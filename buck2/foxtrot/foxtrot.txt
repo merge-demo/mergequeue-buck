@@ -10275,7 +10275,7 @@ frammit
 fibrinolysin 1
 fatheadedness 1
 falernian
-folkmot
+folkmot 1
 faultless
 fromenty
 fromenties
