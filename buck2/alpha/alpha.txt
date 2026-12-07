@@ -16555,7 +16555,7 @@ apagogically
 apagogue
 apay
 apayao 1
-abterminal
+abterminal 1
 apaid
 abioses
 antitrochanter
