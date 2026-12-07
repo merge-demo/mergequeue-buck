@@ -17973,7 +17973,7 @@ allothigene
 authenticate 1
 amphidesmous
 azoformic
-alternariose
+alternariose 1
 anthypophora
 aziethane
 andirine
