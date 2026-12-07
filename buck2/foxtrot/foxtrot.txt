@@ -6258,7 +6258,7 @@ flummeries 1
 fld 1
 fedoras
 flatfooting
-fearing
+fearing 1
 febronianism
 fanteague
 flota
