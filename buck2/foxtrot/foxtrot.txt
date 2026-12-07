@@ -10727,7 +10727,7 @@ forcedly
 fimbria
 fuder
 frustrating 1
-fairing
+fairing 1
 fingerless
 frustrative 1
 fohn
