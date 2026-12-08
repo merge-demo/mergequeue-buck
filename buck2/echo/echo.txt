@@ -4379,7 +4379,7 @@ esoenteritis 1
 exotically
 embrasure
 enantiomorph
-encratic
+encratic 1
 equinovarus
 electrolyzer
 encephalosclerosis
