@@ -3973,7 +3973,7 @@ elevator 1
 emotivity
 epileptology
 exorability
-epitases
+epitases 1
 empaistic
 exilarch 1
 embroglio
