@@ -634,7 +634,7 @@ flyways 1
 flagmen
 falsity
 faltboat
-flugelmen
+flugelmen 1
 faltere
 flavored
 frequenter
