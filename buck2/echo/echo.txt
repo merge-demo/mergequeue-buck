@@ -5912,7 +5912,7 @@ essayers 1
 echoer
 entocalcaneal
 euthyroid
-episcopalian
+episcopalian 1
 excessman
 expend
 enhaemospore
