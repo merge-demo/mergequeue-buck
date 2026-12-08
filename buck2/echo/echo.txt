@@ -3433,7 +3433,7 @@ edeotomy
 eucirripedia 1
 embogue
 electrophobia
-ennuyant
+ennuyant 1
 ecalcavate
 errand
 exolete 1
