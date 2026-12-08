@@ -1342,7 +1342,7 @@ brayed 1
 butterbump
 betwixen
 balconies
-breeziness
+breeziness 1
 bacule
 baldachin
 bristliest
