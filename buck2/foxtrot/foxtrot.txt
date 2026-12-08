@@ -3976,7 +3976,7 @@ footsteps
 founders
 focalise 1
 forfends
-fingerer
+fingerer 1
 flaunch
 fingerers
 feed
