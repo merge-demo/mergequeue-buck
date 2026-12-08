@@ -15322,7 +15322,7 @@ antihierarchism
 aitis
 assignations
 amortise 1
-anelectrotonic
+anelectrotonic 1
 antihygienically
 aircraftswomen
 antihypnotically
