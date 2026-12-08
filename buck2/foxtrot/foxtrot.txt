@@ -10282,7 +10282,7 @@ fromenties
 fogyishness
 fluorated
 floscularian
-faquirs
+faquirs 1
 flandowser 1
 fitten
 finary
