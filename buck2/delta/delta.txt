@@ -5942,7 +5942,7 @@ defeatee 1
 depreter
 depriment
 deprint
-depriorize
+depriorize 1
 disorderedness
 deprivable
 degrader
