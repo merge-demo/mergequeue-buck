@@ -9619,7 +9619,7 @@ feeders 1
 falcata
 ferias
 fortalice
-finalities
+finalities 1
 flukier
 foamer
 frons
