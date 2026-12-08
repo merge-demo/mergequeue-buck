@@ -1791,7 +1791,7 @@ flutina
 flaunts
 foredoes
 flannelet 1
-featherwing
+featherwing 1
 featherwise
 fjorded
 femcee
