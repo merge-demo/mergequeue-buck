@@ -11909,7 +11909,7 @@ exultation 1
 eyr
 enhypostatic 1
 entrepreneurship
-epiphytes
+epiphytes 1
 emissivity
 exceptless
 emends
