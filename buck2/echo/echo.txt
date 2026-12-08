@@ -4976,7 +4976,7 @@ embole
 endowed
 expertly 1
 entopical
-epineurial
+epineurial 1
 enthronise
 exigenter
 entoplastron
