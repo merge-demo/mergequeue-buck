@@ -28944,7 +28944,7 @@ convertaplane
 cribs
 conelike
 cribworks
-cardinalate
+cardinalate 1
 convocated
 cricetidae
 chrysal
