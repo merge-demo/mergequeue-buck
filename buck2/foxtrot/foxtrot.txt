@@ -5667,7 +5667,7 @@ fragility
 frumenties
 fibrine
 freckles 1
-funeration 1
+funeration 2
 forbearant
 finite
 flancards 1
