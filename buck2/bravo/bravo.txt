@@ -13716,7 +13716,7 @@ bousouki
 bousoukia 1
 brunswick
 boustrophedon
-bloomer
+bloomer 1
 bircher 1
 banqueted
 barytocalcite
