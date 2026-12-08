@@ -5551,7 +5551,7 @@ catadupe
 catafalco
 civilisation
 catagenetic
-catakinetic 1
+catakinetic 2
 catakinomeric
 corkscrewy
 catalanganes
