@@ -17289,7 +17289,7 @@ aposiopesis
 aposiopetic
 americanize
 arbalest
-acataposis
+acataposis 1
 ayins
 apositia
 antisensuality
