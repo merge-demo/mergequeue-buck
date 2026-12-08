@@ -11631,7 +11631,7 @@ aright
 anacolutha
 anacoluthic
 anacoluthon
-amanita
+amanita 1
 autodialled
 assafoetida
 anabrotic
