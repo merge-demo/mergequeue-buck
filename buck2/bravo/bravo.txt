@@ -14318,7 +14318,7 @@ biznaga
 boatowner
 blubbing
 barefit 1
-brahmachari
+brahmachari 1
 blacklist
 brahmana
 balloonful 1
