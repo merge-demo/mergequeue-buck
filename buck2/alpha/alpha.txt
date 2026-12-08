@@ -2192,7 +2192,7 @@ aethereal
 antecabinet
 aphotaxis
 alleviation
-achrodextrinase
+achrodextrinase 1
 anticentralism
 achroglobin
 achroiocythaemia
