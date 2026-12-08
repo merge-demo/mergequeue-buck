@@ -23598,7 +23598,7 @@ antignostic
 arcsin
 altimetry 1
 aunthood
-arawakan
+arawakan 1
 antitraditionally
 analogise
 auntie
