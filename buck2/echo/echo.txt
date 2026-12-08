@@ -12534,7 +12534,7 @@ exoskeleton
 exist
 existed
 elucidating
-esne 1
+esne 2
 enumerably
 excoecaria
 existentialist
