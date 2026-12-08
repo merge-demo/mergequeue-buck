@@ -10466,7 +10466,7 @@ fantast
 forewarns
 fluffs 1
 fidged
-frostfish
+frostfish 1
 forcite
 frostbitten
 frosty
