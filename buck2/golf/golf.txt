@@ -2895,7 +2895,7 @@ gedunk
 geobotanic
 gustation
 gradualism 2
-gumpheon
+gumpheon 1
 gomlah
 globulite 1
 gaincope
