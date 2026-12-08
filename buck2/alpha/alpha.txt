@@ -4255,7 +4255,7 @@ aesculapius
 annoyful
 akhlame 1
 alumen
-abime
+abime 1
 abaka
 anencephaly
 atavism
