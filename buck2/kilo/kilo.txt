@@ -9035,7 +9035,7 @@ komotv 1
 kompnralyr
 komqa
 komr
-komrv
+komrv 1
 komrwuntauo
 komsihbxsi
 komsni
