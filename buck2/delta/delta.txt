@@ -397,7 +397,7 @@ dehydrogenization
 dainchas 1
 daynet
 dihalid
-dainteous
+dainteous 1
 dainty
 decentralise
 decoder
