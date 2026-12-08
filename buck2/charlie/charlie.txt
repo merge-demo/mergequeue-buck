@@ -6982,7 +6982,7 @@ capablest
 colubrid
 cenomanian
 calciphobic
-cenosity
+cenosity 1
 championless
 cenotaphy
 contorsive
