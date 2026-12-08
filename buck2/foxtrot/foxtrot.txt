@@ -4847,7 +4847,7 @@ fodder
 foliums
 froebelism
 footfall 1
-fustigate
+fustigate 1
 floor
 fickleness
 fooless
