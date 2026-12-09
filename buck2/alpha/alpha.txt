@@ -25142,7 +25142,7 @@ angiomyoma
 antiduke
 antritis
 anathemas
-apertum
+apertum 1
 axiomatizes
 alums
 advocatrice
