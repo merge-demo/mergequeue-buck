@@ -11943,7 +11943,7 @@ exalter
 exocataphoria
 ese 1
 exairesis
-esthesis
+esthesis 1
 endemic
 electrooptical
 ensampler
