@@ -27123,7 +27123,7 @@ crustal
 concurringly
 cemental
 countersign
-crimsons
+crimsons 1
 calfbound
 cupful
 countersigning
