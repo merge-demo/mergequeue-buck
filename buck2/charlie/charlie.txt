@@ -5904,7 +5904,7 @@ constructable
 chivy 1
 catfacing
 catfall
-catfalls
+catfalls 1
 catfight 1
 creeled
 catfish
