@@ -10519,7 +10519,7 @@ garn
 goblinry
 gundie
 graspingness
-galipots 1
+galipots 2
 goladar
 girl
 geometrina
