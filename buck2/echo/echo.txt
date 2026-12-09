@@ -8167,7 +8167,7 @@ extrapolated
 endobatholithic
 ephippium
 entrepas 1
-engyscope
+engyscope 1
 episcopization
 enlighteners
 ecospecies
