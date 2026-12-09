@@ -13025,7 +13025,7 @@ disruptability
 dithecous
 dispeed
 dispark
-declarer
+declarer 1
 discommoning
 diplosphenal
 dwang
