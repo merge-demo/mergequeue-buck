@@ -13336,7 +13336,7 @@ diluvion
 delightless 1
 dodecaphonist
 deflators
-disputatiously
+disputatiously 1
 disputatiousness
 dishorse
 disputator
