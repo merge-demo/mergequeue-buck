@@ -361,7 +361,7 @@ gunsmith
 goniometrical
 guyer 1
 galoped
-galactosis
+galactosis 1
 grimsire
 gastrodynia
 gauric
