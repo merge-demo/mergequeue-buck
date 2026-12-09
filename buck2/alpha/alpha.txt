@@ -20669,7 +20669,7 @@ arthrozoa
 amaine
 atlaslike
 annunciates
-afflicts
+afflicts 1
 artiad
 artichoke
 acidimetrical
