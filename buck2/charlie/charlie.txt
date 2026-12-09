@@ -3918,7 +3918,7 @@ cair 1
 carboxylation
 colonialised
 ccm
-carboxylic
+carboxylic 1
 carboxyls
 carbromal
 carbuncle
