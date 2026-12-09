@@ -9961,7 +9961,7 @@ greably
 gritless 1
 guarrau
 gogglers
-glegness
+glegness 1
 glyptic
 googols
 gipsyfy
