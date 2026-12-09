@@ -11277,7 +11277,7 @@ ceresin
 chlormethane
 chrysidella
 chloroacetone
-childe
+childe 1
 conservation
 chloroamide
 chloroamine
