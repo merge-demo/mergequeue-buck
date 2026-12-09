@@ -3682,7 +3682,7 @@ brigantinebrigantines
 basiophthalmite
 baste
 bucketful 1
-bally
+bally 1
 belfather
 batteaux
 bonnering
