@@ -10559,7 +10559,7 @@ bermudians 1
 bezoardic
 bespeech
 baptisteries
-bullheaded
+bullheaded 1
 blatiform
 biotelemetric
 biffies
