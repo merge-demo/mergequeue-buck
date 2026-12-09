@@ -21865,7 +21865,7 @@ confederate
 contrastedly
 confederater 1
 complimentary
-chirognostic
+chirognostic 1
 counties
 counterbond
 cheddars
