@@ -12274,7 +12274,7 @@ els 1
 elegises
 everduring
 exemplarism
-exempli
+exempli 1
 endotoxin
 embodier
 evocatrix
