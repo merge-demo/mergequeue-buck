@@ -2054,7 +2054,7 @@ gantry
 gazzetta
 gutterize
 gavels
-gavia 1
+gavia 2
 geminiform
 gio
 grapheme
