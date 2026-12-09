@@ -23904,7 +23904,7 @@ crippledom
 contused
 castlery
 casinos 1
-contuses
+contuses 1
 contusion
 choirwise
 contusioned
