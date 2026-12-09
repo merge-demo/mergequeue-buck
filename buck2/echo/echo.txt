@@ -10674,7 +10674,7 @@ entwine 1
 excitory
 endocytosis
 estragon
-easternism
+easternism 1
 eugenically
 eugenie
 eugenism
