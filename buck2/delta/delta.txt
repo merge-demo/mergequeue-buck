@@ -11584,7 +11584,7 @@ disconnecting
 disconnection 1
 diplococcic
 disconnector
-demicannon
+demicannon 1
 denotable
 dollarfish
 devillike
