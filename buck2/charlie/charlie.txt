@@ -25592,7 +25592,7 @@ corporateness
 corporationer
 corporationism 1
 countergift
-coituses
+coituses 1
 chasable
 corporations
 calquing
