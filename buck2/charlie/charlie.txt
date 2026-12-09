@@ -15041,7 +15041,7 @@ comptly
 civilizers
 coheritage
 carney 1
-coenobitism
+coenobitism 1
 civilness
 crowing
 civism
