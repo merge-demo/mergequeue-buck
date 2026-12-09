@@ -2614,7 +2614,7 @@ canelo 1
 chittak
 craftswoman
 carbylamine
-caneology
+caneology 1
 canephora
 canephorae
 canephore
