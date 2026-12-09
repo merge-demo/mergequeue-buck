@@ -2924,7 +2924,7 @@ gelose
 gaylussite
 gobiiformes 1
 gwiniad
-glitter 1
+glitter 2
 gabbled
 geocerite
 gubernation 1
