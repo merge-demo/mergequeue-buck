@@ -2580,7 +2580,7 @@ exenteration
 escapeful
 ethchlorvynol 1
 everest
-evaporator
+evaporator 1
 enhaloed
 eliasite
 embryonate
