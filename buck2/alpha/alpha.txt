@@ -8548,7 +8548,7 @@ allabuta
 antiphonal
 archaeologically
 allagite
-ailuroid
+ailuroid 1
 allagostemonous
 affettuosos
 alkaid
