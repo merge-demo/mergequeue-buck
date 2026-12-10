@@ -5268,7 +5268,7 @@ bundlings
 byssin
 bigot
 burrier
-beggary
+beggary 1
 beeriest 1
 beggaring
 bicrescentic
