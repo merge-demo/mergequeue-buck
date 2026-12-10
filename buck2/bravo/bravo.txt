@@ -17778,7 +17778,7 @@ burrgrailer
 basementless 1
 base
 braiders
-burrhead
+burrhead 1
 burrheaded
 bedcovers
 burrheadedness
