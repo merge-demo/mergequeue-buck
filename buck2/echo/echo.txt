@@ -9671,7 +9671,7 @@ enhancements
 elkhounds
 exsec
 explicability
-extortionist 1
+extortionist 2
 encounterers
 evangelicalism
 eclipsable
