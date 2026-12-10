@@ -16049,7 +16049,7 @@ diaphote
 doaty
 dopinesses
 doubters 1
-demi
+demi 1
 decorability 1
 doubtous
 doubts
