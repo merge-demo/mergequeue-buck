@@ -9841,7 +9841,7 @@ enslumber
 envyingly 1
 esterified 1
 eclipsation
-eatage
+eatage 1
 esterization
 esterize
 enterocrinin
