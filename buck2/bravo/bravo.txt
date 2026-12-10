@@ -983,7 +983,7 @@ burnous
 boat
 bayamos
 brownier
-brigand
+brigand 1
 bayano 1
 birlie
 bewitch 1
