@@ -18250,7 +18250,7 @@ colloidize
 coffeeroom
 coffees
 counterview
-continuant
+continuant 1
 coffeetime
 coffer
 corridor
