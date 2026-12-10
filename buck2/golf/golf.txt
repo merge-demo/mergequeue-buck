@@ -2499,7 +2499,7 @@ golds
 gradienter 1
 gotch
 glunches
-geyan
+geyan 1
 gastroalbuminorrhea
 gerontoxon
 gubbin
