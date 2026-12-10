@@ -11102,7 +11102,7 @@ fiendlier
 flops 1
 fervanite
 foyaite
-fundamentalists
+fundamentalists 1
 flatbread
 fastland
 formality
