@@ -6051,7 +6051,7 @@ doug
 discriminately
 dripple 1
 divorces
-devoteeism
+devoteeism 1
 deucalion
 dispends
 duplicident
