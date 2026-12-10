@@ -1071,7 +1071,7 @@ accurtation 1
 ammoniojarosite
 apparelled
 abundancy
-aluminosis
+aluminosis 1
 abundant
 anachronical
 abundantly
