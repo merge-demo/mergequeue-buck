@@ -8086,7 +8086,7 @@ epiglottidean
 epiphloeum 1
 etherize
 essoign
-emotional
+emotional 1
 exceptive
 empowerment
 equicrural
