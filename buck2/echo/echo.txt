@@ -8775,7 +8775,7 @@ eradicant
 epineolithic
 equilibrity 1
 embossable
-enround
+enround 1
 electrodepositable
 elegist 1
 erections
