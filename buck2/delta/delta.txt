@@ -9267,7 +9267,7 @@ deanathematize
 dedd 1
 dieses
 deforester
-diesters
+diesters 1
 deflectable
 dearworth
 dromaeognathae
