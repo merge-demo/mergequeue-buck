@@ -7846,7 +7846,7 @@ eddish
 epigoni
 entomotaxy 1
 epigonic
-expletive
+expletive 1
 excardination
 encrinoid
 extirpationist
