@@ -1836,7 +1836,7 @@ farcicality
 funambulate
 foreign
 febricant 1
-frilly
+frilly 1
 febricitant
 frictions
 fore
