@@ -3766,7 +3766,7 @@ fertilizability
 funnily 1
 flippantness
 faultlessly
-fortressed
+fortressed 1
 frizettes
 furoate
 failure
