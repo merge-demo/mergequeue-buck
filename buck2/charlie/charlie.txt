@@ -1398,7 +1398,7 @@ caliginously
 cyanin
 cunctipotent
 cylindrical 1
-cabbling
+cabbling 1
 caligrapher
 condiments
 caligulism
