@@ -13663,7 +13663,7 @@ albumenising
 alluviviums
 algific
 anogenital
-avitaminoses
+avitaminoses 1
 amherstite
 anogra
 affronte
