@@ -17217,7 +17217,7 @@ bullsucker
 bandman
 basined 1
 beachcomber
-banditism
+banditism 1
 boucles
 bebannered
 bullweed
