@@ -8259,7 +8259,7 @@ erucic
 enjoying
 entozoa
 epigenist
-exulcerate
+exulcerate 1
 enweave
 eleostearate
 epistlers
