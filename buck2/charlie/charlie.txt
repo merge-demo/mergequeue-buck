@@ -9041,7 +9041,7 @@ cobberer
 charm
 charmed
 camogie
-charmedly
+charmedly 1
 coax
 charmel
 cothe
