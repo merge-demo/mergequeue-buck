@@ -2119,7 +2119,7 @@ auspicial
 achillize 1
 aerobically
 affusions
-agave
+agave 1
 aptness
 anematize
 acrostolion
