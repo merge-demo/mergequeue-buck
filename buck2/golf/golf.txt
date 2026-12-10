@@ -10569,7 +10569,7 @@ gesneraceae
 gyneocracy
 gallivanter 1
 grasset
-gunmetal
+gunmetal 1
 grecoue
 giftedly
 gurmukhi
