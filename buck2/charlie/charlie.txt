@@ -19359,7 +19359,7 @@ chagrin
 chorioretinitis 1
 coloradoite
 connectionism
-captainships
+captainships 1
 cherubin
 consecrating
 colorant
