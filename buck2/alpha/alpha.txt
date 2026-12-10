@@ -6565,7 +6565,7 @@ appleringy
 aider
 antiaggressive 1
 auksinu
-awk
+awk 1
 abjunctive
 aidful
 aiding
