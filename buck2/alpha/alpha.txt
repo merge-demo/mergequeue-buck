@@ -23171,7 +23171,7 @@ aventre
 attentive 1
 antifundamentalism
 abiding
-altared
+altared 1
 attenuable
 automanipulative
 attenuator
