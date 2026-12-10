@@ -17120,7 +17120,7 @@ bifold
 beseeming
 bullfighters
 beglare
-burliness 1
+burliness 2
 brimfully
 bullfinches
 bullflower
