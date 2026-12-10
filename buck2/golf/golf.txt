@@ -7526,7 +7526,7 @@ governed
 gotten
 graecizing
 governesses
-galvanotonic
+galvanotonic 1
 greathead 1
 guideless
 gatelike
