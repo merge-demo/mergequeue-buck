@@ -19584,7 +19584,7 @@ acyls
 aryanism
 askari 1
 arianist
-arianistic
+arianistic 1
 ampullaceous
 alas
 affirmer
