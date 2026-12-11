@@ -2048,7 +2048,7 @@ degamis
 dentatocrenate
 dayward
 decahedrons
-dominical
+dominical 1
 decahydronaphthalene 1
 dramaturge
 desiatin
