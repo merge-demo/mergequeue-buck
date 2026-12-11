@@ -14045,7 +14045,7 @@ eidolons
 excandescency 1
 embellishments
 extrathermodynamic
-equationism
+equationism 1
 emes
 excitonic
 enterochromaffin
