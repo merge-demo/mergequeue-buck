@@ -4419,7 +4419,7 @@ gleeted 1
 gazer
 gorget
 grandezza
-gearcases
+gearcases 1
 gongs
 grifter
 gorgoneum 1
