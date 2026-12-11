@@ -10420,7 +10420,7 @@ ensuite 1
 endemiological
 electrotheraputical
 ecblastpsis
-epileptical
+epileptical 1
 educators
 emoters
 extusion
