@@ -15161,7 +15161,7 @@ covisit
 commanderies
 claye
 clayey
-clayer
+clayer 1
 contchar
 clayier
 centetes
