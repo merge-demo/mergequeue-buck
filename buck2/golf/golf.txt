@@ -6960,7 +6960,7 @@ guiana
 gnostically
 glaziness
 gruppetto 1
-gamut
+gamut 1
 goodwillie
 gilgie
 gelatinize
