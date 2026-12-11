@@ -14193,7 +14193,7 @@ antergic 1
 aspic
 autodetector
 atlee
-amarillo
+amarillo 1
 absinthial
 anteri
 adelphogamy
