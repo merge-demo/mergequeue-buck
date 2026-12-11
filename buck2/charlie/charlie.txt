@@ -14229,7 +14229,7 @@ circumgenital
 clubhouse
 camelopardidae
 circumgestation
-circumgyrate
+circumgyrate 1
 circumgyratory
 camisado
 counterstruggle
