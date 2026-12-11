@@ -1691,7 +1691,7 @@ elaioleucite
 eyebright 1
 electrotheraputics
 extemporaneous
-eyecup
+eyecup 1
 emollescence
 experimently
 effectualize
