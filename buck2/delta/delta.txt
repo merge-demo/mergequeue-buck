@@ -15466,7 +15466,7 @@ demonstratory 1
 dope
 divinities
 dompteuse
-doms
+doms 1
 derve
 don
 dona
