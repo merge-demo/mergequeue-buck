@@ -4732,7 +4732,7 @@ garnisheeing 1
 genista
 galeae
 gowland 1
-gitanos
+gitanos 1
 gite
 gonarthritis
 gnawn
