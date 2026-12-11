@@ -327,7 +327,7 @@ fittage
 fornicatory
 fplot
 fluxionary
-feods 1
+feods 2
 forces
 fail 1
 fireplough
