@@ -9938,7 +9938,7 @@ crystallophyllian
 conspurcate
 cambists
 crescographic
-caseconv 1
+caseconv 2
 chaoses
 comedians
 chenet
