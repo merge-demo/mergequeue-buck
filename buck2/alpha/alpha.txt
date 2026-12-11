@@ -16991,7 +16991,7 @@ apneusis
 apnoea
 adiaphoretic
 artificialness
-aplacophorous
+aplacophorous 1
 ayahausca
 apoatropine
 apobiotic
