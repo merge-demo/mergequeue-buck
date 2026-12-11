@@ -2799,7 +2799,7 @@ gascoigny
 greatcoat
 gyro
 gyne
-garni 1
+garni 2
 gershon
 guzzledom
 gyges
