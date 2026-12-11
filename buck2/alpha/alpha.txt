@@ -18673,7 +18673,7 @@ agonista
 archangelic
 archangelica
 antisupernatural
-ambuscading
+ambuscading 1
 archangelical
 acceptable
 aglaonema
