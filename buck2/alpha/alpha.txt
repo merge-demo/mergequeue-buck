@@ -5299,7 +5299,7 @@ arenicolor
 alterations
 appetized
 axon
-affixal 1
+affixal 2
 astipulate
 astrid
 americanoid
