@@ -2389,7 +2389,7 @@ bowdlerised
 bardings
 busyness 1
 becalms
-bardlike
+bardlike 1
 barkiest
 bazar 1
 brinks
