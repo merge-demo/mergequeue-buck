@@ -9202,7 +9202,7 @@ foveoles
 footled
 fries
 fragileness
-foreknown 1
+foreknown 2
 faceplate
 fucus
 fledged
