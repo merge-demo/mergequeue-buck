@@ -5324,7 +5324,7 @@ afflated
 anilao
 accra
 afflicter
-afflicting 1
+afflicting 2
 afflictingly
 afflictionless
 abranchian
