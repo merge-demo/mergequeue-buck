@@ -4526,7 +4526,7 @@ cephalogenesis 1
 carnallite
 colluvies
 churchshot
-carnalness
+carnalness 1
 conidial
 carnaptious
 congratulate 1
