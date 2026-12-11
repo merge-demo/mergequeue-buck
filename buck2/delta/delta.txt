@@ -9753,7 +9753,7 @@ descender 1
 decolourization
 dilatometer
 dilatometrically
-dynamometers
+dynamometers 1
 dcbname
 dilatoriness
 daypeep
