@@ -7079,7 +7079,7 @@ blastocyte 1
 brescian
 beetler
 bathyscaphes
-bespeckle
+bespeckle 1
 bethylid
 bespeckled
 benzoyls
