@@ -4049,7 +4049,7 @@ evidenced 1
 esuriency
 evangelize
 ensafe
-euphorbial
+euphorbial 1
 entases
 extralegally
 ejaculate
