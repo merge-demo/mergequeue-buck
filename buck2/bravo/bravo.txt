@@ -5845,7 +5845,7 @@ bellylike
 bellyman
 biunique
 biogenetical 1
-balopticon
+balopticon 1
 bellmaking
 banquo
 bachel
