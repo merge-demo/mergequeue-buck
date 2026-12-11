@@ -5510,7 +5510,7 @@ egging
 energizers 1
 eosinophilia
 elasmosaurus
-esterifiable 1
+esterifiable 2
 epiploic
 energizes
 electroscopic
