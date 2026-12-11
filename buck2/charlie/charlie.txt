@@ -1443,7 +1443,7 @@ cymes
 calyptoblastea 1
 chapiters
 calyptoblastic
-criticize
+criticize 1
 calyptorhynchus
 calyptraea
 cradleman
