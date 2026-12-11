@@ -12429,7 +12429,7 @@ chromiole
 chromism
 chromite
 catechiser
-chromitite
+chromitite 1
 conacre
 courtroom
 chromium
