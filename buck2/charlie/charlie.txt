@@ -662,7 +662,7 @@ caesarotomy 1
 choice
 caesious
 caespitose
-caespitosely
+caespitosely 1
 cinemize
 crownal
 caestus
