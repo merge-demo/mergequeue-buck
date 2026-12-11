@@ -5258,7 +5258,7 @@ glucolipin
 golf
 gab 1
 gunter
-gorgonzola
+gorgonzola 1
 gamecraft
 garten
 gentilic
