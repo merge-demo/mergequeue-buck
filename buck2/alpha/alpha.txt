@@ -8982,7 +8982,7 @@ allophones
 allophonically 1
 alloplast
 appetisse
-allopsychic
+allopsychic 1
 appleroot
 autobolide
 ailments
