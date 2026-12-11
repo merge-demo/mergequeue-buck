@@ -8740,7 +8740,7 @@ faultsman
 finchery 1
 forehands 2
 flavonols
-fortuitous
+fortuitous 1
 furrieries
 flote
 faussebraie
