@@ -607,7 +607,7 @@ galactose
 galbulinae
 guaranian
 glockenspiels 1
-glossopalatine
+glossopalatine 1
 grieben 1
 guineas
 gorgoniacea
