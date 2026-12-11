@@ -10252,7 +10252,7 @@ belly
 boracic 1
 blacksmithing
 biochemy
-beastdom
+beastdom 1
 botargo
 boyang
 biflorous
