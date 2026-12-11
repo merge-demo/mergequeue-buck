@@ -9824,7 +9824,7 @@ gnotobiotics
 garpikes
 greasewood
 generous 1
-gesticulatively
+gesticulatively 1
 gibbets
 guayabi
 guaiac
