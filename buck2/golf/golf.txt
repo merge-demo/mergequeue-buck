@@ -8631,7 +8631,7 @@ goldfielder
 gaslight
 gasteralgia
 greened 1
-govern
+govern 1
 gladiators 1
 gradal
 greyish
