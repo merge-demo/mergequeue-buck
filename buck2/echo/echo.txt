@@ -33,7 +33,7 @@ everbloomer
 eanling
 ear
 endosporia 1
-enumerated
+enumerated 1
 estimableness
 epidemiological
 electrothermic
