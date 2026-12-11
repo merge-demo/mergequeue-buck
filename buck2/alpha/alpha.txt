@@ -18270,7 +18270,7 @@ alibility
 adultlike
 arabism
 abstinent 1
-aquiculture
+aquiculture 1
 arabist
 appreciator
 arabit
