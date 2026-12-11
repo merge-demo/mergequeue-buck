@@ -2882,7 +2882,7 @@ cubi
 cansful
 coddled
 canso
-coetaneity
+coetaneity 1
 cansos
 chartophylaxes
 congenialize
