@@ -4996,7 +4996,7 @@ dogcatchers
 druze
 dummies 1
 diphyletic
-dunne
+dunne 1
 dueness
 diversionary
 distinguish
