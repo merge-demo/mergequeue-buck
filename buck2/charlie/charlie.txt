@@ -17837,7 +17837,7 @@ cononintelligent
 catchup
 codespairer
 classism
-codetermine
+codetermine 1
 codetta
 conditioned
 cabook
