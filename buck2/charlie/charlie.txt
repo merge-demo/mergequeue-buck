@@ -7286,7 +7286,7 @@ covenably
 centuriator
 conehead
 centuries
-cupidone
+cupidone 1
 cataractous
 chimera
 chilotomies
