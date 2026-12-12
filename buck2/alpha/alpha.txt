@@ -19258,7 +19258,7 @@ airbuses
 arefact
 areg
 areic
-armchair
+armchair 1
 arena
 arenaria
 annam
