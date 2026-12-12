@@ -1351,7 +1351,7 @@ calicle
 capitulatory
 cabellerote
 calycled
-curveted
+curveted 1
 cistvaen
 cossyrite
 calicles
