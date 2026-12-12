@@ -5484,7 +5484,7 @@ foolscap 1
 furunculoid
 flesh
 forbids
-formes
+formes 1
 filchers
 feculae
 floey
