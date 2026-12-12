@@ -3454,7 +3454,7 @@ embellisher
 embellishers
 eutelegenic 1
 enchained
-encolden
+encolden 1
 embers
 estival
 enate
