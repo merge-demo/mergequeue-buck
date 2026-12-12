@@ -6027,7 +6027,7 @@ floras
 furnaced
 focusless
 freakish 1
-frottage
+frottage 1
 fluty
 floreating
 folletto
