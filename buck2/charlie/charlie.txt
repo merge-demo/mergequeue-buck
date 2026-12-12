@@ -17021,7 +17021,7 @@ cnidarian 1
 cnidian
 crayoned
 cnidoblast
-cnidocil
+cnidocil 1
 cobbed
 coexplosion
 cupmate
