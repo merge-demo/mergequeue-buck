@@ -8327,7 +8327,7 @@ chalkrail
 circumflect
 catechizable
 chalkworker
-challah
+challah 1
 centriciput
 challas
 contraponend
