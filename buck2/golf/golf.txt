@@ -2263,7 +2263,7 @@ glasswort
 gipons
 glarry
 gospeller
-gangrel 1
+gangrel 2
 grandpaternal
 glamoury
 gigantoblast
