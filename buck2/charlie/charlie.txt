@@ -10663,7 +10663,7 @@ cavies
 caribou
 cytoplasmic
 chimes
-chymes
+chymes 1
 caseoses
 ctenophorous
 coprolite
