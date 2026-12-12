@@ -8711,7 +8711,7 @@ barchans
 bimethyls 1
 bimillenium
 bimillionaire
-buoyancies
+buoyancies 1
 battish
 bubblingly
 bimodule
