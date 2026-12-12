@@ -2015,7 +2015,7 @@ dourer
 dimorphic
 desugars
 decaedron 1
-decaffeinate
+decaffeinate 1
 depicted
 disformity
 decaffeinize
