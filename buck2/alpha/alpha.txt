@@ -2267,7 +2267,7 @@ aciculae
 amended
 agronomics
 aciculum
-awning
+awning 1
 albarello
 aluminous
 adjectitious
