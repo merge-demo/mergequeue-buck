@@ -8793,7 +8793,7 @@ gospodar 1
 geophilus
 gekko
 ghostess
-gulfs
+gulfs 1
 goalless
 gymnostomina
 greese
