@@ -2453,7 +2453,7 @@ dissipable
 dietetist 1
 dolently
 designs
-decyne
+decyne 1
 drydenian
 diaeresis
 decipherability
