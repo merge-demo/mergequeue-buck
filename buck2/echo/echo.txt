@@ -34,7 +34,7 @@ eanling
 ear
 endosporia 1
 enumerated
-estimableness
+estimableness 1
 epidemiological
 electrothermic
 eloping
