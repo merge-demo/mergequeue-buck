@@ -12521,7 +12521,7 @@ coadjacency
 chromoscopy
 capacitances
 coobah
-chromosomally
+chromosomally 1
 celoscope
 cornercap
 collophore
