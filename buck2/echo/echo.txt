@@ -12345,7 +12345,7 @@ exertionless 1
 eschscholtzia
 estuate
 elric
-exertions 1
+exertions 2
 ergate
 enurny
 eseptate
