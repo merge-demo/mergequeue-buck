@@ -4725,7 +4725,7 @@ guanacos
 gallinula 1
 gynodioecism
 gymnasiast
-gumshoe
+gumshoe 1
 glucosuria
 grudgingly
 garnisheeing 1
