@@ -5212,7 +5212,7 @@ diquats
 deflectionization
 drumbler
 denizenship
-dis 1
+dis 2
 dellenite
 demicoronal
 dryopes
