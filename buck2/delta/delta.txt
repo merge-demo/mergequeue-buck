@@ -7550,7 +7550,7 @@ dilettanteism
 disciferous
 deuteronomic
 demotics 1
-discriminational
+discriminational 1
 dividant
 doyly
 debits
