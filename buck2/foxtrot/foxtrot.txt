@@ -9753,7 +9753,7 @@ foraminifer
 feldspar
 functionalities
 frapp
-fallacies 1
+fallacies 2
 falchion
 fessways
 foolhardiest
