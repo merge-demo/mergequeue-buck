@@ -5270,7 +5270,7 @@ denseness
 dorsel
 depauperized
 densify 1
-disqualifications
+disqualifications 1
 didelphic
 desmodactyli
 dengue
