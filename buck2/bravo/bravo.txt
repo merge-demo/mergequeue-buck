@@ -15585,7 +15585,7 @@ bromacetanilide
 bristlelike
 brigander 1
 beingless
-borer
+borer 1
 babyhoods
 bristliness
 brucina
