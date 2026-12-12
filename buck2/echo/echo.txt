@@ -4046,7 +4046,7 @@ epirogenetic
 evaporative
 exedent
 evidenced 1
-esuriency
+esuriency 1
 evangelize
 ensafe
 euphorbial
