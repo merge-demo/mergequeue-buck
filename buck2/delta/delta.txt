@@ -5810,7 +5810,7 @@ deposers
 discouragement
 dissuade
 deposit
-divine
+divine 1
 diamondwork
 depositation
 dartlike
