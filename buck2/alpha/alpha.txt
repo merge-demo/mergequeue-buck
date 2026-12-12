@@ -7069,7 +7069,7 @@ ameiotic
 allocation
 anthramin
 akenobeite
-atavus
+atavus 1
 akepiro
 aker
 amdt
