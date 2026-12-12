@@ -3789,7 +3789,7 @@ exercising
 embussing
 espigle
 enecate 1
-explored
+explored 1
 emceeing
 escalader
 enquirer
