@@ -5490,7 +5490,7 @@ earmark
 epilobium
 entranced
 elding
-energeticness 1
+energeticness 2
 epacrid
 estimatingly
 extrasystole
