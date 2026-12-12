@@ -8397,7 +8397,7 @@ framboise
 familist 1
 fornications 1
 fightings
-followed
+followed 1
 fikh
 filiate
 fiberfill
