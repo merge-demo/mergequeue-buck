@@ -6293,7 +6293,7 @@ ginzoes
 grege
 gerahs 1
 genistein
-gullable
+gullable 1
 gobies
 guiser
 gallify
