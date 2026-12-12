@@ -1781,7 +1781,7 @@ goodless
 golliwogs 1
 gallic 1
 gonion
-grx 1
+grx 2
 guanine 1
 grouchiest
 gastropulmonic
