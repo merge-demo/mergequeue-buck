@@ -6159,7 +6159,7 @@ earlywood
 ervipiame
 enmeshment
 enrols 1
-enmity
+enmity 1
 eparchean
 entracte
 embattles
