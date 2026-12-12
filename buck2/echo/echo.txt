@@ -3832,7 +3832,7 @@ emending 1
 escribano
 emerald
 elasticities
-emerge
+emerge 1
 ecart
 escapology
 emerged
