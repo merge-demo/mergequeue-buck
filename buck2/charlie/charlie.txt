@@ -25000,7 +25000,7 @@ cordelle
 crushableness
 cordery
 corders
-cordewane
+cordewane 1
 carroms
 conventing
 clavial
