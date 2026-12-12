@@ -3050,7 +3050,7 @@ esophagoscope
 epigram
 everich
 eschalot
-exogamy 1
+exogamy 2
 epidermis
 experimentalists 1
 elaidin
