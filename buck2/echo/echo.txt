@@ -2475,7 +2475,7 @@ ethanol
 electrogalvanization
 equivalence
 electrogenic 1
-electrogild
+electrogild 1
 eudemonia
 exhilarates
 electrogilt
