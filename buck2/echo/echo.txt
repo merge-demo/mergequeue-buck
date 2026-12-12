@@ -3056,7 +3056,7 @@ experimentalists 1
 elaidin
 eurythmy
 embryotroph
-eumycetic 1
+eumycetic 2
 elkslip
 enharbor
 elkuma
