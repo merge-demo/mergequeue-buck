@@ -11652,7 +11652,7 @@ cholesterolemia
 cholesteroluria
 choletelin
 controversial 1
-chack
+chack 1
 choline
 coryphaenidae
 cholinic
