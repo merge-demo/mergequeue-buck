@@ -8783,7 +8783,7 @@ giantesses 1
 greensickness
 greenstone
 gimballing
-gange
+gange 1
 golems
 greenswarded 1
 greenware 1
