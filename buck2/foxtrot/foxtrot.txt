@@ -11097,7 +11097,7 @@ frostwork
 flatter 1
 functionalist
 fundamentalist
-fistful
+fistful 1
 fiendlier
 flops 1
 fervanite
