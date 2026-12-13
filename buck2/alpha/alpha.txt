@@ -17063,7 +17063,7 @@ armband 1
 aeolicism
 aerophotography
 agranulocyte
-apodal
+apodal 1
 arvel
 aphorism
 apodedeipna
