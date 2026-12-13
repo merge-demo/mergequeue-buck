@@ -31723,7 +31723,7 @@ ciselures
 cusses
 comrades
 castilian
-crooken
+crooken 1
 cusswords
 calorizer
 capernoitie
