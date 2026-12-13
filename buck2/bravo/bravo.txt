@@ -17603,7 +17603,7 @@ burggrave
 burghbote
 brandished 1
 bristling
-burgherage
+burgherage 1
 beguine
 bigonial
 bottomlessly
