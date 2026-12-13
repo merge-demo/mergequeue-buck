@@ -16071,7 +16071,7 @@ antisacerdotalist 1
 antisag
 antisaloon
 apemantus
-affaire
+affaire 1
 antisalooner
 antisavage 1
 antiscabious
