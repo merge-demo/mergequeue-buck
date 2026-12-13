@@ -6383,7 +6383,7 @@ disassociation
 dorsiventral
 dielec
 derodidymus
-derog
+derog 1
 demeanour
 doronicum
 despond
