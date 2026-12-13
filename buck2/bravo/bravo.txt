@@ -14621,7 +14621,7 @@ bitterns
 brantails
 barricado 1
 bedcord
-brantle
+brantle 1
 bacteriologic
 bibliomanism
 brantness
