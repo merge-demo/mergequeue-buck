@@ -9224,7 +9224,7 @@ dramshops
 derat
 dyeings
 discontented 1
-dieldrin
+dieldrin 1
 derelict
 decahedrodra
 dieldrins
