@@ -2391,7 +2391,7 @@ foredating
 fromfile 1
 foreordinating
 freakpot
-fantods
+fantods 1
 fervidor
 formicivorous 1
 filtrable 1
