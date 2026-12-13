@@ -1778,7 +1778,7 @@ calvaire 1
 cordage
 calvary
 caffeate
-countergarrison
+countergarrison 1
 curagh
 calvarial 1
 calvaries
