@@ -7964,7 +7964,7 @@ encephalonarcosis 1
 equisetic
 explainingly
 evaniidae
-epimerized
+epimerized 1
 ephebus
 enclisis
 ectozoic
