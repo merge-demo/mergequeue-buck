@@ -27746,7 +27746,7 @@ cowries
 calina
 crescentic
 catbrier
-corkscrews
+corkscrews 1
 connecters
 cowshed
 cowsheds
