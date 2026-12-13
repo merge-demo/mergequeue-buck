@@ -1225,7 +1225,7 @@ fenders
 flexural
 flinched
 fatuities 1
-feodatory
+feodatory 1
 freieslebenite
 funkias
 formene
