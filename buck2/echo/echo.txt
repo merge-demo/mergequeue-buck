@@ -13571,7 +13571,7 @@ egeria
 emulation
 epikeia
 esoteric
-exsufflate
+exsufflate 1
 exsufflation 1
 epithymetical
 extracutaneous
