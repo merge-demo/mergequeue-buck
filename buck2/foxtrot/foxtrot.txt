@@ -534,7 +534,7 @@ factitial 1
 funambulant
 folium
 falcons
-falculate
+falculate 1
 fawnery
 falcunculus
 falderals
