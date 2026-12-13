@@ -26836,7 +26836,7 @@ carniferous
 counterfactual
 counterreply
 chilled
-counterfactually
+counterfactually 1
 captivately
 counterfeisance
 counterfeit
