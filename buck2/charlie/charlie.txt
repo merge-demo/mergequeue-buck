@@ -26647,7 +26647,7 @@ chargeableness
 countdown
 counted
 colourfully
-countenanced 1
+countenanced 2
 cyrenian
 countenancer
 carbazine
