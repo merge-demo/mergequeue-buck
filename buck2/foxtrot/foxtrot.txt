@@ -3975,7 +3975,7 @@ fossil
 footsteps
 founders
 focalise 1
-forfends
+forfends 1
 fingerer
 flaunch
 fingerers
