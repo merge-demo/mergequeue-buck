@@ -7392,7 +7392,7 @@ grewsomely 2
 gastrohysterectomy
 geometroid
 gothamite
-germiparous
+germiparous 1
 glassblower
 gummiest
 ghedda
