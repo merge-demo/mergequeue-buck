@@ -16050,7 +16050,7 @@ doaty
 dopinesses
 doubters 1
 demi
-decorability 1
+decorability 2
 doubtous
 doubts
 desiderating
