@@ -3289,7 +3289,7 @@ deteriority 1
 deterging
 dragoons
 drostden
-defibrillatory
+defibrillatory 1
 dropax
 dissatisfactory
 defier
