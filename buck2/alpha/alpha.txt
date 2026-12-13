@@ -16420,7 +16420,7 @@ antonymies
 antoniniani
 antoninianus
 acidophil
-appointed
+appointed 1
 aurei
 anaplastic
 antonomastic
