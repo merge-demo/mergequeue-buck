@@ -15262,7 +15262,7 @@ clamjamfry
 clammed
 caramelizes
 clammy
-clammiest
+clammiest 1
 coreciprocal
 colters
 clamminess
