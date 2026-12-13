@@ -21825,7 +21825,7 @@ conepatl
 conepatls
 calahan
 circumnutatory
-cones
+cones 1
 conestoga
 counterpose
 confab
