@@ -11094,7 +11094,7 @@ extravasation
 endosporium
 eurytus
 engagedness 1
-enlisted
+enlisted 1
 electrocapillary
 evangelisation
 energized
