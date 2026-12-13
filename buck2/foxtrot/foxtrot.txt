@@ -1202,7 +1202,7 @@ fascistization
 foxproof
 fountainlike
 fleckled
-fleckiness 1
+fleckiness 2
 figury
 feinted
 fash 1
