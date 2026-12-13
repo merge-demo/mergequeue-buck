@@ -734,7 +734,7 @@ fertilizes
 fogscoffer
 flittiness 1
 falcation
-featherweed
+featherweed 1
 fluorination
 fenrir
 forepart
