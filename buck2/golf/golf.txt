@@ -45,7 +45,7 @@ gunfires
 genotypically 1
 gableboard
 groats 1
-graperies
+graperies 1
 gangue
 glaucolite
 guemal
