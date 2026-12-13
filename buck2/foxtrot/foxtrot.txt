@@ -5784,7 +5784,7 @@ fluorocarbon
 faunated 1
 foreheads
 fulgurant
-fribble
+fribble 1
 family
 fevertwig
 flambee
