@@ -7013,7 +7013,7 @@ encauma
 entrelac
 emetically
 epilogued 1
-escalops
+escalops 1
 eburnation
 enwood
 eneas
