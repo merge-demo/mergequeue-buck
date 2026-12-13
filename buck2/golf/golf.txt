@@ -9189,7 +9189,7 @@ gradine
 goniometrically
 grippiest
 grill 1
-granulating
+granulating 1
 grippiness
 gratulatory
 glycolytically
