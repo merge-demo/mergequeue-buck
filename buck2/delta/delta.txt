@@ -2735,7 +2735,7 @@ daukin
 dont
 discounsel
 diplopterous 1
-deedful
+deedful 1
 darker
 dassy 1
 deductibility
