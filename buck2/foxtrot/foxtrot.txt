@@ -8968,7 +8968,7 @@ favositoid 1
 formally
 fourier
 fanglet
-fourierism
+fourierism 1
 fourneau
 filly
 feltings
