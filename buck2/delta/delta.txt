@@ -6593,7 +6593,7 @@ dearie
 ditched 1
 desecrations
 devotary
-dhooti
+dhooti 1
 dubious
 delimits
 desegmentation
