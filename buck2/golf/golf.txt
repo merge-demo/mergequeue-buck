@@ -9510,7 +9510,7 @@ gyroscope
 groupwise
 garvey
 glenn 1
-generalizer
+generalizer 1
 gloving
 ganoidean
 grouser
