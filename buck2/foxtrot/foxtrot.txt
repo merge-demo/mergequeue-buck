@@ -2643,7 +2643,7 @@ fabric
 falanaka
 freshes
 fluocerite 1
-frumpling
+frumpling 1
 ferrumination
 fluviatic
 fraters
