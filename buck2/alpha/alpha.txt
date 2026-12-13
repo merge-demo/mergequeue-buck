@@ -11382,7 +11382,7 @@ artels
 anagrammatization
 alupag
 autocephaly
-absorptance 1
+absorptance 2
 aiguiere
 amplication
 amplicative
