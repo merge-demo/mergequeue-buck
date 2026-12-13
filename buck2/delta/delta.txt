@@ -1864,7 +1864,7 @@ deblateration 1
 deblock
 disedification
 disappointer
-dijudicate
+dijudicate 1
 distensibilities
 dispunge
 dissimulation
