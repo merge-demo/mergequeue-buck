@@ -16460,7 +16460,7 @@ cuon
 clockmaking
 crewer
 clockwatcher
-clockwise
+clockwise 1
 clockworked
 clavigerous
 carthamin
