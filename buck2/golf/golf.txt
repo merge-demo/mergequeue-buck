@@ -10571,7 +10571,7 @@ gallivanter 1
 grasset
 gunmetal
 grecoue
-giftedly
+giftedly 1
 gurmukhi
 goffering
 gneissitic
