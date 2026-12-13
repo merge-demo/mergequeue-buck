@@ -6575,7 +6575,7 @@ desdemona
 disinvest 2
 desecrated
 dilemmatical
-dipole
+dipole 1
 dockize
 disematism
 deavely
