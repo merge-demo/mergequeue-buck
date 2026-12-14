@@ -5246,7 +5246,7 @@ endoneurium
 edify 1
 equestrianism
 equinely 1
-entier
+entier 1
 erythrogen
 encinder
 endoparasitica
