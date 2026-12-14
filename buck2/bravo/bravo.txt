@@ -9530,7 +9530,7 @@ bachelorize
 besputter 1
 bicipitous
 boarfish
-barbacoan
+barbacoan 1
 bys
 bisagre
 basidium
