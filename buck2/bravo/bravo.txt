@@ -12535,7 +12535,7 @@ barnage 1
 balsamroot
 bourgeoning
 brails
-bridehead
+bridehead 1
 boniface
 battle
 bonification
