@@ -10435,7 +10435,7 @@ foreadvice
 frontotemporal
 forestian
 frontsman
-fluxional
+fluxional 1
 frontspieces 1
 fleet
 fwd
