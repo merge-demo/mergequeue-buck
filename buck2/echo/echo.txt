@@ -12303,7 +12303,7 @@ environal
 exenterate 1
 etheostomidae
 electronegative
-eerock
+eerock 1
 equilucent
 exerce
 equimultiple
