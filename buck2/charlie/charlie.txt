@@ -9373,7 +9373,7 @@ chavender
 confirmment
 compart
 chavicin
-chomp
+chomp 1
 chiot
 chavicol
 cautelousness
