@@ -9021,7 +9021,7 @@ akoluthia
 algebraized 1
 aminobenzine
 allotments
-allotransplantation
+allotransplantation 1
 anapsidan
 aden
 autarkically 2
