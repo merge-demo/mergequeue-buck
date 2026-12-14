@@ -4513,7 +4513,7 @@ atelopodia
 ako
 adventurous
 anaglyptic
-adventurousness
+adventurousness 1
 ankle
 antebridal
 adverbial
