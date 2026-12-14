@@ -12510,7 +12510,7 @@ expertize 1
 exine 1
 exies
 extraviolet
-errantia
+errantia 1
 electicism
 everyway
 embarrel
