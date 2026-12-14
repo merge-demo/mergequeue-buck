@@ -6884,7 +6884,7 @@ benignancies
 beseems 1
 beseen
 burglariously
-bajan 1
+bajan 2
 burgundian
 bepray
 bazaar
