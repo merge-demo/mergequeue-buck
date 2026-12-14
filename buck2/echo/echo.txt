@@ -3006,7 +3006,7 @@ elinguate
 enfield
 eleatic
 eleoblast 1
-evaluate
+evaluate 1
 extine
 efflorescence
 evocative
