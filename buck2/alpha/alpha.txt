@@ -9454,7 +9454,7 @@ antispace
 abbot
 alterative
 altercated
-altercating
+altercating 1
 alterers
 antiplague
 antiabsolutist
