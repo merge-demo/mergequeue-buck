@@ -8127,7 +8127,7 @@ epiural 1
 extracalicular
 epididymite
 earaches
-enew
+enew 1
 exhumator
 episclera
 ell
