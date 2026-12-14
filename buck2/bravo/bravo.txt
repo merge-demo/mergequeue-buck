@@ -15020,7 +15020,7 @@ biosatellite
 benzdiazine
 begift 1
 barraters
-breedable
+breedable 1
 borderies
 bendlet
 breeder
