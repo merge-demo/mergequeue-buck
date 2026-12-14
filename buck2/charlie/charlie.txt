@@ -10471,7 +10471,7 @@ childes
 coronally 1
 caph
 childish
-cogeneric
+cogeneric 1
 created
 childless
 childly
