@@ -12231,7 +12231,7 @@ archradical
 actinodermatitis
 anchoret 1
 aminish
-anchorets
+anchorets 1
 altruism
 almach
 anchorite
