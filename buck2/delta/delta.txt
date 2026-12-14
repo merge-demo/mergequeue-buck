@@ -14476,7 +14476,7 @@ deferment
 divested
 doradidae
 dicynodontidae 1
-davit
+davit 1
 dihelios
 decoupling
 delly
