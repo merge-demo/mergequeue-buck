@@ -145,7 +145,7 @@ fossiled
 facsimiled 1
 fracturable
 frigidaria
-flayers 1
+flayers 2
 fifthly
 folden
 fellaheen
