@@ -1820,7 +1820,7 @@ disemboguing
 delusterant
 distortionist 1
 demology
-deassimilation
+deassimilation 1
 dentally
 discovered
 demagnetiser
