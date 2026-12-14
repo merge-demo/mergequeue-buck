@@ -5822,7 +5822,7 @@ bldg
 bricks
 bellicism
 beyonds 1
-bellicist
+bellicist 1
 bromometry
 belligerents
 buildress
