@@ -21044,7 +21044,7 @@ computations
 coomy
 computatively 1
 computativeness
-computer
+computer 1
 computerese
 computerise
 computerization
