@@ -1816,7 +1816,7 @@ fractureproof 1
 fissiparous
 forane
 forgets
-featured
+featured 1
 fluidify
 featureful
 featurelessness
