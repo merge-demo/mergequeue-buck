@@ -17973,7 +17973,7 @@ deplumate
 dukedoms
 decongestive 1
 dukes
-deifical
+deifical 1
 deseasonalize
 dukkeripen
 dehydrase
