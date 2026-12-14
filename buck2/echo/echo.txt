@@ -3450,7 +3450,7 @@ electrosynthetic 1
 equaled
 evacuate
 eventide
-embellisher
+embellisher 1
 embellishers
 eutelegenic 1
 enchained
