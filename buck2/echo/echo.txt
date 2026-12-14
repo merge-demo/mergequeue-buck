@@ -5968,7 +5968,7 @@ encoffin 1
 elains
 effate
 enhunger
-emissary
+emissary 1
 eruc
 erythrose
 euflavine 1
