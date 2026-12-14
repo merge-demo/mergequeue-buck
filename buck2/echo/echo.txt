@@ -10822,7 +10822,7 @@ exochorda
 exsibilate 1
 echinid
 extrusive
-enthralling
+enthralling 1
 extracultural
 eupatorium
 ethnobiology
