@@ -6963,7 +6963,7 @@ gruppetto 1
 gamut
 goodwillie
 gilgie
-gelatinize
+gelatinize 1
 galoshed
 gorgonise
 gigglers
