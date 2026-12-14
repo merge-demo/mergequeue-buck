@@ -10470,7 +10470,7 @@ guimpe
 guanophore 1
 gemmaceous
 glossarially
-goatbrush
+goatbrush 1
 gagor
 gonium
 glutei 1
