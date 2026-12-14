@@ -1960,7 +1960,7 @@ icon
 icoriq
 icoslvtjuf 1
 icoukr
-icpbaw
+icpbaw 1
 icpkmspbr
 icpmcszzbcer
 icpnrawmq
