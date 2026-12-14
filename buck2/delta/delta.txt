@@ -13417,7 +13417,7 @@ diffusion
 dennstaedtia
 disrated
 disrecommendation
-digitalis
+digitalis 1
 disregard 1
 demiglace
 dought
