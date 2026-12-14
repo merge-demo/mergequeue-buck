@@ -5589,7 +5589,7 @@ gumming
 gaysome
 gripless 1
 geochemist
-geophysical
+geophysical 1
 gefilte
 gownlet
 glottogonist
