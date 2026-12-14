@@ -5399,7 +5399,7 @@ elamitic 1
 extuberant
 erstwhiles
 epicurishly 1
-eosphorite
+eosphorite 1
 existant
 embroidered
 edges
