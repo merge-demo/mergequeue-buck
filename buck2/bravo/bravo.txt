@@ -6289,7 +6289,7 @@ blastie
 backgrounds 1
 bentonite
 bents
-benu
+benu 1
 benumbed 1
 benumbingly
 benumbs
