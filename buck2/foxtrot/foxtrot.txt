@@ -3511,7 +3511,7 @@ forebowels
 flusk
 formulism
 fictionalizes 1
-farness
+farness 1
 fermentology
 fraternity
 fleches 1
