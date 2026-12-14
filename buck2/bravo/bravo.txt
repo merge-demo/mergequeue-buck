@@ -11748,7 +11748,7 @@ biology
 beringleted 1
 backed
 bobstays
-berreaving
+berreaving 1
 bobtail
 bobtailed
 bothria
