@@ -11524,7 +11524,7 @@ ferruler 1
 fistic
 foreremembered
 fab 1
-furtiveness
+furtiveness 1
 frena 2
 foxfeet
 fuselages
