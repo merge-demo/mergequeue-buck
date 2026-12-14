@@ -7872,7 +7872,7 @@ floretum
 forepurpose
 fruitwomen 1
 fibrochondritis
-forbear
+forbear 1
 foreran
 fascination
 forereach
