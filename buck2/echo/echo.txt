@@ -7308,7 +7308,7 @@ encharnel 1
 emigres
 eristics
 etherealize
-emulous
+emulous 1
 eimeria
 enterpillar
 eat
