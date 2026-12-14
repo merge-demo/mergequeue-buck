@@ -17233,7 +17233,7 @@ apophyllite
 appreciant 1
 archicarp
 acoma
-amorous
+amorous 1
 averruncate
 apophysary
 apophyseal
