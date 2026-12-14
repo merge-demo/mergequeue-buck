@@ -21786,7 +21786,7 @@ culmy
 concentive
 corresponsive
 conductometric
-conductor
+conductor 1
 conductorial
 commoners
 crossbearer
