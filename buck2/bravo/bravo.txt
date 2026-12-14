@@ -13292,7 +13292,7 @@ bandoleered
 bacteriologically
 bradykinesis 1
 bivaulted
-botanically
+botanically 1
 botanics
 bridechamber
 botanies
