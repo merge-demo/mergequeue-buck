@@ -6940,7 +6940,7 @@ deoxidise 1
 despatching
 despecialization
 disembarrassed
-dispute
+dispute 1
 domineer
 despecialize
 despecificate
