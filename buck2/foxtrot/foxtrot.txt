@@ -6857,7 +6857,7 @@ folios
 folkish
 faradizes
 fierasferidae
-foliose
+foliose 1
 flachery 1
 flittingly 1
 foliot
