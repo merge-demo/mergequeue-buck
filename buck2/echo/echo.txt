@@ -6873,7 +6873,7 @@ ermine
 exults
 epidermoidal
 educability 1
-entomologist
+entomologist 1
 entomologize
 entrap
 entomologized
