@@ -7166,7 +7166,7 @@ gauming
 gross
 glycolylurea
 genecor
-gorgeret 1
+gorgeret 2
 gangrenescent
 gorgia
 girly
