@@ -3235,7 +3235,7 @@ fictionalize 1
 fourcher
 foots
 friers
-frostwort
+frostwort 1
 flexionless
 fango 1
 fuchsone
