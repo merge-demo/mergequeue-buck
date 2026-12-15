@@ -6442,7 +6442,7 @@ fungi
 fistulariidae
 finery
 flapjack 1
-fluorotic
+fluorotic 1
 firring
 floretty
 fisherboat
