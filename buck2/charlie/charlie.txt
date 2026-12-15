@@ -15179,7 +15179,7 @@ claimer
 consumables
 cacothelin
 claimers
-claymore
+claymore 1
 claims
 covenable
 claypans
