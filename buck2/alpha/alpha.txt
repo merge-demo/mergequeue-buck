@@ -13406,7 +13406,7 @@ ankush
 astringe
 aristulate
 archphylarch
-ankusha
+ankusha 1
 ankushes
 anomala
 anlace
