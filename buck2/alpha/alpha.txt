@@ -3710,7 +3710,7 @@ antilogarithmic
 alloted
 abrenounce
 alliteration
-antiquity 1
+antiquity 2
 anchorhold
 aligreek
 autere
