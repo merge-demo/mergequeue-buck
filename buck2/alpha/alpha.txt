@@ -13140,7 +13140,7 @@ animala
 animalic 1
 avunculize
 amusgo
-animalier
+animalier 1
 acetosalicylic
 animalillio
 arracacia
