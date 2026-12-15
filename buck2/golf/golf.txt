@@ -602,7 +602,7 @@ gyrinidae 1
 geocronite 1
 germanity 1
 gigue
-guarauno
+guarauno 1
 galactose
 galbulinae
 guaranian
