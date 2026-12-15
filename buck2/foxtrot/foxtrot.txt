@@ -2223,7 +2223,7 @@ fluorinates 1
 foals
 feminineness
 feudee
-freshmanhood
+freshmanhood 1
 fikie
 fiscus
 firebombs
