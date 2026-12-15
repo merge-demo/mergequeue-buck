@@ -8345,7 +8345,7 @@ eland 1
 eucarpic
 enslaved
 endocyemate
-epithetic
+epithetic 1
 effortlessness
 encumberingly
 epithetically 1
