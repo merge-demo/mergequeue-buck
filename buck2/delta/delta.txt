@@ -16699,7 +16699,7 @@ divisionistic 1
 dabble
 deliberalize
 deoxidizes
-divellicate
+divellicate 1
 dramatization
 downshare
 dramatized
