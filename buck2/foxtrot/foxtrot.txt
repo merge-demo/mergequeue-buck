@@ -5098,7 +5098,7 @@ fiendliest
 forelay
 flinches 1
 forewent
-flashed
+flashed 1
 faldistory
 fidejussion
 fecundated
