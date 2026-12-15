@@ -1306,7 +1306,7 @@ calaverite
 caliber
 compulsatory
 calibers
-colunar 1
+colunar 2
 calibrated
 calibrater
 calibrates
