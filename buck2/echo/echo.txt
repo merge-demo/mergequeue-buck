@@ -675,7 +675,7 @@ epilogate
 eubasidii 1
 elmiest
 enhance
-envier
+envier 1
 excide
 eclogic
 extraocular
