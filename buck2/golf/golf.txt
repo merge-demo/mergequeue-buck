@@ -1478,7 +1478,7 @@ gisarme
 growly
 greta 1
 gasolier
-ghostology
+ghostology 1
 granolith
 gaseousness
 girllike
