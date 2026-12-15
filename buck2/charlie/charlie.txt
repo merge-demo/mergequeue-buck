@@ -28221,7 +28221,7 @@ crants
 cardiopathy
 councillor
 crapehanger
-cinnabaric
+cinnabaric 1
 crapette 1
 conjoiner
 concordial
