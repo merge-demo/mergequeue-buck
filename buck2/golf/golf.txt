@@ -6127,7 +6127,7 @@ genep
 geitonogamous
 gnomologist 1
 gyroma
-greit
+greit 1
 greatly
 gnathostomous
 gustoes
