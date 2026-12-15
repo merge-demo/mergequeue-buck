@@ -175,7 +175,7 @@ fibrointestinal
 friborg 1
 fabulous
 fourquine
-factiously
+factiously 1
 forthought
 feather
 flirtable
