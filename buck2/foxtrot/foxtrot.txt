@@ -5762,7 +5762,7 @@ flocking 1
 fenmen
 flited
 frontate
-foge
+foge 1
 freckliness
 foehns
 finebent
