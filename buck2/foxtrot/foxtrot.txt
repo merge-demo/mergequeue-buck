@@ -434,7 +434,7 @@ fairway
 fulminate
 fragilariaceae 1
 fieldbird
-forebitt
+forebitt 1
 fays
 furthy
 faisan
