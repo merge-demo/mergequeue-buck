@@ -2438,7 +2438,7 @@ bactericidal 1
 blencher 1
 bareheadedness
 bareknuckled
-bdellatomy
+bdellatomy 1
 bellabella
 blustery
 barenecked
