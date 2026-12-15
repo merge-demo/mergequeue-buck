@@ -10260,7 +10260,7 @@ distaste
 doura 1
 dutch
 distruss
-decrepid
+decrepid 1
 denitrator
 dryops
 dositheans
