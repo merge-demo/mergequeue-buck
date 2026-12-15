@@ -19130,7 +19130,7 @@ arcifera
 arcifinious
 alluvion
 arciform
-archoptosis
+archoptosis 1
 asexualise
 antialien
 arcite
