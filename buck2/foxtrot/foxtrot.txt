@@ -10015,7 +10015,7 @@ foollike
 flans
 fringehead
 fringelet 1
-fruitier
+fruitier 1
 fringent
 feminacy
 fringetail
