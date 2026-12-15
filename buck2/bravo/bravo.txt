@@ -5369,7 +5369,7 @@ begrim
 blithesome
 bethumped
 begrimed 1
-bandusian
+bandusian 1
 bedeafened
 begrimer
 branchi
