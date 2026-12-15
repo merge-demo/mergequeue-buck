@@ -3060,7 +3060,7 @@ canvasbacks 1
 canvasers
 coralroot
 cumaldehyde
-coperiodic
+coperiodic 1
 capriola
 cyclopterous
 canvasing
