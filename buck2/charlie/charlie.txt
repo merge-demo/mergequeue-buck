@@ -25569,7 +25569,7 @@ clericum
 corp
 corpn
 corpora 1
-corporacy
+corporacy 1
 corporacies
 calcic
 corporalcy
