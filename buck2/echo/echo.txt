@@ -10806,7 +10806,7 @@ eleanor 1
 expurgatory
 ethide
 estivates
-euphemizer
+euphemizer 1
 emanation
 ethicalism
 exequatur
