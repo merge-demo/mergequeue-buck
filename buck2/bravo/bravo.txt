@@ -9531,7 +9531,7 @@ besputter 1
 bicipitous
 boarfish
 barbacoan
-bys
+bys 1
 bisagre
 basidium
 belays
