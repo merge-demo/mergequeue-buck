@@ -3137,7 +3137,7 @@ eloge
 eventognathous 1
 epiphytology
 elogy
-exhorting
+exhorting 1
 elogium
 egohood
 externalizing
