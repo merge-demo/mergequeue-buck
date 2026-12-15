@@ -10877,7 +10877,7 @@ flayer
 furore
 fullish
 foeman 1
-frigorifico
+frigorifico 1
 fulgurated
 forgathers
 freedwomen
