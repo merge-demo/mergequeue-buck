@@ -19293,7 +19293,7 @@ colonical
 critically
 colonies
 colonisability
-colonisable
+colonisable 1
 communication
 clinid
 consumingness
