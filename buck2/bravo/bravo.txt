@@ -7638,7 +7638,7 @@ basilisks
 belesprit
 bewrapt
 bewreck 1
-befreckle
+befreckle 1
 biodynamic
 bewry
 bankroller
