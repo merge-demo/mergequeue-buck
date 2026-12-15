@@ -15446,7 +15446,7 @@ dominions
 delocalising
 doorway
 dominique
-despairingly 1
+despairingly 2
 dewanship
 deboners
 dominule
