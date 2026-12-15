@@ -5141,7 +5141,7 @@ estray
 exsanguinous
 endocoele
 enaliosaurian 1
-exploiter
+exploiter 1
 effaced
 expositoriness
 evanishment
