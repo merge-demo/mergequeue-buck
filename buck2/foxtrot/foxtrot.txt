@@ -11254,7 +11254,7 @@ fourer
 funny 1
 fundamentality
 flagellants
-frumaryl
+frumaryl 1
 filibusterer
 fenks 2
 felly
