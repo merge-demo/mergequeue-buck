@@ -6038,7 +6038,7 @@ cleg
 cyanide
 catholyte 1
 cathouse
-carryable
+carryable 1
 cathouses
 crownling
 cathrin
