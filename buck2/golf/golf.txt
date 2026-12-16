@@ -4863,7 +4863,7 @@ goiterogenic
 gladfulness
 galaxian 1
 geck
-glaciates
+glaciates 1
 gladiator
 grabbiest
 guatemalan
