@@ -9090,7 +9090,7 @@ gease
 graveyards
 glaucomys
 glumal
-glires 1
+glires 2
 gladiatorism
 goatherds
 guajira
