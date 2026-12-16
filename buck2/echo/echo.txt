@@ -5974,7 +5974,7 @@ erythrose
 euflavine 1
 epicondylitis
 expectorates
-enframing
+enframing 1
 enigma
 egotism
 enigmas
