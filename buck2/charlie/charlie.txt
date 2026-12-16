@@ -8233,7 +8233,7 @@ chalazium
 chandam
 cellulomonas
 causewayed 1
-chalazoidite
+chalazoidite 1
 cercarias
 chalazoin
 candytuft
