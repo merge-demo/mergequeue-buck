@@ -10664,7 +10664,7 @@ caribou
 cytoplasmic
 chimes
 chymes 1
-caseoses
+caseoses 1
 ctenophorous
 coprolite
 compassless
