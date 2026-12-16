@@ -14012,7 +14012,7 @@ deterge
 database
 distractively
 dibromide
-druxiness
+druxiness 1
 desmoid 1
 disparadise
 disporum
