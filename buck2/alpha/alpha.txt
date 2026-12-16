@@ -4254,7 +4254,7 @@ alchornea
 aesculapius
 annoyful
 akhlame 1
-alumen
+alumen 1
 abime
 abaka
 anencephaly
