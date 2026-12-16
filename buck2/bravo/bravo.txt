@@ -5270,7 +5270,7 @@ bigot
 burrier
 beggary
 beeriest 1
-beggaring
+beggaring 1
 bicrescentic
 bringsel
 beggarlike
