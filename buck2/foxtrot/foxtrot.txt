@@ -10198,7 +10198,7 @@ frogeyed
 farewelling
 fissureless
 fibra 1
-frankheartedly
+frankheartedly 1
 filite
 floated
 footnote
