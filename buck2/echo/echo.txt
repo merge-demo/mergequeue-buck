@@ -5511,7 +5511,7 @@ energizers 1
 eosinophilia
 elasmosaurus
 esterifiable 1
-epiploic
+epiploic 1
 energizes
 electroscopic
 entwists
