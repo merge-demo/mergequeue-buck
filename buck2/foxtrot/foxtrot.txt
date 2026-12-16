@@ -6109,7 +6109,7 @@ frettation
 filical 1
 folksinging
 fundmongering
-freebies
+freebies 1
 firestone
 fitchering
 flotson
