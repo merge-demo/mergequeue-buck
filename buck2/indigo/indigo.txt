@@ -2010,7 +2010,7 @@ icsmzol
 icsolw
 icsoqo
 icspuva 2
-icsrulhn
+icsrulhn 1
 icssfrnbec
 icstbgsms
 icsuley
