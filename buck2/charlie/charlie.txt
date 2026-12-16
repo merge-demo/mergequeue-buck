@@ -17024,7 +17024,7 @@ cnidoblast
 cnidocil
 cobbed
 coexplosion
-cupmate
+cupmate 1
 cortisone
 cnidopod
 conoids
