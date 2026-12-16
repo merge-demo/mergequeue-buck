@@ -18260,7 +18260,7 @@ demonstrationists
 disputant
 dumbfounder 1
 deanery
-diagrammeter
+diagrammeter 1
 dinaric
 dogged
 duplicidentata
