@@ -6448,7 +6448,7 @@ bulldogged 1
 biostratigraphy
 borderings
 bergmannite
-bilati
+bilati 1
 beothukan
 bellicose
 braggartly
