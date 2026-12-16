@@ -2968,7 +2968,7 @@ basiation 1
 bolthole 1
 bisiliquous
 barophobia
-barricoes
+barricoes 1
 biuniqueness
 barrigudos
 barrikin
