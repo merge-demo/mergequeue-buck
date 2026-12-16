@@ -2752,7 +2752,7 @@ congruences
 counterembowed
 cannelle
 candyfloss
-chintzes
+chintzes 1
 castrametation
 cannelons
 clitorises
