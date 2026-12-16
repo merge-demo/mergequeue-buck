@@ -11167,7 +11167,7 @@ aerologists
 attesting
 attainability
 apocyneous
-amphibolitic
+amphibolitic 1
 attentiveness
 abolishable
 astrospherecentrosomic
