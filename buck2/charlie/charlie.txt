@@ -3483,7 +3483,7 @@ crunt
 coulage
 cabalistical
 capsizes
-capsizing
+capsizing 1
 capernaitish
 capsomere
 capsomers
