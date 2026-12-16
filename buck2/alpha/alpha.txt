@@ -22389,7 +22389,7 @@ ans
 armourers
 anteriorness
 astrogony
-aspartyl
+aspartyl 1
 abohm
 autoaspiration
 astrograph
