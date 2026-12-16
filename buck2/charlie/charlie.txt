@@ -9086,7 +9086,7 @@ canape
 charpoys 1
 costing
 cirmcumferential
-charqui
+charqui 1
 canelike
 christly
 charr
