@@ -611,7 +611,7 @@ bacteriodiagnosis
 bromates
 benomyls
 behearse 1
-bacterid
+bacterid 1
 birdcages
 baraka
 barracked
