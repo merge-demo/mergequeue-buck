@@ -7796,7 +7796,7 @@ epigastraeum
 electropneumatic
 expectably
 elementality
-encyclopaedize
+encyclopaedize 1
 engjateigur 1
 epigastria
 engagement 1
