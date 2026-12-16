@@ -549,7 +549,7 @@ gritten
 grapiest
 germinates 1
 gastromelus
-geisotherm
+geisotherm 1
 gd
 gilravager
 gudgeoning
