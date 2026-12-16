@@ -3324,7 +3324,7 @@ galvanofaradization 1
 gyneccia 1
 glycerine
 gipsyesque
-geepounds
+geepounds 1
 germfree
 geostrophically
 gobio
