@@ -7729,7 +7729,7 @@ ethylating
 embreathe
 equidensity
 ephebic
-enforcer
+enforcer 1
 execrably 1
 epipleurae 1
 etiological
