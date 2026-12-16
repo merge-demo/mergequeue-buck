@@ -14878,7 +14878,7 @@ anticipant
 alveolary
 anticipatable 1
 anodic
-anomorhomboidal
+anomorhomboidal 1
 anticipates
 azoxy
 arpens
