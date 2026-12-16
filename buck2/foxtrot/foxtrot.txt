@@ -1789,7 +1789,7 @@ frogmen
 flabra
 flutina
 flaunts
-foredoes 1
+foredoes 2
 flannelet 1
 featherwing
 featherwise
