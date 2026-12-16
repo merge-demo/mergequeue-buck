@@ -10229,7 +10229,7 @@ geissospermin
 gainsays
 glaucous 1
 gowpin 1
-gweduck
+gweduck 1
 gobbet
 gunless 1
 guillotinist
