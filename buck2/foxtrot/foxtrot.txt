@@ -3441,7 +3441,7 @@ forniciform
 forwards 1
 frederica
 foreside
-fieriness
+fieriness 1
 fierte
 fifed
 flerried 1
