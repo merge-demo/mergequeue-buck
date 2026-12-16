@@ -3276,7 +3276,7 @@ filbert
 freit
 furciferine
 fifteenthly
-fireburn
+fireburn 1
 fomenting 1
 flatware 1
 feelings
