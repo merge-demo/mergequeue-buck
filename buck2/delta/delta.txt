@@ -14143,7 +14143,7 @@ disulfonic
 dispread
 disulfoxid
 dhobi
-defective
+defective 1
 demandingness
 decedent
 disulphate
