@@ -18936,7 +18936,7 @@ clypeaster
 carpuspi
 coupelet
 cochal
-conjugate
+conjugate 1
 cryptoclimatology
 coadaptation
 collarless
