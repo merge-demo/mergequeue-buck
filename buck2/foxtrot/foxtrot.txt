@@ -11490,7 +11490,7 @@ fiercened
 furtively
 furud 1
 flamboyant
-flotant
+flotant 1
 faddisms 1
 fructuousness
 fashery
