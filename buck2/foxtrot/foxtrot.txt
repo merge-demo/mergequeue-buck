@@ -4577,7 +4577,7 @@ flattest
 frictionize
 frutices
 flaunted 1
-fossilized
+fossilized 1
 fool
 feigned
 frenchily
