@@ -11479,7 +11479,7 @@ ethereous
 ethonomic
 eutechnics 1
 escargatoire
-eucharis
+eucharis 1
 evidencing
 ethicophysical
 eonian
