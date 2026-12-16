@@ -2379,7 +2379,7 @@ chinbones
 canarian 1
 canaries
 cohobates
-canarine
+canarine 1
 canarium
 centers
 canarsee
