@@ -21889,7 +21889,7 @@ cornerbind 1
 camalig
 conferrers
 cohorn
-counterstain
+counterstain 1
 crotchet
 chiasm
 conferruminate
