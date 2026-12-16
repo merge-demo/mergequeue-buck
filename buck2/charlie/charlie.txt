@@ -22034,7 +22034,7 @@ carf
 conflagration
 conflagrations
 climatologists
-conflagrative 1
+conflagrative 2
 cokey
 conflagratory
 curtseys
