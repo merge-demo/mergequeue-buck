@@ -2041,7 +2041,7 @@ guazuti
 gavelock
 grunion 1
 givenness
-gyroscopics
+gyroscopics 1
 gerocomia
 gavelocks
 gattine
