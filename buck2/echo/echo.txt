@@ -4231,7 +4231,7 @@ eggeater 1
 evagination 1
 emotionalize
 extrathecal
-emprizes
+emprizes 1
 epicycloid
 erubescite
 ebbs
