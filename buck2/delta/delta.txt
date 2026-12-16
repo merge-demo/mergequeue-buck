@@ -16256,7 +16256,7 @@ downed
 dyspneal
 damaskeening
 draughtswomanship
-deforest
+deforest 1
 deteriorate 1
 downface
 downstair
