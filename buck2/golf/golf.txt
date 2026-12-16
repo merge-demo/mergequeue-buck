@@ -5068,7 +5068,7 @@ gustful 1
 gularis
 garland
 ganged
-gret
+gret 1
 glassful
 gonotocont 1
 grapplers
