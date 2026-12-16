@@ -17867,7 +17867,7 @@ dueled
 deathday
 duelers
 duelist
-duelistic 1
+duelistic 2
 dolentissimo
 disinfest
 durgan
