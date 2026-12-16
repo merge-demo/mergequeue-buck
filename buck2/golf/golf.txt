@@ -10520,7 +10520,7 @@ goblinry
 gundie
 graspingness
 galipots 1
-goladar
+goladar 1
 girl
 geometrina
 geodesical
