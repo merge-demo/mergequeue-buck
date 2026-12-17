@@ -1939,7 +1939,7 @@ gushy
 greeve
 guttiness
 galopades
-glorifiers 1
+glorifiers 2
 galliards
 gauffered 1
 grayfishes
