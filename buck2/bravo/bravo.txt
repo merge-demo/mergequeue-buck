@@ -8810,7 +8810,7 @@ binocularly
 binoculars
 binodose
 buckbean
-bari 1
+bari 2
 banalities
 battery
 bedrivels
