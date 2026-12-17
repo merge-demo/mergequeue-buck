@@ -10713,7 +10713,7 @@ gracioso
 guywire 1
 gerbera
 germinated
-gushily
+gushily 1
 gaumless 1
 grate
 gearwheel
