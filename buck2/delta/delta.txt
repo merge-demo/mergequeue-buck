@@ -15463,7 +15463,7 @@ deoxyribonucleic
 duffing
 dopehead
 demonstratory 1
-dope
+dope 1
 divinities
 dompteuse
 doms 1
