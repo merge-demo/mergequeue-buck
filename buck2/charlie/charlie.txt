@@ -21722,7 +21722,7 @@ condo 1
 condoled
 condolence
 calyptro
-condolent
+condolent 1
 cruiserweight
 cuna
 condoler
