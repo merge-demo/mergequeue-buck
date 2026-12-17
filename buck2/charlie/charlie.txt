@@ -1677,7 +1677,7 @@ calory
 clearly
 catalytical
 carboxylating
-caloric
+caloric 1
 caloriduct
 calorie
 claytonia
