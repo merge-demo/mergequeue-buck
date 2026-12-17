@@ -2094,7 +2094,7 @@ disappearance 1
 diabrotica
 disencumbering
 dinoflagellida
-decurvation
+decurvation 1
 dixiecrat
 dauphiness
 diddle
