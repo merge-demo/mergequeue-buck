@@ -14441,7 +14441,7 @@ blackbeetle
 bingee
 bathochromic
 breeds 1
-bowralite
+bowralite 1
 banquette
 bigamy
 bursal
