@@ -12617,7 +12617,7 @@ definitise 1
 dephase
 dae
 disinvagination
-deepfroze
+deepfroze 1
 directs
 dargsman
 decupled
