@@ -1372,7 +1372,7 @@ eucalyptol
 echelon
 examinative 1
 efficacy
-envying
+envying 1
 ethene
 efficacies
 endochylous
