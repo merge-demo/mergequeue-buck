@@ -10152,7 +10152,7 @@ ambrosiaceae
 adoptabilities
 ambrosias
 argine
-ambrosiate
+ambrosiate 1
 affords
 altarwise
 ambrosine
