@@ -11262,7 +11262,7 @@ finbacks 1
 forrit
 funster
 furans
-furacious
+furacious 1
 file
 farces
 frabjous
