@@ -1076,7 +1076,7 @@ esculic
 envergure 1
 exostotic
 edible
-expeditive
+expeditive 1
 embase
 endothelial
 embeddable
