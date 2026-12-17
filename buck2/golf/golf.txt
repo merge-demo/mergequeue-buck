@@ -10228,7 +10228,7 @@ galusha
 geissospermin
 gainsays
 glaucous 1
-gowpin 1
+gowpin 2
 gweduck
 gobbet
 gunless 1
