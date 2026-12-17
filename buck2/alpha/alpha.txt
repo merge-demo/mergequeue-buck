@@ -4621,7 +4621,7 @@ aq 1
 avicularian
 advocatress
 audiovisuals 1
-advoteresse
+advoteresse 1
 anastrophe
 apish
 advt
