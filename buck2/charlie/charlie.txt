@@ -10868,7 +10868,7 @@ connectedness
 chippers
 coefficient
 chippewas
-chippy 1
+chippy 2
 cobishop
 cometic
 chloralose
