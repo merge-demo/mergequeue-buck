@@ -15570,7 +15570,7 @@ donsky
 donum
 donzel
 discovering
-doubt 1
+doubt 2
 divelled
 diathermize
 donzels
