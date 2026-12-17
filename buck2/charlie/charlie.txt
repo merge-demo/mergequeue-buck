@@ -29113,7 +29113,7 @@ carryover
 capered
 curine
 crinkled
-crinkly
+crinkly 1
 chloroacetate
 carcassless
 crinklier
