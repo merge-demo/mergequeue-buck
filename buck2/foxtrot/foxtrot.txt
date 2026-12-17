@@ -3313,7 +3313,7 @@ fideicommissaries
 fungus 1
 flirtling
 finesser
-faon
+faon 1
 forevermore
 foreward
 flyting
