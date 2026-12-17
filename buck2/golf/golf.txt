@@ -4842,7 +4842,7 @@ greeted
 geometroidea
 giggish
 glaciology 1
-glaciomarine
+glaciomarine 1
 guideway
 gypaetus
 griffinism
