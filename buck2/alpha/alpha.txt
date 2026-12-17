@@ -9612,7 +9612,7 @@ alumic
 abesse 1
 alumiferous
 acroamatics
-autoinoculation
+autoinoculation 1
 assument
 amygdaliform
 abominates
