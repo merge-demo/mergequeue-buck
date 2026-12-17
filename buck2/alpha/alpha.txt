@@ -20747,7 +20747,7 @@ amesaces 1
 artificialities
 artillery
 artilleries
-avodire
+avodire 1
 achillein
 apprehensiveness
 aruac
