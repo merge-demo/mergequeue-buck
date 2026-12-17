@@ -11580,7 +11580,7 @@ drinkless
 disconnectedness
 diphtheroidal
 diphead
-disconnecting
+disconnecting 1
 disconnection 1
 diplococcic
 disconnector
