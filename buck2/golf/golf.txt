@@ -4176,7 +4176,7 @@ globuloid
 gelinotte
 graphemic
 glycoproteid
-gastroarthritis 1
+gastroarthritis 2
 goodly
 guaranin
 gemmule
