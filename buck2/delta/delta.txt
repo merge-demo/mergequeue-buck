@@ -17974,7 +17974,7 @@ dukedoms
 decongestive 1
 dukes
 deifical
-deseasonalize
+deseasonalize 1
 dukkeripen
 dehydrase
 dukuma
