@@ -6578,7 +6578,7 @@ erythorbate
 ethnohistorian 1
 epipolism
 enteradenological
-enteral
+enteral 1
 ensuant
 enterectomy
 enterer
