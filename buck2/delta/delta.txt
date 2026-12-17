@@ -13089,7 +13089,7 @@ delimitations
 dustlessness 1
 deutocarbonate
 displicency
-diastyle
+diastyle 1
 dispensatory
 detrain
 develed
