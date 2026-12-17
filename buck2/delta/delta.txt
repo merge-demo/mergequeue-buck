@@ -16959,7 +16959,7 @@ drecks
 dermatherm
 demihorse
 dullness 1
-downcurve
+downcurve 1
 dredgeful
 disintegrate
 discerp
