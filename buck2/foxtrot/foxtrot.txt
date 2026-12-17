@@ -2642,7 +2642,7 @@ farmyardy
 fabric
 falanaka
 freshes
-fluocerite 1
+fluocerite 2
 frumpling
 ferrumination
 fluviatic
