@@ -17236,7 +17236,7 @@ acoma
 amorous
 averruncate
 apophysary
-apophyseal
+apophyseal 1
 anagoge
 anatifa
 antisnob
