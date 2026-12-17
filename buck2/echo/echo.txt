@@ -8381,7 +8381,7 @@ eosin
 equivocating 1
 etherealism
 enhaloes
-euphuist
+euphuist 1
 everylike
 epitomized
 epitomizes
