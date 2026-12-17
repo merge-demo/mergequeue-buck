@@ -4499,7 +4499,7 @@ dividingly
 demicircular
 divulsor
 drowningly
-defence 1
+defence 2
 deceptions
 demicuirass
 doxologies
