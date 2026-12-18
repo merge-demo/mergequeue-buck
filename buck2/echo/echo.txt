@@ -13131,7 +13131,7 @@ euthyneurous 1
 evolved
 enzymic
 extradicted
-equipendent
+equipendent 1
 exfodiate
 enunciators
 eternality
