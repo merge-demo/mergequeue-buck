@@ -9613,7 +9613,7 @@ abesse 1
 alumiferous
 acroamatics
 autoinoculation
-assument
+assument 1
 amygdaliform
 abominates
 arachnoid
