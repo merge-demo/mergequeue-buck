@@ -4860,7 +4860,7 @@ gleg
 gigantize 1
 greenings
 goiterogenic
-gladfulness
+gladfulness 1
 galaxian 1
 geck
 glaciates
