@@ -3494,7 +3494,7 @@ gemul 1
 gewgawry
 gyrfalcon
 gigantological
-gestatory
+gestatory 1
 geriatric
 grivoise
 gastropore
