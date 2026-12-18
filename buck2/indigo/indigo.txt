@@ -992,7 +992,7 @@ iasssjolyoj 1
 iasstmjr 1
 iastmoj 1
 iasu
-iasvi
+iasvi 1
 iasvwehpu
 iasw
 iaswot
