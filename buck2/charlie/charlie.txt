@@ -2377,7 +2377,7 @@ cogs
 companator
 chinbones
 canarian 1
-canaries
+canaries 1
 cohobates
 canarine
 canarium
