@@ -8418,7 +8418,7 @@ ensigncy
 equals 1
 epizoon
 edemic
-emblossom
+emblossom 1
 exulceration
 epinasties
 epulones
