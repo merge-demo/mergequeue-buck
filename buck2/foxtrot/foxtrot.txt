@@ -6265,7 +6265,7 @@ flota 1
 fadingly
 fluxer 1
 forewisdom
-fingerwork
+fingerwork 1
 frisian
 fluidist
 festers
