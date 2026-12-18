@@ -3509,7 +3509,7 @@ cheloniid
 capsuliform 1
 coverup
 capsuling
-clamer
+clamer 1
 capsulitis
 capsulizing
 cabman
