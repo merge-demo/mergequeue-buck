@@ -9528,7 +9528,7 @@ bis
 borussian
 bachelorize
 besputter 1
-bicipitous
+bicipitous 1
 boarfish
 barbacoan
 bys
