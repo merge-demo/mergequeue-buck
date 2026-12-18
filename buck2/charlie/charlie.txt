@@ -2685,7 +2685,7 @@ canion
 churchmanship
 chromophile
 canions
-canistel
+canistel 1
 canjac
 cank
 circumnavigations
