@@ -8786,7 +8786,7 @@ faradization
 fiberglass 1
 floret
 forechurch
-flunking
+flunking 1
 fjerding
 formula
 falcopern 1
