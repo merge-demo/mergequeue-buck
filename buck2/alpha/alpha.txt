@@ -10840,7 +10840,7 @@ ammonia
 ammoniacs
 aleyard 1
 acrisius
-artly
+artly 1
 antitrypsin
 ankaramite
 ammoniated
