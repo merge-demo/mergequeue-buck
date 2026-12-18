@@ -810,7 +810,7 @@ aiel
 atrabiliary 1
 abruptio
 acropolises
-anathematising
+anathematising 1
 abscision
 abruption
 addedly
