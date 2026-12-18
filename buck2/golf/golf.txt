@@ -3935,7 +3935,7 @@ ghat
 geomorphy
 gnoff
 gladatorial 1
-graphicly
+graphicly 1
 gigatons
 gastroschisis
 genetical
