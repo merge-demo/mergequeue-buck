@@ -9335,7 +9335,7 @@ gront
 gamodeme 1
 genuflect
 gangtide 1
-gradines
+gradines 1
 geronomite
 glossas
 goldurn
