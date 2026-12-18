@@ -2228,7 +2228,7 @@ blandiloquous
 barbequing
 bourage
 barricos
-buddler
+buddler 1
 bassoons 1
 barbarise
 barbarised 1
