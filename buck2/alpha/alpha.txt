@@ -24118,7 +24118,7 @@ amenable
 acutate
 accelerating
 aureoles
-autunite
+autunite 1
 antiresonator 1
 autoimmunizing 1
 acrorrheuma
