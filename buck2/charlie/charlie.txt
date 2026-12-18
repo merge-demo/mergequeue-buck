@@ -22668,7 +22668,7 @@ contractiveness
 chrysatropic
 calmato
 conoidic
-chessboard 1
+chessboard 2
 contributor
 conoidically
 camphanyl
