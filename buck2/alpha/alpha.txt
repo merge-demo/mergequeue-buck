@@ -4256,7 +4256,7 @@ annoyful
 akhlame 1
 alumen
 abime
-abaka
+abaka 1
 anencephaly
 atavism
 adreamed
