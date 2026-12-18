@@ -31156,7 +31156,7 @@ centrode
 cupfulfuls
 canvassing 1
 cupid
-cupidinous
+cupidinous 1
 cupidities
 congealment
 cupidon
