@@ -3426,7 +3426,7 @@ caprificate
 canyon
 caprifig
 constructionally 1
-caprifole
+caprifole 1
 caprifoliaceae
 caprifolium
 cincinnatia
