@@ -3025,7 +3025,7 @@ fiascos
 ferricyanogen
 ferrotype
 fulgurantly 1
-fortepiano
+fortepiano 1
 flukily
 forasmuch
 friendliwise
