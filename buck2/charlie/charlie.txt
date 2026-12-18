@@ -21143,7 +21143,7 @@ couplets
 crash
 conceders
 coenobite
-concedes
+concedes 1
 chao
 calchaquian
 crampfishes
