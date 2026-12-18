@@ -5995,7 +5995,7 @@ chatelainry
 cathodes
 cuckstool
 cathodograph
-conjurers
+conjurers 1
 cloacinean
 cathodography
 catspaws
