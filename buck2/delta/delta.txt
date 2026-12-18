@@ -11005,7 +11005,7 @@ disrelation
 disagreing
 dethronable
 dredges 1
-dioptroscopy
+dioptroscopy 1
 demonlike
 disseizure
 dayblush
