@@ -15942,7 +15942,7 @@ cinchonizing
 clergy
 clergyable
 cotoneaster
-clergylike 1
+clergylike 2
 cyclos
 clergymen
 chandleries
