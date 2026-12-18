@@ -6481,7 +6481,7 @@ disencumber
 diffusedly
 deranged
 descanted
-descants 1
+descants 2
 discourtesies
 diastatic
 denunciatory
