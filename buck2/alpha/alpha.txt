@@ -17686,7 +17686,7 @@ aponeuroses
 autogeneses
 angia
 alborak
-applausively
+applausively 1
 acquirability
 arced
 averages
