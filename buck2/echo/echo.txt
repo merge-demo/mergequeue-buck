@@ -13904,7 +13904,7 @@ etheria
 esthesio
 extrameridional 1
 extrametrical
-eccl
+eccl 1
 extramission
 erythrism
 expiscated
