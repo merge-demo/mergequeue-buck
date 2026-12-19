@@ -5380,7 +5380,7 @@ gruelings
 gingal
 graph
 gammadion
-gliddery 1
+gliddery 2
 gloaters
 gemmary
 gritrock
