@@ -9664,7 +9664,7 @@ grueled
 ghana
 guipures 1
 gamogony
-gibuses
+gibuses 1
 gowdie
 gastroscopy
 gascons
