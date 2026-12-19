@@ -22909,7 +22909,7 @@ chromatone
 chandi
 chordata 1
 cardamums
-consideringly
+consideringly 1
 cotterway
 considers
 chequeen
