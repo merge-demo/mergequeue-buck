@@ -17372,7 +17372,7 @@ apostrophising 1
 assembly 1
 airmobile
 apostrophus
-apotactic
+apotactic 1
 auditioning
 apotactici
 agriculturalist
