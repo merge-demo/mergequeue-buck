@@ -14193,7 +14193,7 @@ disuse
 desquamate
 disbranching
 diapensiaceous
-disuses
+disuses 1
 disutility
 disutilize
 doldrum
