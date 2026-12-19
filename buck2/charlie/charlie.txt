@@ -6354,7 +6354,7 @@ causeuses
 cannellated
 causewaying
 clubfeet
-causidical
+causidical 1
 causon
 counterassurance
 caustical
