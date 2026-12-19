@@ -11582,7 +11582,7 @@ diphtheroidal
 diphead
 disconnecting
 disconnection 1
-diplococcic
+diplococcic 1
 disconnector
 demicannon
 denotable
