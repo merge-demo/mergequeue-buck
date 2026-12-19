@@ -6440,7 +6440,7 @@ fairs
 fibrinolysis
 fungi
 fistulariidae
-finery
+finery 1
 flapjack 1
 fluorotic
 firring
