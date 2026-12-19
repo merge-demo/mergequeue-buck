@@ -13137,7 +13137,7 @@ arrace
 antidynastical
 anabolite
 animala
-animalic 1
+animalic 2
 avunculize
 amusgo
 animalier
