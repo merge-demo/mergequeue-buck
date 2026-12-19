@@ -5816,7 +5816,7 @@ bizarrely
 bromids 1
 benevolences
 bemata
-beleaps
+beleaps 1
 bestorm
 bldg
 bricks
