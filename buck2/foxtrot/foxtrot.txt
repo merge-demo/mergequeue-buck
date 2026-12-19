@@ -3765,7 +3765,7 @@ folliculina
 fertilizability
 funnily 1
 flippantness
-faultlessly
+faultlessly 1
 fortressed
 frizettes
 furoate
