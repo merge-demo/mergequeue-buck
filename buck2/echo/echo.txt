@@ -8849,7 +8849,7 @@ endocellular
 eremitism
 euploidy
 ecuelling
-epitheloid 2
+epitheloid 3
 enkernel
 ecospecifically
 esthesiometer
