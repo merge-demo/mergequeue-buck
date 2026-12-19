@@ -21971,7 +21971,7 @@ configure
 configures
 coxcombry
 confinable
-confine 1
+confine 2
 comports
 confined
 cadging
