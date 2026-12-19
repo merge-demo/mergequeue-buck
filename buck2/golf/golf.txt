@@ -5252,7 +5252,7 @@ grissons
 gloamings
 gaited 1
 gemmipara
-golgi
+golgi 1
 genuflectory
 glucolipin
 golf
