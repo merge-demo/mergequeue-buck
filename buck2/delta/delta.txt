@@ -7958,7 +7958,7 @@ demicylinder
 defunctive
 downsteepy 1
 diathermal
-decimeters
+decimeters 1
 dextroaural
 diacanthous
 dismes
