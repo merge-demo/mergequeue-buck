@@ -3302,7 +3302,7 @@ coilers
 caplin
 caplins
 coherald 1
-capmaking
+capmaking 1
 combatter
 capnodium
 capnoides
