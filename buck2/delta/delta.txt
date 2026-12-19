@@ -50,7 +50,7 @@ discursiveness 1
 dacryocyst
 dacryocystitis
 diarchial
-diseasefulness
+diseasefulness 1
 dacryocystoptosis
 dunder
 dacryocystosyringotomy
