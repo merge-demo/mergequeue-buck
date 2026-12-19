@@ -10105,7 +10105,7 @@ dobrao
 defraudation 1
 debruised
 disquiets
-dieties
+dieties 1
 deodar
 dynast
 deaminating
