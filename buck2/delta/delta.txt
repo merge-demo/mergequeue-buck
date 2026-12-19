@@ -13644,7 +13644,7 @@ dialecticism
 dashboard 1
 dignitarial
 distractedness 1
-dolce
+dolce 1
 def
 dissimilars
 dorize
