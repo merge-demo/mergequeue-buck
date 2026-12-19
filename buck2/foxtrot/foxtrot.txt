@@ -11411,7 +11411,7 @@ flushboard
 feasor 1
 flocculose
 furniture
-flummoxing
+flummoxing 1
 frustrable
 footlicking
 furl 1
