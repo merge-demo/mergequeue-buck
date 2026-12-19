@@ -566,7 +566,7 @@ entrained
 erythrene
 escolars
 endoperitonitis 1
-effeminating
+effeminating 1
 emotively
 episiorrhaphy
 echinulated
