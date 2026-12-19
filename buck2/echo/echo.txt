@@ -3698,7 +3698,7 @@ entify
 embryonic
 encyrtidae
 erythromycin
-expectant 1
+expectant 2
 elec
 eluates
 effluvium
