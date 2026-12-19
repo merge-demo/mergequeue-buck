@@ -12087,7 +12087,7 @@ demerits
 disentitled
 didelphine 1
 disjune
-disentitlement
+disentitlement 1
 dudishly
 drepanaspis
 disentombment
