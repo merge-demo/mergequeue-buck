@@ -6571,7 +6571,7 @@ duckfooted
 duet
 dermol
 danburite
-desdemona
+desdemona 1
 disinvest 2
 desecrated
 dilemmatical
