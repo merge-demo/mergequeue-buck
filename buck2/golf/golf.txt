@@ -5249,7 +5249,7 @@ gleys
 gynecopathic
 grindery
 grissons
-gloamings
+gloamings 1
 gaited 1
 gemmipara
 golgi
