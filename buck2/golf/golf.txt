@@ -7961,7 +7961,7 @@ gloucester 1
 gulas
 grandfathers
 gangster
-gaboons
+gaboons 1
 galvanotaxis
 glossina 1
 goniatitid
