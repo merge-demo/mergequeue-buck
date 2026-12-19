@@ -1965,7 +1965,7 @@ acardite
 archigony
 adangle
 acetize
-assertions
+assertions 1
 acetla
 acetoacetate
 alkyls
