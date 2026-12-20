@@ -247,7 +247,7 @@ aselline 1
 apostate
 abraded 1
 acantholysis
-adenomata
+adenomata 1
 abbreviates
 achariaceous
 abbreviation
