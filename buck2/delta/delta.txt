@@ -5073,7 +5073,7 @@ dendraspis
 doomwatcher
 daler 1
 disilicide
-dendraxon
+dendraxon 1
 decolorizer
 delightsome
 dendriform
