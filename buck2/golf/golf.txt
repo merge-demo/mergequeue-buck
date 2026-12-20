@@ -5608,7 +5608,7 @@ girdlecake
 grossular
 grabman
 groundwall 1
-goldseed
+goldseed 1
 grisping
 guayroto
 glochid
