@@ -11223,7 +11223,7 @@ christiania
 chlorenchyma
 coassistance
 chlorguanide 1
-chlorhexidine
+chlorhexidine 1
 coemperor
 chlorhydric
 chloriamb
