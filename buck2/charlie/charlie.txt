@@ -15044,7 +15044,7 @@ carney 1
 coenobitism
 civilness
 crowing
-civism
+civism 1
 civisms
 chloralizing
 civitan
