@@ -18190,7 +18190,7 @@ daniel
 dinucleotide 1
 dorsulum
 diereses
-duncical
+duncical 1
 delamination
 dharani
 dispensary
