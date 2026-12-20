@@ -4652,7 +4652,7 @@ attraction
 autem 1
 aedile
 adject
-aediles
+aediles 1
 aknee
 airbursts
 aedileship
