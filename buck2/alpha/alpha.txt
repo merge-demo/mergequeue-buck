@@ -23945,7 +23945,7 @@ admiringly
 aster
 anthropometrically
 autoabstract
-ambisextrous
+ambisextrous 1
 amphibiousness
 annatto
 acrology
