@@ -497,7 +497,7 @@ dustblu
 defoliant 1
 disrupter
 dozily
-daleths
+daleths 1
 dislustering
 dalf
 daliance
