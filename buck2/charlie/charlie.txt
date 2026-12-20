@@ -8236,7 +8236,7 @@ causewayed 1
 chalazoidite
 cercarias
 chalazoin
-candytuft
+candytuft 1
 charvet
 chalcanth
 chalcedony
