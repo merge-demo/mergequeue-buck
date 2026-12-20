@@ -8472,7 +8472,7 @@ disclike
 delabialized
 dumfounderment 1
 deciares
-demioctagonal
+demioctagonal 1
 dispatchers
 diametral
 diametric
