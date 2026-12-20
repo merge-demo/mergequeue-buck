@@ -14534,7 +14534,7 @@ ammino
 arizonian
 aphototropic
 alroot
-asheries
+asheries 1
 anthropomorphically
 avowed 1
 amphrysian
