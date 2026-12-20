@@ -22552,7 +22552,7 @@ conn
 connaraceous
 connascency
 connate
-connately
+connately 1
 connateness
 crinate
 colonizability
