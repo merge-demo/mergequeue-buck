@@ -7814,7 +7814,7 @@ dramatisable
 devon
 devons 1
 desirability
-devoration
+devoration 1
 dadaists
 dairyings
 devoted
