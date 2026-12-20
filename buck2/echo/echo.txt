@@ -12591,7 +12591,7 @@ eaglestone
 escheat
 earthpeas
 embrawn
-epsomite
+epsomite 1
 etymologist 1
 euphon
 ethion
