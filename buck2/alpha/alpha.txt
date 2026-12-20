@@ -1976,7 +1976,7 @@ acetometer
 acetometry
 accroachment
 affidavits
-aleurites
+aleurites 1
 acetonaemic
 acetonemic
 advances
