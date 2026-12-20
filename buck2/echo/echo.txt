@@ -10917,7 +10917,7 @@ enchondrosis
 euphoriant
 eaglewood
 euploidies 1
-euphorically
+euphorically 1
 euphotide
 excommunicate
 esd
