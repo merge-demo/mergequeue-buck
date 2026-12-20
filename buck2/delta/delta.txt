@@ -2450,7 +2450,7 @@ dendritiform
 denizenize
 disimprisonment
 dissipable
-dietetist 1
+dietetist 2
 dolently
 designs
 decyne
