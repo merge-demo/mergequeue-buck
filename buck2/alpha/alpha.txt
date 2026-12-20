@@ -4858,7 +4858,7 @@ aneared
 avoset
 adoptionism
 aerocraft 1
-arbutes
+arbutes 1
 aspheterize 1
 amas
 amoebous
