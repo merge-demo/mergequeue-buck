@@ -9772,7 +9772,7 @@ hozsacf
 hozsorecie 1
 hozsst
 hozt
-hoztafyriq
+hoztafyriq 1
 hoztvafs
 hozu
 hozun
