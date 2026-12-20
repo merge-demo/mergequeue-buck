@@ -8714,7 +8714,7 @@ bimillionaire 1
 buoyancies
 battish
 bubblingly
-bimodule
+bimodule 1
 bimong
 buckeroo
 bimonthlies
