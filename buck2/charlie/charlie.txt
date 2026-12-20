@@ -24247,7 +24247,7 @@ convulsant
 convulse 1
 convulsedly
 compulsiveness
-circuity
+circuity 1
 chorion
 choky
 carolyn
