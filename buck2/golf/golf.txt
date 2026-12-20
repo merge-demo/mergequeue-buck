@@ -10537,7 +10537,7 @@ ghillie
 griffinhood
 gossipingly
 gudesakes
-gentamicin
+gentamicin 1
 gunge 1
 germinability
 gunjah
