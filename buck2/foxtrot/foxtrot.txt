@@ -1031,7 +1031,7 @@ flannelly
 firesafety 1
 flourishing
 farinosel
-foussa
+foussa 1
 fulfill
 farmeress
 fireling
