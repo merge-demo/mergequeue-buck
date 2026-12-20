@@ -10023,7 +10023,7 @@ cherrystone
 canephors
 cephalotripsy
 chersydridae
-chert
+chert 1
 childishness
 calcarate
 controvert
