@@ -182,7 +182,7 @@ golfer
 goaled
 gabarit
 gammacism
-groschen 1
+groschen 2
 gavage
 gelled
 garred 1
