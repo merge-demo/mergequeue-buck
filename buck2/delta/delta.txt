@@ -6878,7 +6878,7 @@ deifies
 desmoscolecidae
 drossless 1
 desmosite
-desemer
+desemer 1
 dispositor
 desoeuvre
 dewlight
