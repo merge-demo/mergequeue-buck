@@ -3069,7 +3069,7 @@ jekkqs
 jekl
 jekldroke
 jekn 1
-jeknlosihna
+jeknlosihna 1
 jeko
 jekpc
 jekpkralejmc
