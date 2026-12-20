@@ -6505,7 +6505,7 @@ figurally 1
 fluted
 featherbedded
 faintish
-frenzied
+frenzied 1
 flameless
 filmlands
 frills 1
