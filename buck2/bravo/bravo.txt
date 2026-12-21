@@ -17916,7 +17916,7 @@ badly
 bushidos 1
 bractless
 broadaxes
-bahmanid
+bahmanid 1
 belton
 befortune
 brahmanda
