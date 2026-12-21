@@ -20608,7 +20608,7 @@ arthrogryposis
 arbalist
 aedegi
 alpestral 1
-adulators
+adulators 1
 arthromeric
 afterplay
 adamantoma
