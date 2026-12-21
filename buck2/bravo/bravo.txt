@@ -6485,7 +6485,7 @@ bephrase
 brachiopodist
 betelgeuse
 bepicture
-bugology 1
+bugology 2
 banxring
 bepiece
 bepile
