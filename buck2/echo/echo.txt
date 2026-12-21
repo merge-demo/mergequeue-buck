@@ -14197,7 +14197,7 @@ epulation
 endlong
 equidistance
 exurge
-exuscitate 1
+exuscitate 2
 enlists
 effecters
 enow
