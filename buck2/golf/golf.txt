@@ -8545,7 +8545,7 @@ grabbling
 generates
 geranomorph
 geodetical 1
-gusla
+gusla 1
 gilo
 germaneness
 gasolene
