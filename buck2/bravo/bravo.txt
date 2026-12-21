@@ -10365,7 +10365,7 @@ blanches
 buntlines
 brawlingly
 besnows 1
-blancmanges
+blancmanges 1
 behovely
 biggest
 boskets
