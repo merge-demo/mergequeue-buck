@@ -5229,7 +5229,7 @@ endolymphatic 1
 ectobatic
 eskers
 electromagnetic
-eluviums
+eluviums 1
 exitus
 elusive
 endolysin
