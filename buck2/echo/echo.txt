@@ -7288,7 +7288,7 @@ endothorax 1
 eosinoblast
 ennage
 equulei
-eosinophile 1
+eosinophile 2
 emptyhearted
 euonymuses
 empolder
