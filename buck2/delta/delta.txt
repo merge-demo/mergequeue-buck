@@ -5677,7 +5677,7 @@ depilating 1
 depilatory
 depilatories
 discos
-decerniture
+decerniture 1
 delineation
 depilitant
 deplace
