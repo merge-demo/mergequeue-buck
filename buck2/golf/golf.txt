@@ -10567,7 +10567,7 @@ gaun
 gerbo
 gesneraceae
 gyneocracy
-gallivanter 1
+gallivanter 2
 grasset
 gunmetal
 grecoue
