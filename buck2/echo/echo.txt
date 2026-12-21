@@ -3387,7 +3387,7 @@ emetine
 equivokes
 eremopteris
 ethanethiol 1
-electrotechnics 1
+electrotechnics 2
 embarge
 espier
 enteropneustal
