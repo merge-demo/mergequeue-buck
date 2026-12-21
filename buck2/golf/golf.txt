@@ -10051,7 +10051,7 @@ geomorphologist
 gondoliers 1
 ginn
 gueridons 1
-gasking
+gasking 1
 garnering
 gongman
 galette
