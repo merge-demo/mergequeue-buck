@@ -6339,7 +6339,7 @@ elenchtic
 ensanguine
 eloquent 1
 enlargingly
-emporium
+emporium 1
 ergotin
 eschar
 euchred
