@@ -10565,7 +10565,7 @@ framable
 formylate 1
 feracities
 florins
-founds
+founds 1
 fertilizations
 fatidical
 falcade
