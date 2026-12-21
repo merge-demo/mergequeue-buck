@@ -5518,7 +5518,7 @@ cataclinal
 cataclysmal
 coumbite
 cataclysmatist
-cataclysmic
+cataclysmic 1
 cataclysmically
 crowboot
 cpm
