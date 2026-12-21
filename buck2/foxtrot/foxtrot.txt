@@ -4215,7 +4215,7 @@ fibrospongiae
 fruitlessness
 finialed 1
 fragmentally
-flagrant
+flagrant 1
 fibrilliform
 finnish
 firefighting
