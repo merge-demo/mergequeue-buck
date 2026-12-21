@@ -6395,7 +6395,7 @@ car
 cribbers
 cilantro
 cautery
-cauteries
+cauteries 1
 cauterisation
 couche
 cauterise
