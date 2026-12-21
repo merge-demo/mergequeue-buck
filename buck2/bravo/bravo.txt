@@ -16366,7 +16366,7 @@ biter
 brulee
 breathily
 beknottedness
-belligerence
+belligerence 1
 buzzardly 1
 brulzies
 biloculate
