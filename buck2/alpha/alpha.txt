@@ -15441,7 +15441,7 @@ anhedonic
 afterstrain 1
 adversa
 argenton
-adjurations
+adjurations 1
 airliners 1
 alogical
 antimechanism 1
