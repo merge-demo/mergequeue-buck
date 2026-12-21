@@ -10767,7 +10767,7 @@ gloam
 graminin
 gorhen
 gimbals 1
-gallium
+gallium 1
 glamourie
 geranyl
 gibblegable
