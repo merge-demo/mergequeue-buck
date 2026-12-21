@@ -17764,7 +17764,7 @@ albuminaturia
 alluringly
 applosion
 applosive
-ataxia
+ataxia 1
 antiguan
 aortorrhaphy
 azoxybenzene
