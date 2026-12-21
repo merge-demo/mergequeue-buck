@@ -6385,7 +6385,7 @@ factionism 1
 fragrantness
 floreal
 funiliform
-finick
+finick 1
 fetichic
 ferinely
 fluoroform
