@@ -18873,7 +18873,7 @@ amninia
 adherer
 anatropia
 archidiaconate
-archididascalos 1
+archididascalos 2
 arouse
 archidome
 astronomers
