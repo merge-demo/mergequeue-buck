@@ -6624,7 +6624,7 @@ egyptianism 1
 expulsatory
 enterocoela
 eructed
-execrate
+execrate 1
 epaleaceous 1
 easterliness
 enteroepiplocele
