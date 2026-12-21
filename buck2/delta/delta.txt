@@ -3333,7 +3333,7 @@ dolabre
 decigram
 dartrous
 definish
-decolored 1
+decolored 2
 decapitalization
 definite
 definitely
