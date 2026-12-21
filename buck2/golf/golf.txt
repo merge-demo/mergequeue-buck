@@ -1050,7 +1050,7 @@ garvock 1
 gerardias
 gorgonin
 gompholobium
-ganglioid
+ganglioid 1
 ganglioma
 gangliomas
 ganglionate
