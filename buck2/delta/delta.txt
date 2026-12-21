@@ -16332,7 +16332,7 @@ downsized
 druggeries
 dochmiac 1
 duchess
-discobolus
+discobolus 1
 dismasts
 dicoelous
 daven
