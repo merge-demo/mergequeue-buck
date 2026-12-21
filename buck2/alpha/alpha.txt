@@ -1069,7 +1069,7 @@ askew
 abundance
 accurtation 1
 ammoniojarosite
-apparelled
+apparelled 1
 abundancy
 aluminosis
 abundant
