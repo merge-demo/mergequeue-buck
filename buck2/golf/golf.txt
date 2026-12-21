@@ -10711,7 +10711,7 @@ gastrolytic
 gutnic
 gracioso
 guywire 1
-gerbera
+gerbera 1
 germinated
 gushily
 gaumless 1
