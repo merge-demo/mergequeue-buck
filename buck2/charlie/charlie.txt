@@ -15050,7 +15050,7 @@ chloralizing
 civitan
 coxalgic
 civitas
-civite
+civite 1
 caridomorpha
 chinchasuyu
 corrida
