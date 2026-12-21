@@ -1943,7 +1943,7 @@ glorifiers 2
 galliards
 gauffered 1
 grayfishes
-groundwave
+groundwave 1
 garvie
 gonorrhoeic
 gauged
