@@ -13183,7 +13183,7 @@ depositive
 dhava
 dongolas
 diazole 1
-dovetailed
+dovetailed 1
 demoralize
 dysplasia
 demonish
