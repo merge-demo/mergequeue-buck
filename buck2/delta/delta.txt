@@ -8058,7 +8058,7 @@ derfness
 devilment
 daftardar
 dev 1
-dhyana
+dhyana 1
 dhobee
 dhoby
 dhobie 1
