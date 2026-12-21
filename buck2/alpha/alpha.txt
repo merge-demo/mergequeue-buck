@@ -18525,7 +18525,7 @@ arboricolous
 arboriculture
 abject 1
 ateknia
-arte
+arte 1
 aporobranchia
 arborists
 arsmetrike
