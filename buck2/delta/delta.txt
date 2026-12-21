@@ -1631,7 +1631,7 @@ deutsche
 disorientated 1
 didymia
 deisin
-disfranchising
+disfranchising 1
 deliverable
 difficulty 1
 daylong
