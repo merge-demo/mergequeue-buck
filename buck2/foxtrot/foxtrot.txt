@@ -8033,7 +8033,7 @@ flutterer
 fundraise
 fitment 1
 fimble
-faroese
+faroese 1
 footstools
 felsites
 ferroalloy
