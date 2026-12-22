@@ -4088,7 +4088,7 @@ discant
 danize
 delignification
 demurringly
-decimalizing
+decimalizing 1
 delimed 1
 disquisitory
 diphysitism
