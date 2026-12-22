@@ -10906,7 +10906,7 @@ finagler
 foremastmen
 fulgoroidea 1
 furzier
-fruitist
+fruitist 1
 forgeful
 footgrip
 fi
