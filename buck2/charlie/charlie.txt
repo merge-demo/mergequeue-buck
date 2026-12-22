@@ -13327,7 +13327,7 @@ cyclophoric
 counterlife
 cyclophosphamide
 cyclopy
-counteract
+counteract 1
 cyclopia
 coccomyces
 cyclopic
