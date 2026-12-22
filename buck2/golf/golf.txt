@@ -2057,7 +2057,7 @@ gavels
 gavia 1
 geminiform
 gio
-grapheme
+grapheme 1
 gaynesses
 grippit
 girsh
