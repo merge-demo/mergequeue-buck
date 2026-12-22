@@ -21975,7 +21975,7 @@ confine 1
 comports
 confined
 cadging
-confinedly
+confinedly 1
 confiners
 confines
 confining
