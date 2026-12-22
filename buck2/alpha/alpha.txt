@@ -14190,7 +14190,7 @@ ancor
 alismoid
 alexiterical
 antergic 1
-aspic
+aspic 1
 autodetector
 atlee
 amarillo
