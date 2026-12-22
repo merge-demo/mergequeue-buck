@@ -8594,7 +8594,7 @@ daphnioid
 diapirs
 diaplases
 disk 1
-deprived
+deprived 1
 dinosaurian
 destroying
 doormaking
