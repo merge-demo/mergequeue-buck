@@ -204,7 +204,7 @@ gerrymandering
 goslings
 gomashta 1
 greyest
-gaius
+gaius 1
 glug
 gambiers
 gentleness
