@@ -6231,7 +6231,7 @@ gamopetalae 1
 gp 1
 galactophagist
 glucosamine
-goaty
+goaty 1
 glissade
 gonfalons
 gastroenteroanastomosis
