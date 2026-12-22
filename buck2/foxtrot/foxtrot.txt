@@ -10610,7 +10610,7 @@ farceurs
 flative
 forseen
 fractile
-ferity 1
+ferity 2
 franc
 forswearing
 flumped
