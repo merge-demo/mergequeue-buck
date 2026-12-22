@@ -2149,7 +2149,7 @@ fornical
 foliature 1
 fitch
 fawnier
-fezzy
+fezzy 1
 fallenness
 flypapers
 fraudulently
