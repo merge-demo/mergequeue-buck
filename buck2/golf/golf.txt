@@ -8669,7 +8669,7 @@ goopy
 geyser
 glossless
 gateado 1
-gritty
+gritty 1
 gres
 gymnosoph
 galerum
