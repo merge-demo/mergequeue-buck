@@ -17713,7 +17713,7 @@ demipauldron
 discriminable
 durables
 dedifferentiation
-decanonization 1
+decanonization 2
 dubbins
 dicarbonate
 dubiety
