@@ -3431,7 +3431,7 @@ goldwater
 gerrymanders
 guilts 1
 genitofemoral 1
-goldenrod
+goldenrod 1
 gers
 gliffs
 gershonite
