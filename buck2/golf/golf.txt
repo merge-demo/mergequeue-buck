@@ -4454,7 +4454,7 @@ gobby
 giobertite
 grazierdom 1
 grainsickness
-gosplan
+gosplan 1
 gammelost
 graminology
 gommelin
