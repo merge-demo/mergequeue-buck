@@ -5675,7 +5675,7 @@ discommodate
 dispiritedness
 depilating 1
 depilatory
-depilatories
+depilatories 1
 discos
 decerniture
 delineation
