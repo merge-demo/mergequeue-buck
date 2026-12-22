@@ -875,7 +875,7 @@ dannebrog
 diactinism 1
 defiantness
 dieback
-deuteronomistic
+deuteronomistic 1
 dummerer
 diagnostication
 dori
