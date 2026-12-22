@@ -627,7 +627,7 @@ floaty
 falsifying
 falunian
 fertilisation
-fanum
+fanum 1
 fauster 1
 frowstier
 flyways 1
