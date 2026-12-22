@@ -5514,7 +5514,7 @@ afterdeal
 afterdeck
 aerial
 afterform 1
-actuarial
+actuarial 1
 aerolith
 aristos
 aftergas
