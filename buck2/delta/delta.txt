@@ -13099,7 +13099,7 @@ dispensed
 dabbed
 disglory
 diactine 1
-dispensingly
+dispensingly 1
 dispensive
 daggered
 dispeople
