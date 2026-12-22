@@ -3233,7 +3233,7 @@ anoine
 acuities 2
 aerologic
 antiendotoxin 1
-antizymic
+antizymic 1
 archfire
 algerita
 ayond
