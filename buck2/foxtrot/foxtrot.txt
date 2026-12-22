@@ -1647,7 +1647,7 @@ fluible 1
 flamboyantly 1
 furbelowed 2
 focally
-fice
+fice 1
 feaberry
 ferrandin
 frike
