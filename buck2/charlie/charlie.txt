@@ -20956,7 +20956,7 @@ comprobation
 comproduce
 cookless
 celebes
-compromise
+compromise 1
 crowflower
 clistothecia
 comminister
