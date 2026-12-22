@@ -3160,7 +3160,7 @@ gellant
 gavotte
 glowered 1
 ginnings
-goat
+goat 1
 graduating
 gelechiidae
 geoscopy
