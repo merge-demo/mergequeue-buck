@@ -4053,7 +4053,7 @@ deposited
 disvantage
 delicate
 disposingly
-delicately 1
+delicately 2
 denier
 darknesses
 domicil
