@@ -15974,7 +15974,7 @@ coinventor
 carryovers
 cobstone
 clerkdom
-clerkery
+clerkery 1
 clerkess
 caligated
 cypraeid
