@@ -11518,7 +11518,7 @@ bemurmurs
 blunged 1
 bourrasque
 blunger
-blunk
+blunk 1
 berrypicker
 bdellid
 blameworthiness
