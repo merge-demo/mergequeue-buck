@@ -1259,7 +1259,7 @@ garbler
 gradings
 greasers
 galliardly 1
-grognard
+grognard 1
 geneki
 griffes
 gapper
