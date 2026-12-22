@@ -813,7 +813,7 @@ bibliophagist
 baffler 1
 benjamins
 biffed
-belone
+belone 1
 bafflers
 baffling
 bafflingly
