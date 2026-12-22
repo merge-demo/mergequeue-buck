@@ -7611,7 +7611,7 @@ grabouche
 gripsack 1
 gigolo 1
 gerenda
-garpike
+garpike 1
 gilbertite
 gubernacula
 glacialist
