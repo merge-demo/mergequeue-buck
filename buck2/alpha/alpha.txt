@@ -5888,7 +5888,7 @@ actinocrinidae
 achroiocythemia
 asthenic
 ambisporangiate 1
-aggenerate
+aggenerate 1
 agger
 aleukaemic
 autostoper
