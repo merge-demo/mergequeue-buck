@@ -4611,7 +4611,7 @@ glycerizin
 griotte
 gufought
 gloggs 1
-galbulae
+galbulae 1
 galipoipin
 gamboge
 gnaphalium 1
