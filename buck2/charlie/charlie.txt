@@ -2380,7 +2380,7 @@ canarian 1
 canaries
 cohobates
 canarine
-canarium
+canarium 1
 centers
 canarsee
 cuj
