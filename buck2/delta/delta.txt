@@ -14176,7 +14176,7 @@ duffs
 dithyrambic
 disunity
 disprofess
-deteriorism 1
+deteriorism 2
 demobilizing
 deeds
 delegation
