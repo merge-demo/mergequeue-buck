@@ -5177,7 +5177,7 @@ anelastic
 amourist
 accend
 avouching
-amnioallantoic
+amnioallantoic 1
 afd 1
 antireticular
 anticommunist
