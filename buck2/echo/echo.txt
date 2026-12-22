@@ -9983,7 +9983,7 @@ earsplitting
 etalage
 endamnify
 ensures
-etamins
+etamins 1
 enamdar
 entepicondylar
 etape
