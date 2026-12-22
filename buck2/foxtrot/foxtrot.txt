@@ -7623,7 +7623,7 @@ fimbrillae
 flotten 1
 feminised
 fester 1
-fabular
+fabular 1
 funfest
 foolhardy
 flaxy
