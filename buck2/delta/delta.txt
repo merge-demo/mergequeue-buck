@@ -10970,7 +10970,7 @@ disaffiliated
 duodrama
 disaffinity
 disaffirmance
-dheri 1
+dheri 2
 dictyosiphon
 disaffirmation
 decidedness
