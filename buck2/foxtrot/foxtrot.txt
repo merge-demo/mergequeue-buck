@@ -7192,7 +7192,7 @@ faecalith
 flites
 forthteller 1
 footless
-footlights
+footlights 1
 fratries 1
 ficoides
 forearming
