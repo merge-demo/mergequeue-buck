@@ -18137,7 +18137,7 @@ algeria
 aquaplane
 accustomed
 artware
-allegoricalness
+allegoricalness 1
 allodiary
 astigmatically
 aquaregia 1
