@@ -2177,7 +2177,7 @@ camphoroyl
 clerkliest
 camporee
 camphorone
-camphorweed
+camphorweed 1
 camphorwood
 cotan
 campi
