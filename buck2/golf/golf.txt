@@ -812,7 +812,7 @@ guetar
 grazeable 1
 goldenrods
 gyppo
-gletty
+gletty 1
 galoots
 granose
 ginney
