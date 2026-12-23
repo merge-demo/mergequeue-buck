@@ -9410,7 +9410,7 @@ bridegroom 1
 begettal
 bobwood
 bovidae
-boga
+boga 1
 birectangular
 burh
 bireme
