@@ -6029,7 +6029,7 @@ focusless
 freakish 1
 frottage
 fluty
-floreating
+floreating 1
 folletto
 flabbiness
 fresco
