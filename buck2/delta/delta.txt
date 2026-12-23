@@ -6893,7 +6893,7 @@ dealbation
 desolateness
 deadheading
 desolates
-desolating 1
+desolating 2
 doffers
 drabber
 diabasic
