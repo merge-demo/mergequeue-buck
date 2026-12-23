@@ -11252,7 +11252,7 @@ featherwork
 funnels
 fourer
 funny 1
-fundamentality
+fundamentality 1
 flagellants
 frumaryl
 filibusterer
