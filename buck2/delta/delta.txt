@@ -6210,7 +6210,7 @@ decemvir 1
 derivativeness
 dacoit
 derivedness
-dawks
+dawks 1
 deriver
 devotees
 disvaluation
