@@ -28964,7 +28964,7 @@ cicindelid
 countervengeance
 cigaret
 cricketlike
-coercibility
+coercibility 1
 crickle
 chandrakanta
 charlatanical
