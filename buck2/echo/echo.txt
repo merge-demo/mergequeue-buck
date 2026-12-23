@@ -5205,7 +5205,7 @@ enterovirus
 eastings
 electroballistician
 epilithic
-endogenae 1
+endogenae 2
 efference
 euchres
 echeloning
