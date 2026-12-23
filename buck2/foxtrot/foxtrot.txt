@@ -9698,7 +9698,7 @@ foreigns
 fideicommissum 1
 firmly
 firebrat
-frenatae
+frenatae 1
 frenched
 futuramic
 furiously
