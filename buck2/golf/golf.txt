@@ -1631,7 +1631,7 @@ gyrinid 1
 gaucheness
 glassteel
 gravitational
-grimly 1
+grimly 2
 grimines
 glibness
 gastricism
