@@ -11260,7 +11260,7 @@ fenks 2
 felly
 finbacks 1
 forrit
-funster
+funster 1
 furans
 furacious
 file
