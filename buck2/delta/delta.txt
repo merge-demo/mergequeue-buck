@@ -8876,7 +8876,7 @@ debituminize
 deflexure
 domiciliating
 dicacity 1
-deodorising
+deodorising 1
 dicaeidae
 dwarfed 1
 dinergate
