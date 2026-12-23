@@ -4648,7 +4648,7 @@ assyriologist
 aedeagus
 aviculture
 aedicule
-attraction
+attraction 1
 autem 1
 aedile
 adject
