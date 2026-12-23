@@ -10627,7 +10627,7 @@ diplomats
 dysporomorph
 drawfile 1
 diphtheritic
-diplonema 1
+diplonema 2
 deuteric
 detritus
 dunnaged
