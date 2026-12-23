@@ -17602,7 +17602,7 @@ antheximeter
 appendotome
 activist 1
 astroid
-adjoining
+adjoining 1
 appentice
 agrobiological
 adjudges
