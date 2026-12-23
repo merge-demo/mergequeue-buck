@@ -6457,7 +6457,7 @@ electromyography
 espave
 espousal
 expandibility 1
-ensnared
+ensnared 1
 ensnarer
 echinostoma
 eobionts
