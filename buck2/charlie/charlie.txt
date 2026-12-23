@@ -11650,7 +11650,7 @@ cholesterol
 clepsydrae
 cholesterolemia
 cholesteroluria
-choletelin
+choletelin 1
 controversial 1
 chack
 choline
