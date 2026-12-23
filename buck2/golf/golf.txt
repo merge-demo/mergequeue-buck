@@ -2898,7 +2898,7 @@ gradualism 2
 gumpheon
 gomlah
 globulite 1
-gaincope
+gaincope 1
 gomphoses
 gastrorrhagia
 gruesomeness
