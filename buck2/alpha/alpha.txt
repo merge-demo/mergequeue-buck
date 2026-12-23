@@ -11941,7 +11941,7 @@ anaphe
 apperception
 apexing
 ancille
-always
+always 1
 archduchies
 attatches
 amalgamize
