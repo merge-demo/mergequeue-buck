@@ -16369,7 +16369,7 @@ beknottedness
 belligerence
 buzzardly 1
 brulzies
-biloculate
+biloculate 1
 brumbie
 bedew
 blepharoncus
