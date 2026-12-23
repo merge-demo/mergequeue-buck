@@ -7566,7 +7566,7 @@ bombilate
 bastardize
 bloodripe
 begiggle
-barnacle
+barnacle 1
 bewhisker
 biplicate
 bleater
