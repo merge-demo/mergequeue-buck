@@ -1890,7 +1890,7 @@ daktylos
 deicate
 deboss
 detractive 1
-debouche
+debouche 1
 disbench
 disconcertingness 1
 digladiator
