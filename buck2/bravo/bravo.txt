@@ -5108,7 +5108,7 @@ babery
 bentwood 1
 biquadrantal 1
 balanites
-beflannel
+beflannel 1
 bureaucrat
 beflap
 beflea
