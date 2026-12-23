@@ -28930,7 +28930,7 @@ cellager
 colloquialism
 cribbed
 cribbing
-compensating 1
+compensating 2
 cribbings
 cribbiting
 cholericly
