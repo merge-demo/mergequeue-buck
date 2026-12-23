@@ -3918,7 +3918,7 @@ galeoid
 gravidae
 goral
 glossem
-geminated 1
+geminated 2
 gnostic
 glens
 glossocarcinoma
