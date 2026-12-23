@@ -12014,7 +12014,7 @@ antisophistry
 atrium
 aboriginals
 alpha
-amphithalmi
+amphithalmi 1
 amara
 antigravitation
 apostrophize
