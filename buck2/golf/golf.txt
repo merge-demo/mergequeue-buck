@@ -1572,7 +1572,7 @@ gasser
 glutelin
 gripe
 glassless
-ghegish
+ghegish 1
 gregarinoidea
 gluelikeness
 gout
