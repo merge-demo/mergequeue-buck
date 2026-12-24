@@ -17025,7 +17025,7 @@ amaethon
 apocentric 1
 anthropomorphic
 apoquinine
-acroscleroderma
+acroscleroderma 1
 apocha
 automorphic
 apochromatism
