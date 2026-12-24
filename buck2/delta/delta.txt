@@ -4007,7 +4007,7 @@ domiculture
 dysrhythmia
 delegate
 doorsill
-delegates
+delegates 1
 delegateship
 dermographism
 digressiveness
