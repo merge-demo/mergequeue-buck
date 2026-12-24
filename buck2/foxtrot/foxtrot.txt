@@ -8236,7 +8236,7 @@ ferrated 1
 forficulidae
 forfoughten
 finestra
-faltering
+faltering 1
 forgat
 flavines
 footwork
