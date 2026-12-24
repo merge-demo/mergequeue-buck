@@ -24740,7 +24740,7 @@ admission
 antemural
 addling
 authoress
-adjoined
+adjoined 1
 aviatic
 alumniate
 aniline
