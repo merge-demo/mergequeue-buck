@@ -435,7 +435,7 @@ fulminate
 fragilariaceae 1
 fieldbird
 forebitt
-fays
+fays 1
 furthy
 faisan
 forcefulness
