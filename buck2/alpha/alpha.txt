@@ -10836,7 +10836,7 @@ agape
 amphibryous
 arm
 addresser
-ammonia
+ammonia 1
 ammoniacs
 aleyard 1
 acrisius
