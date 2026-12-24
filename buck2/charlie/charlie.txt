@@ -27290,7 +27290,7 @@ clap
 countrywomen
 chymification
 countship 1
-coupage
+coupage 1
 coupe
 couped
 cicrumspections
