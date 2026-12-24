@@ -6953,7 +6953,7 @@ ferrocyanic
 fisherpeople
 flaky
 flusherman
-fee
+fee 1
 follily 1
 feeblemindedness
 fumigants
