@@ -3054,7 +3054,7 @@ canvas
 chaffinches
 chiasmodon
 croppa
-cycadeous
+cycadeous 1
 canvasado
 canvasbacks 1
 canvasers
