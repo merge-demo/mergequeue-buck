@@ -7785,7 +7785,7 @@ explorator
 epiblemata 1
 epiproct
 eupatridae
-electrologists
+electrologists 1
 epifaunae
 expropriating
 excitative
