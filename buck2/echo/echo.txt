@@ -4724,7 +4724,7 @@ enmuffle
 entrammel
 ensuance
 englishism
-enciphering 1
+enciphering 2
 enrapture
 eulogism
 engerminate
