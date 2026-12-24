@@ -1888,7 +1888,7 @@ disablement 1
 deborah
 daktylos
 deicate
-deboss
+deboss 1
 detractive 1
 debouche
 disbench
