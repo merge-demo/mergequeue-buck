@@ -3707,7 +3707,7 @@ galah
 geodetically
 glumelike
 ghostish
-gelatigenous 1
+gelatigenous 2
 gracilescent
 gussying
 guppy
