@@ -7517,7 +7517,7 @@ deuteranope 1
 deuterate
 deuteration
 denucleate
-demarcator
+demarcator 1
 desulfurized 1
 digitalizing
 disenchain
