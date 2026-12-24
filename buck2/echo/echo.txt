@@ -12461,7 +12461,7 @@ equilibrial
 electrolysing
 exhuming
 epifaunal
-enthronization 1
+enthronization 2
 elegiac
 enclosure
 exchequer
