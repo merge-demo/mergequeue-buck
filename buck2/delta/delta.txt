@@ -9266,7 +9266,7 @@ damfoolish
 deanathematize
 dedd 1
 dieses
-deforester
+deforester 1
 diesters
 deflectable
 dearworth
