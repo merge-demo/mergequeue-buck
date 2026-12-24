@@ -186,7 +186,7 @@ groschen 1
 gavage
 gelled
 garred 1
-going
+going 1
 glaky
 glede
 garbage
