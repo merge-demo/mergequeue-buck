@@ -11567,7 +11567,7 @@ cholecystectomy
 cingulum
 clammier
 chimachima 1
-countermeasure
+countermeasure 1
 cholecystenterorrhaphy
 cholecystenterostomy
 cholecystgastrostomy
