@@ -6445,7 +6445,7 @@ flapjack 1
 fluorotic
 firring
 floretty
-fisherboat
+fisherboat 1
 feltman 1
 froisse
 footbaths
