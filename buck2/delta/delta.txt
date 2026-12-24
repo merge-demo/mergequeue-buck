@@ -17289,7 +17289,7 @@ drolls
 drome
 dromedarian
 decciares
-dzo 1
+dzo 2
 decapitator
 deducible
 dromoi
