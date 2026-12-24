@@ -365,7 +365,7 @@ ephthianure 1
 endevil
 embouchement
 excentral
-eyestone
+eyestone 1
 erethistic
 eeler
 enthroned
