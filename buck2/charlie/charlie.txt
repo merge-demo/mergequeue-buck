@@ -14554,7 +14554,7 @@ chackling
 cylindrite
 cysticercoidal
 cysticercosis 1
-cysticerus
+cysticerus 1
 cysticolous
 cystid
 consociationism
