@@ -103,7 +103,7 @@ annominate
 auditories
 abarticulation 1
 agyieus
-abase
+abase 1
 antedate
 asap
 abasedly
