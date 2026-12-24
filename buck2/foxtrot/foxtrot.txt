@@ -9696,7 +9696,7 @@ foeship
 fremontodendron
 foreigns
 fideicommissum 1
-firmly
+firmly 1
 firebrat
 frenatae
 frenched
