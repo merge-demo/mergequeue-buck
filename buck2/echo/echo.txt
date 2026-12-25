@@ -873,7 +873,7 @@ ectoparasite 1
 exemptionist
 euxanthic
 ectoparasitica
-exhumating
+exhumating 1
 expediencies
 economically
 ectopy
