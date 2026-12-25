@@ -3211,7 +3211,7 @@ getup
 golilla
 grievants
 greatheartedness 1
-gloater
+gloater 1
 globosely
 gepidae
 gremlin 1
