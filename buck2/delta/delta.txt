@@ -14178,7 +14178,7 @@ disunity
 disprofess
 deteriorism 1
 demobilizing
-deeds
+deeds 1
 delegation
 disuniting
 dysuria
