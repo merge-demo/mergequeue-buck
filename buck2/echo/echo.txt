@@ -12032,7 +12032,7 @@ epidialogue
 exclusivistic 1
 exclusivity
 effluents 1
-excogitated
+excogitated 1
 emigrator
 excogitator
 extraembryonic
