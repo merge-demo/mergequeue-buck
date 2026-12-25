@@ -2631,7 +2631,7 @@ eave
 eu 1
 ecthetically
 etherizing
-execrations
+execrations 1
 etymologisable
 exempla
 electrophrenic
