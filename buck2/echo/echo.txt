@@ -13926,7 +13926,7 @@ extramusical
 encapsulates 1
 evincingly
 extranational
-erective
+erective 1
 endomysial
 endorhinitis
 extraneous
