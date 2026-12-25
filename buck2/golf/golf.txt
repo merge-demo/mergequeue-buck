@@ -4511,7 +4511,7 @@ gangliitis
 gorgio 1
 gays
 grubbers
-galactemia
+galactemia 1
 gawcey
 gorry
 graveless
