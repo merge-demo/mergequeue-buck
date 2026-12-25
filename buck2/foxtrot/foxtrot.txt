@@ -11521,7 +11521,7 @@ fireflaught 1
 filmsetting 1
 forleave 1
 ferruler 1
-fistic
+fistic 1
 foreremembered
 fab 1
 furtiveness
