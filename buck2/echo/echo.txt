@@ -4667,7 +4667,7 @@ eddies
 excretionary 1
 enrapting
 eustachian
-exinanite
+exinanite 1
 eristalis
 epidermophyton
 enchorial
