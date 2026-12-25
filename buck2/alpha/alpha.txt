@@ -15532,7 +15532,7 @@ armchaired
 anthracnose
 abstracted
 angelot 1
-actualized
+actualized 1
 arrack
 antimonarchism
 arianism
