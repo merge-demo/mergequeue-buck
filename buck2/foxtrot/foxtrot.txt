@@ -1790,7 +1790,7 @@ flabra
 flutina
 flaunts
 foredoes 1
-flannelet 1
+flannelet 2
 featherwing
 featherwise
 fjorded
