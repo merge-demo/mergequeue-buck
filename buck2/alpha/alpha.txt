@@ -13982,7 +13982,7 @@ alcyonaria
 antanandro
 actressy
 antapexes
-antapodosis
+antapodosis 1
 abecedaria
 allopolyploid
 ampalaya
