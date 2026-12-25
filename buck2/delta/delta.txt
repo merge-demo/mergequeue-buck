@@ -5576,7 +5576,7 @@ depeinct
 dwarfing
 dependabilities
 donatistic 1
-dibber
+dibber 1
 dustfall
 draftable
 depended
