@@ -5783,7 +5783,7 @@ faailk
 fluorocarbon
 faunated 1
 foreheads
-fulgurant
+fulgurant 1
 fribble
 family
 fevertwig
