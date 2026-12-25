@@ -9305,7 +9305,7 @@ decolorant
 dietitians
 dtset
 diplomat
-dietotherapy 1
+dietotherapy 2
 dietotoxic
 detersive
 depletable
