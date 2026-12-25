@@ -9283,7 +9283,7 @@ daguerreotyper 1
 dietaries
 deosculate
 disploding
-declinal
+declinal 1
 dictatress
 discriminal
 diplochlamydeous 1
