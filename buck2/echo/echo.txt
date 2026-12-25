@@ -4726,7 +4726,7 @@ ensuance
 englishism
 enciphering 1
 enrapture
-eulogism
+eulogism 1
 engerminate
 executonis
 epigean
