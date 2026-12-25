@@ -2515,7 +2515,7 @@ embryopathology
 emender
 enervators 1
 endostylar
-epilepsia
+epilepsia 1
 enmeshed
 ensate
 eparcuale
