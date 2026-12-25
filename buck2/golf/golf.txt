@@ -183,7 +183,7 @@ goaled
 gabarit
 gammacism
 groschen 1
-gavage
+gavage 1
 gelled
 garred 1
 going
