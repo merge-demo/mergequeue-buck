@@ -6920,7 +6920,7 @@ coaugment
 calorimetric
 cementatory
 chlorobromomethane
-curvirostres 1
+curvirostres 2
 charros
 cementer
 cementification
