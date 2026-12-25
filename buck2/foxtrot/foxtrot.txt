@@ -9511,7 +9511,7 @@ figurers
 floppiness 1
 fattrels
 faithworthy
-frontways
+frontways 1
 footling
 finiteness
 fringier
