@@ -24284,7 +24284,7 @@ autopelagic
 abulomania
 autopepsia
 astrophysical 1
-autophagous
+autophagous 1
 autophyte
 autophytic
 agister
