@@ -11238,7 +11238,7 @@ fornent
 factable
 forementioned 1
 fatherkin
-funkiness
+funkiness 1
 fezzes
 forerunnings 1
 frontispieces
