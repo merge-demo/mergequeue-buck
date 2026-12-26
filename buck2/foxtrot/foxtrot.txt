@@ -851,7 +851,7 @@ fustigated
 failsafe
 farforthly
 flexing
-fellness 1
+fellness 2
 farenheit
 fantasmal
 fundus
