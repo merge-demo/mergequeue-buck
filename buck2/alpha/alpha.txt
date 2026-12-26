@@ -2516,7 +2516,7 @@ acomous
 acroasis
 albumean 1
 abolitionists
-anchoretic
+anchoretic 1
 aconative
 acondylose
 amicable
