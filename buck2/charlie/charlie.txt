@@ -26359,7 +26359,7 @@ coswearer
 cot
 cotabulate
 carya 1
-cotarius
+cotarius 1
 catwise
 calander
 centipedal
