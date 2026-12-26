@@ -4838,7 +4838,7 @@ brooklets
 bazoos
 bodyweight 1
 buttercups
-bath
+bath 1
 boilerless
 brainstorm
 bedumbs
