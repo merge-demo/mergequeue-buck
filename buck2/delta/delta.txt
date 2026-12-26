@@ -1159,7 +1159,7 @@ dombeya
 dasypod
 dispaint
 demonstrative 1
-detick
+detick 1
 digitogenin
 dasypus
 defencelessly
