@@ -7157,7 +7157,7 @@ dynamometric
 depictor
 deambulate 1
 desulfurs
-daphnetin
+daphnetin 1
 desulphur
 desulphurate
 delatorian
