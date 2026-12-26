@@ -18266,7 +18266,7 @@ arability
 arabinic 1
 arabinosic
 arabinoside
-alibility
+alibility 1
 adultlike
 arabism
 abstinent 1
