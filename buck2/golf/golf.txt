@@ -6136,7 +6136,7 @@ gjetosts
 gallivants
 gammarus
 gnosis 1
-galenist
+galenist 1
 glaserian
 gnotobiosis
 gnotobiotically
