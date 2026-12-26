@@ -14538,7 +14538,7 @@ asheries
 anthropomorphically
 avowed 1
 amphrysian
-anthropomorphidae
+anthropomorphidae 1
 armature
 anthropomorphised
 arimaspian
