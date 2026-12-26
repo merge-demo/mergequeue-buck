@@ -206,7 +206,7 @@ gomashta 1
 greyest
 gaius
 glug
-gambiers
+gambiers 1
 gentleness
 graphing
 gliadines
