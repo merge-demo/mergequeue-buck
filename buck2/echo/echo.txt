@@ -1555,7 +1555,7 @@ erotopathy
 explication
 epiphysitis
 empaling
-effigiation
+effigiation 1
 eggnog 1
 exareolate 1
 embrasures
