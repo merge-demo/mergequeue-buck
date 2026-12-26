@@ -11779,7 +11779,7 @@ excorticating
 exappendiculate
 empover
 exarate 1
-egyptianization
+egyptianization 1
 eremochaeta
 exorcista
 exaration
