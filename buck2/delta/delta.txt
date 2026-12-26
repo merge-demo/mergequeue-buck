@@ -12059,7 +12059,7 @@ discontinuity
 doorlike
 ditheist
 delirant
-demantoid 1
+demantoid 2
 dijudicated
 disensure
 disentail
