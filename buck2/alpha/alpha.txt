@@ -8750,7 +8750,7 @@ allgovite
 anthologized
 antiperistatically 1
 amblosis
-arachidonic
+arachidonic 1
 allhallows
 ailanthic
 alliance
