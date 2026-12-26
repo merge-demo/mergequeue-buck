@@ -2821,7 +2821,7 @@ fcomp 1
 fretted
 faunae
 faveolate
-facie 1
+facie 2
 ficus
 fluidly
 floorman
