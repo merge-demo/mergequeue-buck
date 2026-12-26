@@ -2861,7 +2861,7 @@ canonizing
 churchreeve
 canonry
 canons 1
-canonship
+canonship 1
 canoodles
 counsinhood
 canopy
