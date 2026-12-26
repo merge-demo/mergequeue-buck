@@ -4243,7 +4243,7 @@ epicenism
 empurpled 1
 excitedness
 enterochlorophyll 1
-empuzzle
+empuzzle 1
 eosinophilous
 eerie
 empirically
