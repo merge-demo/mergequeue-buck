@@ -1483,7 +1483,7 @@ bespottedness
 beglad
 bathyhyperesthesia 1
 bemadamed
-boser
+boser 1
 bacteremia
 borstal
 bistable
