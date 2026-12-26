@@ -7558,7 +7558,7 @@ gymnospermae
 gemini
 gillotype
 gedeckt 1
-gelatiniferous 1
+gelatiniferous 2
 grounded
 generability
 gypsywort
