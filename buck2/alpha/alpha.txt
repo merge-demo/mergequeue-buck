@@ -17970,7 +17970,7 @@ anisodactyle
 allodialism
 anthropophysiography
 allothigene
-authenticate 1
+authenticate 2
 amphidesmous
 azoformic
 alternariose
