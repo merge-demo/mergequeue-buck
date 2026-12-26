@@ -2989,7 +2989,7 @@ extraovate
 eliminable 1
 etymologizing
 eradiation
-eliminate
+eliminate 1
 enfelon
 etiologies
 embind
