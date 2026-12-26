@@ -8482,7 +8482,7 @@ champer
 cynegetic
 champerties
 chalaze
-champertor
+champertor 1
 carbolxylol
 champertous
 cephalomotor
