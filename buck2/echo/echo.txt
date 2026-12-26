@@ -11942,7 +11942,7 @@ electrotherapist
 exalter
 exocataphoria
 ese 1
-exairesis
+exairesis 1
 esthesis
 endemic
 electrooptical
