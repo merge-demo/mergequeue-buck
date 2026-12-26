@@ -19737,7 +19737,7 @@ arithmetizes
 acrosticheae
 araeostyle
 arythmical
-anteprandial
+anteprandial 1
 allelopathy
 ascriptive
 arithmocratic
