@@ -28974,7 +28974,7 @@ cheilotomy
 cyanic
 cricoid
 cricoids
-couper
+couper 1
 cricopharyngeal
 cricothyreotomy
 choosey
