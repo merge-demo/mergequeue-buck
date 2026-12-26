@@ -1334,7 +1334,7 @@ aiolis
 agnized
 accelerate 1
 anilide
-acceleratedly
+acceleratedly 1
 assidean
 annealers
 alabamians
