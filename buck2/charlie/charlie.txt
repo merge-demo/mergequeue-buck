@@ -8709,7 +8709,7 @@ cacoxenite
 cassican
 cartwheels
 coto
-chaparejos
+chaparejos 1
 chaparral
 chaparrals
 chaparraz
