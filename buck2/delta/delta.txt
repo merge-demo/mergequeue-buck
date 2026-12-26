@@ -11425,7 +11425,7 @@ dissuader 1
 demivotary
 determinoid
 debug
-discloser
+discloser 1
 disclosive
 disclosure
 diplomaed
