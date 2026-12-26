@@ -10750,7 +10750,7 @@ faithlessly 1
 footraces 1
 frutex
 fruticetum
-fecklessness
+fecklessness 1
 foreinclined
 fileting
 fulmars
