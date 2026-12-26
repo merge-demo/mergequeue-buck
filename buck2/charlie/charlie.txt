@@ -11570,7 +11570,7 @@ chimachima 1
 countermeasure
 cholecystenterorrhaphy
 cholecystenterostomy
-cholecystgastrostomy
+cholecystgastrostomy 1
 carburisation
 cholecystic
 cholecystis
