@@ -13530,7 +13530,7 @@ eyass
 extrafloral 1
 exscriptural
 execrating
-extemporarily 1
+extemporarily 2
 exscutellate 1
 extravagancy
 elflock
