@@ -6442,7 +6442,7 @@ kizgpr
 kizh 1
 kizhjakgdzby
 kizhq
-kizhw
+kizhw 1
 kizirlv
 kizivy
 kizizngsynd
