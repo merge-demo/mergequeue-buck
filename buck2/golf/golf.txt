@@ -4416,7 +4416,7 @@ goozle
 grammatist
 gloriam
 gleeted 1
-gazer
+gazer 1
 gorget
 grandezza
 gearcases
