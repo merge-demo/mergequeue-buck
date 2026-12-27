@@ -5271,7 +5271,7 @@ dorsel
 depauperized
 densify 1
 disqualifications
-didelphic
+didelphic 1
 desmodactyli
 dengue
 disobligingly
