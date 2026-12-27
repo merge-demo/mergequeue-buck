@@ -10011,7 +10011,7 @@ bedeviled 1
 battuto
 becrusted 1
 boors
-benefiter
+benefiter 1
 bywalking
 buckleya
 biwinter
