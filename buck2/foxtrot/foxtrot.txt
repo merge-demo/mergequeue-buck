@@ -3902,7 +3902,7 @@ figurato
 fionnuala
 fanwe 1
 foregrounds
-frequencies
+frequencies 1
 fortyfive
 fits
 fortuitously
