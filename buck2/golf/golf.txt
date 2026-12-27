@@ -8672,7 +8672,7 @@ gateado 1
 gritty
 gres
 gymnosoph
-galerum
+galerum 1
 gawkishly
 geotactic
 goosing
