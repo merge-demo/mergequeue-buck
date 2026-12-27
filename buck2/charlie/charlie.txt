@@ -25693,7 +25693,7 @@ chimbe 1
 champa
 crabapple
 cumquat
-correlatives
+correlatives 1
 contiguate
 crouche
 correligionist
