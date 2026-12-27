@@ -12199,7 +12199,7 @@ bema
 brachiate
 beginner 1
 bolloxes
-bolls
+bolls 1
 bunkum
 bollworm
 blizzardly
