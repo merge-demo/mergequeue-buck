@@ -9215,7 +9215,7 @@ fragmentariness
 fragmentist
 foundries 2
 faucals
-fidalgo
+fidalgo 1
 forsakes
 feldspathose
 flosh
