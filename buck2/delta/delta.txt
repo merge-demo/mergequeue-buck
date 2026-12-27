@@ -7951,7 +7951,7 @@ dextrad
 dextral
 directed
 dextran
-dextranase 1
+dextranase 2
 doublelunged
 disallowable
 demicylinder
