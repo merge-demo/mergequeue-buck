@@ -3987,7 +3987,7 @@ empanels 1
 enfamish
 ecumene
 emparchment
-exaltative
+exaltative 1
 enruin
 embarrassingly
 edictum
