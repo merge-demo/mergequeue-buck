@@ -11550,7 +11550,7 @@ abscessed
 apathus
 assewer
 auxiliarly
-aper
+aper 1
 appositions
 adenophyllous
 aulas
