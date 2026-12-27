@@ -16557,7 +16557,7 @@ apay
 apayao 1
 abterminal 1
 apaid
-abioses
+abioses 1
 antitrochanter
 allochetia
 apalit
