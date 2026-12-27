@@ -19066,7 +19066,7 @@ colligate 1
 colligating
 cookbook
 cecropia
-commutual
+commutual 1
 colligative
 carmela
 collimate
