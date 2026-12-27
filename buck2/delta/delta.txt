@@ -1337,7 +1337,7 @@ disorder
 dault
 docetic 1
 dysteleologically
-departure
+departure 1
 daundering
 daitya
 didappers
