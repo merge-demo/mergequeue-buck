@@ -7101,7 +7101,7 @@ copt
 confluences
 centigrams
 centile
-cendre
+cendre 1
 caudatum
 catamited
 centiliter
