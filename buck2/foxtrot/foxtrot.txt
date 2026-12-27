@@ -11682,7 +11682,7 @@ flocculate
 frigorific
 feru
 feminines
-felids
+felids 1
 fusarial
 forelands
 finikin
