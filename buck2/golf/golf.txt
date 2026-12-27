@@ -3428,7 +3428,7 @@ gourmets
 gerrymander
 gorgons
 goldwater
-gerrymanders
+gerrymanders 1
 guilts 1
 genitofemoral 1
 goldenrod
