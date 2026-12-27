@@ -2822,7 +2822,7 @@ bld
 bitis 1
 ballgowns
 begalled
-bulkiest
+bulkiest 1
 baudery
 beclap
 barothermograph
