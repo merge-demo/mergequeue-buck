@@ -15095,7 +15095,7 @@ couplet
 clanger 1
 conducta
 chlorophyceous
-conidia
+conidia 1
 clade
 cornucopia
 casabas
