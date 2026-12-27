@@ -12686,7 +12686,7 @@ echoisms
 epicotyledonary 1
 exonerate
 exonerating
-ephemerous
+ephemerous 1
 encephalotomies
 euclase
 episcopicide
