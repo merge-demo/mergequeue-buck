@@ -10766,7 +10766,7 @@ ganoin
 gloam
 graminin
 gorhen
-gimbals 1
+gimbals 2
 gallium
 glamourie
 geranyl
