@@ -5897,7 +5897,7 @@ entangledly
 elb 1
 edificing
 electorial
-epigeum
+epigeum 1
 ewest
 extrazodiacal
 epigramme
