@@ -15488,7 +15488,7 @@ claro
 claroes
 collegian
 claromontane
-claros
+claros 1
 chemotaxis
 contraposition
 cowtail
