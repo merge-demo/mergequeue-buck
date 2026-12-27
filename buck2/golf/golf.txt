@@ -5253,7 +5253,7 @@ gloamings
 gaited 1
 gemmipara
 golgi
-genuflectory
+genuflectory 1
 glucolipin
 golf
 gab 1
