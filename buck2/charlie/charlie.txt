@@ -6640,7 +6640,7 @@ cecum
 cecums 1
 cecutiency
 cedar
-cedary 1
+cedary 2
 conveyable
 convolvement
 cedars
