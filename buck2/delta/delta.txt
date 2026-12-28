@@ -3337,7 +3337,7 @@ decolored 1
 decapitalization
 definite
 definitely
-distrait
+distrait 1
 definiteness
 dahlin
 deergrass
