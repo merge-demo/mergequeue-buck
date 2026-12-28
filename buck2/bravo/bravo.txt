@@ -2069,7 +2069,7 @@ bronchus
 bcf
 baldest
 blesses
-bannerols 1
+bannerols 2
 bannisters
 birthmarks
 bioflavinoid
