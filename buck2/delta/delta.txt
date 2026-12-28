@@ -1328,7 +1328,7 @@ daltonic 1
 defial
 deoxidizers
 disjunctions
-deludingly
+deludingly 1
 delftware
 draconism 1
 dauke
