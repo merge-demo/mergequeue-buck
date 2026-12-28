@@ -19978,7 +19978,7 @@ cubbish
 conductive 1
 cheerily
 commeasurable
-commeasure
+commeasure 1
 commeasured 1
 commeddle
 commelina
