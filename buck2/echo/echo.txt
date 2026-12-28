@@ -2539,7 +2539,7 @@ enounce
 epiphytal
 emancipators
 enwheeling 1
-entering
+entering 1
 embraceably
 electromagnetical
 extratribal
