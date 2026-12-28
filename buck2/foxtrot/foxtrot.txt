@@ -1012,7 +1012,7 @@ fluoborid 1
 feeblest
 farinas
 foglietto
-fascicles
+fascicles 1
 filmgoing
 flexuose
 flatlong
