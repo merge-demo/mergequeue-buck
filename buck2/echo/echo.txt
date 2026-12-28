@@ -10292,7 +10292,7 @@ emulsifiability 1
 ethylamine
 extralite
 elevatedly
-elapses
+elapses 1
 eemis
 epidemial
 expecters
