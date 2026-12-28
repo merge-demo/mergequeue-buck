@@ -15508,7 +15508,7 @@ caries
 clartiest 1
 convulsionist
 clarts
-clash
+clash 1
 clashee
 controlling
 cojones
