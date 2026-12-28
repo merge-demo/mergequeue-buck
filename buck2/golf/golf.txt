@@ -10234,7 +10234,7 @@ gobbet
 gunless 1
 guillotinist
 glutaraldehyde
-ginzo
+ginzo 1
 gonophorous
 gastroptosis
 grape
