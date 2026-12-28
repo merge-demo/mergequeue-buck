@@ -12138,7 +12138,7 @@ disparager
 delusion 1
 dognaps
 dysesthesia
-disestimation
+disestimation 1
 deferential
 dorine
 discontent
