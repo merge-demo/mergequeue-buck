@@ -12099,7 +12099,7 @@ anastomosing
 anastrophy 1
 advocator
 advisements
-activital
+activital 1
 anat
 anatase
 ardebs
