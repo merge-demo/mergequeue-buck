@@ -9177,7 +9177,7 @@ greenhornism 1
 gripment
 grimacers 1
 grypotherium
-gooral
+gooral 1
 gridlock
 gliss
 greenstick
