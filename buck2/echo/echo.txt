@@ -12279,7 +12279,7 @@ endotoxin
 embodier
 evocatrix
 everlasting
-eggplant
+eggplant 1
 enfoul 1
 exemplificator
 egypt
