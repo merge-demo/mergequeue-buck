@@ -6777,7 +6777,7 @@ ganocephala
 gonionia
 gnosticize
 genericness
-gamelang 1
+gamelang 2
 ganam
 gamgee
 gratias
