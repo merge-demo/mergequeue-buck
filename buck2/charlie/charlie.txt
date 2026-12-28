@@ -1985,7 +1985,7 @@ camerinidae
 camerist
 circummigrate 1
 campanero
-comp
+comp 1
 crenelates
 choliambist
 crampbit
