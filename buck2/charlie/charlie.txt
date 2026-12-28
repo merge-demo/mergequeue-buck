@@ -26691,7 +26691,7 @@ counteragency
 counteragitate
 counteralliance
 cyanosed
-counterannouncement
+counterannouncement 1
 counterarch
 compulsative
 chende
