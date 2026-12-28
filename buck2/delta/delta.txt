@@ -16528,7 +16528,7 @@ diagrammatic 1
 demoralise
 draftings
 diesinker
-disinterred
+disinterred 1
 dallop 1
 dendrodont
 dacryops
