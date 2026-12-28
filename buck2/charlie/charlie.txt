@@ -22219,7 +22219,7 @@ congeneracy
 congeneric
 congenerical 1
 carkingly
-cynthian
+cynthian 1
 congenerous
 congeners
 coeffluent
