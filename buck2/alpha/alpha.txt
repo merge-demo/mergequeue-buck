@@ -19714,7 +19714,7 @@ aristorepublicanism 1
 arteriorrhexis
 actinocutitis
 aristotelean
-aristotelianism
+aristotelianism 1
 acicula
 aristotype
 aristotle
