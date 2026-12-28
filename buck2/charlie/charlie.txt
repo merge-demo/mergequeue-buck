@@ -14602,7 +14602,7 @@ cystofibroma
 cosmopolicy
 cystogenesis
 cystogram
-cystoid 1
+cystoid 2
 cystoidea
 cystoidean
 crime
