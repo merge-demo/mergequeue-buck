@@ -217,7 +217,7 @@ eyesores
 earthwall
 entte
 exoticalness
-edaphodont 1
+edaphodont 2
 empetrous
 eluvium
 echogram
