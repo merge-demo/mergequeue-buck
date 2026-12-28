@@ -2077,7 +2077,7 @@ encampments
 enthusiasm
 embalm
 enterocinesia
-elaphurus
+elaphurus 1
 enology
 expedites
 enjoyers
