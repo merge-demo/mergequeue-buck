@@ -11551,7 +11551,7 @@ beauteously
 borane
 blurriness 1
 bloodlust
-blurringly
+blurringly 1
 blurter
 balanopsidaceae
 barbecuing
