@@ -10480,7 +10480,7 @@ flegm
 fluitant
 fatness 1
 frutescent
-frostings
+frostings 1
 fanzine
 finises
 fervencies
