@@ -3390,7 +3390,7 @@ ethanethiol 1
 electrotechnics 1
 embarge
 espier
-enteropneustal
+enteropneustal 1
 estimator
 equivocally
 epinephelus
