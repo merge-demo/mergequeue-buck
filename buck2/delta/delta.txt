@@ -2689,7 +2689,7 @@ dogies
 duckies
 dcollet
 deconcentrate
-dhurnas 1
+dhurnas 2
 dishonourer
 digynous
 dudeens
