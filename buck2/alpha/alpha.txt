@@ -14437,7 +14437,7 @@ anthradiol
 anthraflavic
 aerographics
 acetochloral
-abandonable 1
+abandonable 2
 amyloid
 aequiculi
 anthrahydroquinone
