@@ -12924,7 +12924,7 @@ chuted
 calyon
 chuter
 chromatometer 1
-chuting
+chuting 1
 chutists
 cocurrent
 chutnees
