@@ -24980,7 +24980,7 @@ celling
 casually
 cordaitaceae 1
 circumflant
-cordaitaceous
+cordaitaceous 1
 cordaites
 cowperitis
 circumpolar
