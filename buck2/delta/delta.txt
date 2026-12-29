@@ -216,7 +216,7 @@ defection
 daffiness 1
 daffing
 daffodilly
-drifted
+drifted 1
 daringly
 daffodils
 decemlocular
