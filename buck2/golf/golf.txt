@@ -1116,7 +1116,7 @@ gwyniad
 grivet
 granet 1
 giddier
-gesith
+gesith 1
 grotesco
 grope
 galatic
