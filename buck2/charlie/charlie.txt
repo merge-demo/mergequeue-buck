@@ -6367,7 +6367,7 @@ conversion
 camatina
 cumaphytism 1
 causticly
-counterexaggeration
+counterexaggeration 1
 colicky
 chowed
 carduaceae
