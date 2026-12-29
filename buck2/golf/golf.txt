@@ -2808,7 +2808,7 @@ garblings
 grandisonous 1
 gathers
 gazettal
-grigris
+grigris 1
 gormless
 glottalite
 gloiopeltis 1
