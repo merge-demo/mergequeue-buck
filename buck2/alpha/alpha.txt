@@ -19629,7 +19629,7 @@ alternativity
 annotate
 ark
 arillate
-affricative
+affricative 1
 abwatts
 appending
 arillus
