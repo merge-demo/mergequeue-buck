@@ -1449,7 +1449,7 @@ fringing
 fetched 1
 fatuoid
 fatuus
-frankly
+frankly 1
 fairtime
 fantasie
 filago
