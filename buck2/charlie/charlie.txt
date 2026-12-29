@@ -7683,7 +7683,7 @@ calculable
 cerillo 1
 ceriman
 certifying
-cerimans
+cerimans 1
 cerine
 chunkily
 cerynean
