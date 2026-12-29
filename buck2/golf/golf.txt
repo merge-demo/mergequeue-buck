@@ -10716,7 +10716,7 @@ germinated
 gushily
 gaumless 1
 grate
-gearwheel
+gearwheel 1
 glyoxim
 grumping
 gubernatorial
