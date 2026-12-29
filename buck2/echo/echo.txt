@@ -13250,7 +13250,7 @@ explosionist
 expensive
 explicanda
 enneacontahedral
-explicate 1
+explicate 2
 enterectomies
 exult
 evasiveness 1
