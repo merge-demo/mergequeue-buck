@@ -13014,7 +13014,7 @@ expeded
 expatiated
 efflate 1
 expedience
-engrossment
+engrossment 1
 exotropism
 elopement
 epopee
