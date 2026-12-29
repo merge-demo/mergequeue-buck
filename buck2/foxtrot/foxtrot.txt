@@ -10029,7 +10029,7 @@ favors
 fringilline
 freedom 1
 frothsome
-fonted
+fonted 1
 foreleader
 fustiest
 forearms
