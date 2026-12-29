@@ -12180,7 +12180,7 @@ acetification 1
 alieners
 anattos
 anatum 1
-analysable
+analysable 1
 anerethisia
 amphibali
 aegyptilla
