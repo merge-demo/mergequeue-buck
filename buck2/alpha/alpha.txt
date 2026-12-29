@@ -19605,7 +19605,7 @@ apterium
 alloclase
 apophorometer 1
 aridian
-aridity
+aridity 1
 admonishes
 analogies
 aridities
