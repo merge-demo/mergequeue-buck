@@ -8676,7 +8676,7 @@ discomposingly
 defeminised
 diaspore 1
 diaspores
-diastalses
+diastalses 1
 dum
 dovekey
 diastalsis
