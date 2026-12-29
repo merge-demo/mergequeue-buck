@@ -1068,7 +1068,7 @@ abuna
 askew
 abundance
 accurtation 1
-ammoniojarosite
+ammoniojarosite 1
 apparelled
 abundancy
 aluminosis
