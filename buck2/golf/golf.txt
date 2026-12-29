@@ -1898,7 +1898,7 @@ gating
 guaiocum
 gerontologists
 germ
-glycogenic 1
+glycogenic 2
 gaussmeter
 gatteridge
 gammaridae
