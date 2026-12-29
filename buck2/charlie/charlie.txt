@@ -26362,7 +26362,7 @@ carya 1
 cotarius
 catwise
 calander
-centipedal
+centipedal 1
 commutative
 cotch
 cellulitis
