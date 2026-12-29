@@ -1622,7 +1622,7 @@ creasy
 calmant 1
 cytopathology
 conveyor
-calmecac
+calmecac 1
 cyathophylloid
 courtrooms
 collectibles
