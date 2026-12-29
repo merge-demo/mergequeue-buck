@@ -18223,7 +18223,7 @@ bourran
 blabbers 1
 butterfish
 besquirt
-butterpaste
+butterpaste 1
 botching
 blubberingly
 butterfishes
