@@ -16875,7 +16875,7 @@ blended
 burhead
 bichromatic
 bathysophic
-buffoonish 1
+buffoonish 2
 bungle
 baret
 betorn
