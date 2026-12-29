@@ -1500,7 +1500,7 @@ glengarry
 gasterolichenes
 grainier
 guittonian 1
-gonopores
+gonopores 1
 garners
 garotted
 goutish
