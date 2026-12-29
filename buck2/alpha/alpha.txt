@@ -8019,7 +8019,7 @@ alexandrina
 adenomatome
 aggravations
 autoceptive 1
-antiexpansionist
+antiexpansionist 1
 addlepatedness
 alexandrine
 accadian
