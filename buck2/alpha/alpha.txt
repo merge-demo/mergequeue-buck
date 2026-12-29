@@ -18871,7 +18871,7 @@ archichlamydeae 1
 archidamus
 amninia
 adherer
-anatropia
+anatropia 1
 archidiaconate
 archididascalos 1
 arouse
