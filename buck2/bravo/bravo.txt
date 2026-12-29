@@ -9989,7 +9989,7 @@ bn
 baroscopical 1
 bargainor
 biverb
-beblear
+beblear 1
 bedfast
 breeched
 bivocal
