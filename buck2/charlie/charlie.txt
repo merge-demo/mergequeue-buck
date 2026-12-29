@@ -13456,7 +13456,7 @@ commodore
 countersecure
 cygninae
 companionableness
-cygnus 1
+cygnus 2
 cigua
 cyke
 cyl
