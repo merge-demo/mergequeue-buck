@@ -5810,7 +5810,7 @@ fellowship
 fathmur
 flitters
 frequents
-flankwise
+flankwise 1
 froggiest
 frivolize 1
 ferfet
