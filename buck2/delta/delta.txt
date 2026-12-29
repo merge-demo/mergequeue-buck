@@ -16004,7 +16004,7 @@ dispetal
 douane
 doub 1
 downsize
-decrepitude
+decrepitude 1
 direct
 double
 demos
