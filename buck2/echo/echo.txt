@@ -2517,7 +2517,7 @@ enervators 1
 endostylar
 epilepsia
 enmeshed
-ensate
+ensate 1
 eparcuale
 epitomisation
 eulytite
