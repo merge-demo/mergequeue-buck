@@ -20,7 +20,7 @@ branch
 beringite
 babasu
 bureaucratist 1
-bangy
+bangy 1
 brachial
 bionergy
 babbitted 1
