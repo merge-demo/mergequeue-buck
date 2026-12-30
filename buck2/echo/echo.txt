@@ -4219,7 +4219,7 @@ exocardiac
 enghle 1
 emeutes
 egoize
-enwound
+enwound 1
 extratheistic
 emptiers
 emptiness
