@@ -4498,7 +4498,7 @@ divulse
 dividingly
 demicircular
 divulsor
-drowningly
+drowningly 1
 defence 1
 deceptions
 demicuirass
