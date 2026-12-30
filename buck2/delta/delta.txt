@@ -5944,7 +5944,7 @@ depriment
 deprint
 depriorize
 disorderedness
-deprivable
+deprivable 1
 degrader
 departements
 dimethylnitrosamine
