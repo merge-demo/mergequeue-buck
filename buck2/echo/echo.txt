@@ -2753,7 +2753,7 @@ erythrocyte 1
 evangelary
 elegy
 emblematicize
-elegiacally
+elegiacally 1
 eighthly 1
 exprobate
 encoil
