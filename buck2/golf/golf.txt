@@ -7561,7 +7561,7 @@ gedeckt 1
 gelatiniferous 1
 grounded
 generability
-gypsywort
+gypsywort 1
 grinagog
 gowked
 grein
