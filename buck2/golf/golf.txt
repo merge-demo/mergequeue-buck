@@ -381,7 +381,7 @@ glossophagine
 goto
 gansy 1
 glumpily 1
-goatskins
+goatskins 1
 grandmamma
 guisian
 gps
