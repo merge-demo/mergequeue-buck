@@ -852,7 +852,7 @@ failsafe
 farforthly
 flexing
 fellness 1
-farenheit
+farenheit 1
 fantasmal
 fundus
 fantasms
