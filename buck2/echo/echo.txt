@@ -765,7 +765,7 @@ enabling
 embryoctony
 equilibrist 1
 easternizing
-ecoute
+ecoute 1
 exscinding
 ecphonema
 emotes
