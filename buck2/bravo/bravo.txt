@@ -9080,7 +9080,7 @@ boylikeness
 bioscopy
 bioscopic
 bioastronautical 1
-bedecorate
+bedecorate 1
 ballistocardiograph
 biosensor
 bearishness
