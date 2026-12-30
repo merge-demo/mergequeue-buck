@@ -4077,7 +4077,7 @@ expositorily 1
 exospheric
 enforcement
 erratical
-encrusting
+encrusting 1
 eremian
 engross
 earle
