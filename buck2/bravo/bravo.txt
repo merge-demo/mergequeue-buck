@@ -12368,7 +12368,7 @@ bomble
 blackbutt
 brickwall
 boombox
-beget 1
+beget 2
 bluishness
 bedizening
 bulgarian
