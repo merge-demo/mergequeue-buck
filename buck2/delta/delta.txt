@@ -5213,7 +5213,7 @@ deflectionization
 drumbler
 denizenship
 dis 1
-dellenite
+dellenite 1
 demicoronal
 dryopes
 distortedness
