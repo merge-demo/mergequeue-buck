@@ -19977,7 +19977,7 @@ commatic
 cubbish
 conductive 1
 cheerily
-commeasurable
+commeasurable 1
 commeasure
 commeasured 1
 commeddle
