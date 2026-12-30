@@ -7304,7 +7304,7 @@ exlex
 elechi
 engird
 excheat
-encharnel 1
+encharnel 2
 emigres
 eristics
 etherealize
