@@ -2909,7 +2909,7 @@ alice
 assaultive
 autotuberculin
 acrostic
-accidentiality
+accidentiality 1
 anacromyodian
 armamentary
 advisive
