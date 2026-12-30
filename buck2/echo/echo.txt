@@ -13760,7 +13760,7 @@ effusely
 exodontist
 ethnize 1
 encloak
-exosperm
+exosperm 1
 evermo
 entea
 extispicious
