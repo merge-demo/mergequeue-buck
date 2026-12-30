@@ -10223,7 +10223,7 @@ dinking
 defatting
 dinkum 1
 detractory
-duroc
+duroc 1
 dinnerly
 decillionth
 dishcross
