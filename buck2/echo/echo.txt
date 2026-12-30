@@ -4815,7 +4815,7 @@ electroionic
 etymologize 1
 executioners
 eventides
-encolour
+encolour 1
 excrementitiousness
 encolpia
 equilibrator 1
