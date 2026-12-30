@@ -3136,7 +3136,7 @@ elodes
 eloge
 eventognathous 1
 epiphytology
-elogy
+elogy 1
 exhorting
 elogium
 egohood
