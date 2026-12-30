@@ -5552,7 +5552,7 @@ catafalco
 civilisation
 catagenetic
 catakinetic 1
-catakinomeric
+catakinomeric 1
 corkscrewy
 catalanganes
 conceptionist
