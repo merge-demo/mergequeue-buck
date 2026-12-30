@@ -15356,7 +15356,7 @@ buggiest
 briered
 brandless 1
 brainwasher
-bagatelles
+bagatelles 1
 brierroot
 bonnetless
 brieve
