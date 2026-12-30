@@ -3058,7 +3058,7 @@ graminicolous 1
 gemmipares
 glyptotheca
 gametogenous
-garnetz 1
+garnetz 2
 gossipper
 giant
 gnash
