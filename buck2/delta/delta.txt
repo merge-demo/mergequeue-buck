@@ -8474,7 +8474,7 @@ dumfounderment 1
 deciares
 demioctagonal
 dispatchers
-diametral
+diametral 1
 diametric
 diamide
 diamides
