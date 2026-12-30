@@ -13645,7 +13645,7 @@ dashboard 1
 dignitarial
 distractedness 1
 dolce
-def
+def 1
 dissimilars
 dorize
 dequantitate
