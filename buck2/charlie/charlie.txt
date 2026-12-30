@@ -11815,7 +11815,7 @@ choosiness
 chadar
 chop
 consentant
-chopa 1
+chopa 2
 chalcids
 contradictories
 catechisms
