@@ -2807,7 +2807,7 @@ drypoints
 dari
 decresc
 desalination
-delphinus 1
+delphinus 2
 duodecahedron
 decrescent
 deknight
