@@ -17705,7 +17705,7 @@ antiquities
 applejohn 1
 analogice
 antidotism
-apples
+apples 1
 applewoman 1
 adopts
 aestethic 1
