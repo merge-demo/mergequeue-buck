@@ -3065,7 +3065,7 @@ flatcar
 foregone 1
 fractionalization
 fibril
-fuzing
+fuzing 1
 filtratable
 fairily
 fluorin
