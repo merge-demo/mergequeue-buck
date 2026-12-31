@@ -12626,7 +12626,7 @@ chroococcaceae
 cynanthropy
 chopines
 chroococcales
-chroococcoid
+chroococcoid 1
 charcoalist
 cacafuego
 cicatrisation
