@@ -22638,7 +22638,7 @@ antisyndicalism
 antiseptics 1
 anticipating
 atheisticness
-allow
+allow 1
 abraham
 atheize
 atheizer
