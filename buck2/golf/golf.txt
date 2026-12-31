@@ -5435,7 +5435,7 @@ guniter
 glyphic
 gambist
 gascoign
-guran 1
+guran 2
 girlhood 1
 gus
 glossoepiglottidean
