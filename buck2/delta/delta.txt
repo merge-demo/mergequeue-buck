@@ -10222,7 +10222,7 @@ defrauded
 dinking
 defatting
 dinkum 1
-detractory
+detractory 1
 duroc
 dinnerly
 decillionth
