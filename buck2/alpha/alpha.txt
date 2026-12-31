@@ -20021,7 +20021,7 @@ aroides 1
 aroids
 acidulating
 arboreous
-asparaginic
+asparaginic 1
 agar
 antproof
 aroynting
