@@ -1224,7 +1224,7 @@ frigidity
 fenders
 flexural
 flinched
-fatuities 1
+fatuities 2
 feodatory
 freieslebenite
 funkias
