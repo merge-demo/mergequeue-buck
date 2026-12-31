@@ -6863,7 +6863,7 @@ flittingly 1
 foliot
 floribunda
 fasces
-forthby
+forthby 1
 ferritungstite
 fattiest
 farewell
