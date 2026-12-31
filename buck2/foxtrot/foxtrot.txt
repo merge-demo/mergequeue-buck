@@ -5813,7 +5813,7 @@ frequents
 flankwise
 froggiest
 frivolize 1
-ferfet
+ferfet 1
 fluoridations
 fritted
 firehouse
