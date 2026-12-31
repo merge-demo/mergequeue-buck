@@ -8997,7 +8997,7 @@ erythema
 evene
 erythemal 1
 elenchical
-enterokinesia
+enterokinesia 1
 enormious
 erythemas
 earing
