@@ -16218,7 +16218,7 @@ dowsets
 densitometer
 dowitchers 1
 determinedness
-dares 1
+dares 2
 demagogs
 decanters
 derange
