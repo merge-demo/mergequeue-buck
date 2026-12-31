@@ -10881,7 +10881,7 @@ babbitting
 burnup
 beadledom
 biggity 1
-bibbling
+bibbling 1
 blindball
 bindable
 befingered
