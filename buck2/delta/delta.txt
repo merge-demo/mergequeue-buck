@@ -8820,7 +8820,7 @@ displacements
 diazotized 1
 devolatilising
 dysphotic
-dodecagonal
+dodecagonal 1
 divination
 dib
 dyspraxia
