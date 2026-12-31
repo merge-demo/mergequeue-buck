@@ -25594,7 +25594,7 @@ corporationism 1
 countergift
 coituses
 chasable
-corporations
+corporations 1
 calquing
 cylindricality
 corporative
