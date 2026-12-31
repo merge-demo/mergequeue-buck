@@ -629,7 +629,7 @@ falunian
 fertilisation
 fanum
 fauster 1
-frowstier
+frowstier 1
 flyways 1
 flagmen
 falsity
