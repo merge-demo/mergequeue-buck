@@ -1944,7 +1944,7 @@ galliards
 gauffered 1
 grayfishes
 groundwave
-garvie
+garvie 1
 gonorrhoeic
 gauged
 grovet
