@@ -15994,7 +15994,7 @@ cramper
 compromises
 covado
 cleromancy 1
-canniness
+canniness 1
 clerstory
 clansmen 1
 cyamelid
