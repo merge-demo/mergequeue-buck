@@ -14921,7 +14921,7 @@ decadi
 dodecasyllable 1
 discretionarily
 demonising
-dichromat
+dichromat 1
 disponing
 digammas
 dominates
