@@ -6456,7 +6456,7 @@ endangerments
 electromyography
 espave
 espousal
-expandibility 1
+expandibility 2
 ensnared
 ensnarer
 echinostoma
