@@ -404,7 +404,7 @@ fister
 fronde
 farcy
 ficoes
-frislet 1
+frislet 2
 faq
 fibber
 firetrap
