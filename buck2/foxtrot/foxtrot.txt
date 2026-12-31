@@ -4244,7 +4244,7 @@ fireplace
 fiendishness
 fraist
 fussification
-flanky
+flanky 1
 frogmouths
 fracases
 freakishness
