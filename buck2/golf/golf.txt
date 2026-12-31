@@ -3231,7 +3231,7 @@ giron
 gluttons
 girtonian
 gap
-ghosty 1
+ghosty 2
 gilgul
 goldenwing
 galoot
