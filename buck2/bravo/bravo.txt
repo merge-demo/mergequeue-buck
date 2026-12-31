@@ -1485,7 +1485,7 @@ bathyhyperesthesia 1
 bemadamed
 boser
 bacteremia
-borstal
+borstal 1
 bistable
 booked
 bedsick
