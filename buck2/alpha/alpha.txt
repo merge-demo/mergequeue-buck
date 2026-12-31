@@ -779,7 +779,7 @@ abrico
 autostrada
 abridgable
 anticlassicalist
-anisotropical
+anisotropical 1
 antiscia
 abitibi
 abridgement
