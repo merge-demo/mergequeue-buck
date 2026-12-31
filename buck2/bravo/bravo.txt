@@ -1111,7 +1111,7 @@ bromines 1
 bedimmed
 boatload
 brindled
-bluethroat 1
+bluethroat 2
 boyg
 bargestone
 breakwind
