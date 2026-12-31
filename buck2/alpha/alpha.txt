@@ -4478,7 +4478,7 @@ advects
 adventitial
 anhydrating 1
 aerobiotically
-admiralty
+admiralty 1
 adventitiousness
 archdemon
 adventive
