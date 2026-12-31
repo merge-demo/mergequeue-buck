@@ -6489,7 +6489,7 @@ dime
 daubingly 1
 dorsifixed
 disencumberment
-diag 1
+diag 2
 dispossesses
 desmarestiaceae
 descendable
