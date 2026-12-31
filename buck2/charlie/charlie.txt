@@ -3301,7 +3301,7 @@ celebratory
 coilers
 caplin
 caplins
-coherald 1
+coherald 2
 capmaking
 combatter
 capnodium
