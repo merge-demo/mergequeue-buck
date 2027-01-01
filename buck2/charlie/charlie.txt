@@ -21578,7 +21578,7 @@ cosounding
 cobbly
 cathedrallike
 concussions
-concussive
+concussive 1
 concutient
 crepitacula
 condemn
