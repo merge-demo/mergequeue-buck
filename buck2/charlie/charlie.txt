@@ -20861,7 +20861,7 @@ compositure
 compossible 1
 cataleptically
 cassalty
-composted
+composted 1
 composting
 composts
 compot
