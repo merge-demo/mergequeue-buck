@@ -16280,7 +16280,7 @@ antitypal
 antityphoid
 amaroid
 adeeming 1
-antitypical
+antitypical 1
 antitypous
 amphigouris
 autoregenerator
