@@ -29090,7 +29090,7 @@ chloryl
 crinatory
 crinel
 cringeling 1
-cringes
+cringes 1
 cringing
 compter
 chookie
