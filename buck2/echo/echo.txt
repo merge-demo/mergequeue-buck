@@ -8836,7 +8836,7 @@ estrones
 erectopatent
 entophytic 1
 equiprobabilist
-eternities
+eternities 1
 egyptologic
 enjeopardy
 encrypt
