@@ -3272,7 +3272,7 @@ algebraize
 acutance
 amyloids
 acutances 1
-anisoptera
+anisoptera 1
 adornos
 acute
 acutely
