@@ -4949,7 +4949,7 @@ acetometric
 archdeacon
 astrogator
 aerolites
-avulsions
+avulsions 1
 admonitioner
 antepalatal
 aerolithology
