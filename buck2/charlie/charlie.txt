@@ -19510,7 +19510,7 @@ colporrhagia 1
 colporrhaphy
 camoufleurs
 colporrhexis
-colportage
+colportage 1
 colporter
 colporteurs
 colposcopy
