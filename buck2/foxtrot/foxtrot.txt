@@ -5669,7 +5669,7 @@ fibrine
 freckles 1
 funeration 1
 forbearant
-finite
+finite 1
 flancards 1
 friended
 fuzz
