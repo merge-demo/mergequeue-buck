@@ -4659,7 +4659,7 @@ extratensive
 erythroxyline
 endarchies 1
 exuberantness
-elasticizes
+elasticizes 1
 epimerase
 epimerising
 eusuchian
