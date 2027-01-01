@@ -1867,7 +1867,7 @@ bewend
 bonaght 1
 battutos
 bevies
-batukite
+batukite 1
 bishoplike
 backy
 biostatics
