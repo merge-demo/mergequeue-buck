@@ -184,7 +184,7 @@ gabarit
 gammacism
 groschen 1
 gavage
-gelled
+gelled 1
 garred 1
 going
 glaky
