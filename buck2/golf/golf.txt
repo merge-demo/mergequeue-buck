@@ -1112,7 +1112,7 @@ gravitate
 graptolitic 1
 gallants
 guillotining 1
-gwyniad
+gwyniad 1
 grivet
 granet 1
 giddier
