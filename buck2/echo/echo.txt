@@ -11456,7 +11456,7 @@ elucidation
 engraving
 evocated
 ectonephridium 1
-erinnic
+erinnic 1
 effectually
 electrotypist
 escapades
