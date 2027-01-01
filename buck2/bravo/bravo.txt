@@ -924,7 +924,7 @@ bequirtle
 bazookaman 1
 bassalian
 barbeled
-bravely
+bravely 1
 beprank
 bidarkas
 bagwig
