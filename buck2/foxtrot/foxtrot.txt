@@ -855,7 +855,7 @@ fellness 1
 farenheit
 fantasmal
 fundus
-fantasms
+fantasms 1
 forsloth
 fractable
 finked
