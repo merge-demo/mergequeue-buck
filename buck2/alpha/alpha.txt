@@ -2460,7 +2460,7 @@ adipic
 acnemia
 argumentum 1
 adiaphoral
-acnes
+acnes 1
 amperemeter
 acnida
 arabizes
