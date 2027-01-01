@@ -1985,7 +1985,7 @@ grubroot
 glut
 gripes 1
 grudged
-ghastlier
+ghastlier 1
 guttable
 gonif
 galician
