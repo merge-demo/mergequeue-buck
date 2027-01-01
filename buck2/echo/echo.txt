@@ -12395,7 +12395,7 @@ earn 2
 estriol
 encephalology
 ephemerida
-exposures
+exposures 1
 exhibition
 enforce
 eradiate
