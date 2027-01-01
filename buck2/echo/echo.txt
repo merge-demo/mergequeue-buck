@@ -7307,7 +7307,7 @@ excheat
 encharnel 1
 emigres
 eristics
-etherealize
+etherealize 1
 emulous
 eimeria
 enterpillar
