@@ -17779,7 +17779,7 @@ antistatic
 afterhours
 appointer
 agapornis
-adherently
+adherently 1
 appointers
 analysand
 aliamenta
