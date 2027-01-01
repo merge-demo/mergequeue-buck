@@ -21820,7 +21820,7 @@ assi 1
 archiblastula
 allotropous
 altimetrical
-assidual
+assidual 1
 agathodaemon
 aecial
 anorexiant
