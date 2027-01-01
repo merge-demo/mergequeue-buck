@@ -2845,7 +2845,7 @@ gentrices 1
 gryph
 gayment
 gamodesmy
-glyoxaline
+glyoxaline 1
 gether
 genu
 grillers
