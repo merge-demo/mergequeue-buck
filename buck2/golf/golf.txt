@@ -1260,7 +1260,7 @@ gradings
 greasers
 galliardly 1
 grognard
-geneki
+geneki 1
 griffes
 gapper
 glutinosity
