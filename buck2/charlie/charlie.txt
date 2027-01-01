@@ -27232,7 +27232,7 @@ chlorhydrate
 catbird
 coetus
 counterweigh
-counterweight
+counterweight 1
 counterweighted
 counterweights
 counterwheel
