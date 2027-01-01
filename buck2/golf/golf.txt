@@ -1163,7 +1163,7 @@ genio
 gnawings 1
 galactometry
 gnetums
-guffin
+guffin 1
 gaol
 gulls
 grinners
