@@ -11004,7 +11004,7 @@ frigging
 freeport
 freshly 1
 fortilage
-fordable
+fordable 1
 feuillemorte
 famelessness
 funkia
