@@ -23600,7 +23600,7 @@ altimetry 1
 aunthood
 arawakan
 antitraditionally
-analogise
+analogise 1
 auntie
 acroceratidae
 anama
