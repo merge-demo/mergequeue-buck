@@ -10542,7 +10542,7 @@ gunge 1
 germinability
 gunjah
 gaucheries
-genisaro
+genisaro 1
 glyceraldehyde
 granospherite
 gard
