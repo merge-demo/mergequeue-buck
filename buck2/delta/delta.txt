@@ -6119,7 +6119,7 @@ december
 derays
 deranges
 dualin
-detrimental
+detrimental 1
 dropout
 dimission
 durgen
