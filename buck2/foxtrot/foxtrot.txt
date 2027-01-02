@@ -533,7 +533,7 @@ forfeiter
 factitial 1
 funambulant
 folium
-falcons
+falcons 1
 falculate
 fawnery
 falcunculus
