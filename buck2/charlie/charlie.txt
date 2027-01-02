@@ -24242,7 +24242,7 @@ convolvulus
 coercively
 conventionist 1
 calcarea
-chuffest
+chuffest 1
 convulsant
 convulse 1
 convulsedly
