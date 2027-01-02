@@ -4367,7 +4367,7 @@ adenoids
 agaristidae
 adstipulator
 aduana
-adularescence
+adularescence 1
 appointments
 abbes
 assertorial
