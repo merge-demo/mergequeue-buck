@@ -1443,7 +1443,7 @@ firmness 1
 futhork
 fatuitous
 foothil
-familiarise
+familiarise 1
 floorwalkers
 fringing
 fetched 1
