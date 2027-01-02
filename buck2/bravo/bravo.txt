@@ -6431,7 +6431,7 @@ bitripartite
 bregmata
 benzothiodiazole
 bergamiol
-bumpering 1
+bumpering 2
 backcloth
 barangay
 biternate
