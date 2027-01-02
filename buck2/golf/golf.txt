@@ -2843,7 +2843,7 @@ geolinguistics
 grandpap
 gentrices 1
 gryph
-gayment
+gayment 1
 gamodesmy
 glyoxaline
 gether
