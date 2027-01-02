@@ -11505,7 +11505,7 @@ endocrinous
 exsecant 1
 exoergic
 echinopanax
-exhibited
+exhibited 1
 expended
 electromyogram
 emendate
