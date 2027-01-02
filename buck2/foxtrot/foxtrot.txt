@@ -781,7 +781,7 @@ fichteanism
 feil
 farmost
 forecovert 1
-fanfolds
+fanfolds 1
 fluorines
 financing
 flunker
