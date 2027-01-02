@@ -10724,7 +10724,7 @@ draff 1
 dipppier
 doubtingly
 diprotic
-dianoialogy
+dianoialogy 1
 descriptions
 durions
 driftages
