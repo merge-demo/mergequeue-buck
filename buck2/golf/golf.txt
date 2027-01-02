@@ -6946,7 +6946,7 @@ gorgeousness
 glumous 1
 gomeral
 galavanted 1
-goodrich
+goodrich 1
 guides
 geromorphism
 grayfly
