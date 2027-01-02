@@ -13159,7 +13159,7 @@ epiphonema
 epistlar
 endergonic 1
 eugenist
-ereptase
+ereptase 1
 ethnicize
 euryalus
 escapisms
