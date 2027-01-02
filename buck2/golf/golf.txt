@@ -4615,7 +4615,7 @@ galbulae
 galipoipin
 gamboge
 gnaphalium 1
-gymnanthes
+gymnanthes 1
 gluttonism
 gnathobase
 grecianize
