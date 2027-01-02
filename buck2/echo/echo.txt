@@ -12536,7 +12536,7 @@ existed
 elucidating
 esne 1
 enumerably
-excoecaria
+excoecaria 1
 existentialist
 effluvious
 existentialistically
